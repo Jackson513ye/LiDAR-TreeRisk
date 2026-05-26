@@ -1,0 +1,105 @@
+======================================================================
+OpenFOAM ABL Boundary Conditions — Storm Poly Scenarios
+Generated: 2026-03-19 19:51 UTC
+Source: KNMI Station 330 (Hoek van Holland), 2023-07-05
+======================================================================
+
+IMPORTANT: The patch names (inlet, outlet, ground, top, sides) in the
+generated files are PLACEHOLDERS. You must edit them to match the actual
+patch names defined in your OpenFOAM mesh (blockMeshDict / snappyHexMesh).
+
+======================================================================
+
+Scenario: S1_SW
+  Description : Storm approach — pre-storm SW direction
+  Source hour : 2023-07-05T03:00Z
+  Met wind    : DD=220°,  FF=11.0 m/s,  FX=17.0 m/s,  G=1.545
+  CFD inlet :
+    Uref      = 8.4070 m/s  (Wieringa-corrected, z0_stn→z0_cfd)
+    z0        = 0.03 m
+    flowDir   = (0.642788 0.766044 0.0)
+    u*        = 0.5930 m/s
+    k_ABL     = 1.1723 m²/s²
+    epsilon   = 0.050708 m²/s³  (at z_ref=10.0 m)
+    I_u       ≈ 0.1818
+
+----------------------------------------------------------------------
+
+Scenario: S2_WSW
+  Description : Storm onset / rapid acceleration
+  Source hour : 2023-07-05T05:00Z
+  Met wind    : DD=250°,  FF=18.0 m/s,  FX=23.0 m/s,  G=1.278
+  CFD inlet :
+    Uref      = 13.7570 m/s  (Wieringa-corrected, z0_stn→z0_cfd)
+    z0        = 0.03 m
+    flowDir   = (0.939693 0.34202 0.0)
+    u*        = 0.9704 m/s
+    k_ABL     = 3.1392 m²/s²
+    epsilon   = 0.222212 m²/s³  (at z_ref=10.0 m)
+    I_u       ≈ 0.0926
+
+----------------------------------------------------------------------
+
+Scenario: S3_WSW2
+  Description : Peak wind — main design scenario
+  Source hour : 2023-07-05T07:00Z
+  Met wind    : DD=260°,  FF=20.0 m/s,  FX=28.0 m/s,  G=1.4
+  CFD inlet :
+    Uref      = 15.2850 m/s  (Wieringa-corrected, z0_stn→z0_cfd)
+    z0        = 0.03 m
+    flowDir   = (0.984808 0.173648 0.0)
+    u*        = 1.0783 m/s
+    k_ABL     = 3.8755 m²/s²
+    epsilon   = 0.304884 m²/s³  (at z_ref=10.0 m)
+    I_u       ≈ 0.1333
+
+----------------------------------------------------------------------
+
+Scenario: S4_WNW
+  Description : WNW directional sensitivity — extrapolated (DD=300° not observed)
+  Source hour : extrapolated from S3 peak (2023-07-05T07:00Z)
+  Met wind    : DD=300°,  FF=20.0 m/s,  FX=28.0 m/s,  G=1.4
+  CFD inlet :
+    Uref      = 15.2850 m/s  (Wieringa-corrected, z0_stn→z0_cfd)
+    z0        = 0.03 m
+    flowDir   = (0.866025 -0.5 0.0)
+    u*        = 1.0783 m/s
+    k_ABL     = 3.8755 m²/s²
+    epsilon   = 0.304884 m²/s³  (at z_ref=10.0 m)
+    I_u       ≈ 0.1333
+
+----------------------------------------------------------------------
+
+Scenario: S3_WSW2_z0low
+  Description : Peak wind — main design scenario [z0=0.01 m sensitivity]
+  Source hour : 2023-07-05T07:00Z
+  Met wind    : DD=260°,  FF=20.0 m/s,  FX=28.0 m/s,  G=1.4
+  CFD inlet :
+    Uref      = 18.1761 m/s  (Wieringa-corrected, z0_stn→z0_cfd)
+    z0        = 0.01 m
+    flowDir   = (0.984808 0.173648 0.0)
+    u*        = 1.0787 m/s
+    k_ABL     = 3.8784 m²/s²
+    epsilon   = 0.305802 m²/s³  (at z_ref=10.0 m)
+    I_u       ≈ 0.1333
+
+----------------------------------------------------------------------
+
+Scenario: S3_WSW2_z0high
+  Description : Peak wind — main design scenario [z0=0.05 m sensitivity]
+  Source hour : 2023-07-05T07:00Z
+  Met wind    : DD=260°,  FF=20.0 m/s,  FX=28.0 m/s,  G=1.4
+  CFD inlet :
+    Uref      = 13.9413 m/s  (Wieringa-corrected, z0_stn→z0_cfd)
+    z0        = 0.05 m
+    flowDir   = (0.984808 0.173648 0.0)
+    u*        = 1.0778 m/s
+    k_ABL     = 3.8722 m²/s²
+    epsilon   = 0.303858 m²/s³  (at z_ref=10.0 m)
+    I_u       ≈ 0.1333
+
+----------------------------------------------------------------------
+
+Epsilon formula: u*³ / (κ × (z_ref + z0))
+k formula      : u*² / sqrt(Cmu)
+======================================================================

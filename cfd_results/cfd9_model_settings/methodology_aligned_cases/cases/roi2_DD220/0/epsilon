@@ -1,0 +1,49 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      epsilon;
+}
+// Scenario: S3_WSW2 | epsilon(corrected Zref) = 0.101786 m2/s3
+dimensions      [0 2 -3 0 0 0 0];
+internalField   uniform 0.101786126;
+
+boundaryField
+{
+    inlet
+    {
+        type            atmBoundaryLayerInletEpsilon;
+        #include        "include/ABLConditions"
+        value           uniform 0.101786126;
+    }
+    outlet
+    {
+        type            inletOutlet;
+        inletValue      uniform 0.101786126;
+        value           uniform 0.101786126;
+    }
+    ground
+    {
+        type            epsilonWallFunction;
+        value           uniform 0.101786126;
+    }
+    top
+    {
+        type            slip;
+    }
+    sides
+    {
+        type            symmetry;
+    }
+    buildings_roi2
+    {
+        type            epsilonWallFunction;
+        value           uniform 0.101786126;
+    }
+    ground_roi2
+    {
+        type            epsilonWallFunction;
+        value           uniform 0.101786126;
+    }
+}

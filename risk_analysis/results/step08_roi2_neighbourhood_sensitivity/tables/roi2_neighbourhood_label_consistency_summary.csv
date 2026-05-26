@@ -1,0 +1,5 @@
+metric,n_valid,n_Omnidirectionally-loaded,n_Directionally-loaded,n_Gust-sensitive,n_Robust-low,n_all3_valid,n_consistent,p_consistent,n_changed_vs_2H,p_changed_vs_2H,CWS_range_median,CWS_range_p95,CWS_rel_range_median,CWS_rel_range_p95,eta_max_gust_range_median,eta_max_gust_range_p95
+label_counts_1H,685.0,15.0,14.0,120.0,536.0,,,,,,,,,,,
+label_counts_2H,678.0,16.0,15.0,128.0,519.0,,,,,,,,,,,
+label_counts_3H,677.0,16.0,16.0,135.0,510.0,,,,,,,,,,,
+consistency_all3,,,,,,662.0,628.0,0.9486404833836858,34.0,0.0513595166163142,1.4900395703919003,11.211736125099305,0.061226907559734284,0.3546683218615267,0.03135441767823649,0.11835273720617147

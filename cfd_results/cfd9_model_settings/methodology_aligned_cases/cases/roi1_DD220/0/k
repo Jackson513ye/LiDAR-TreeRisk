@@ -1,0 +1,49 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      k;
+}
+// Scenario: S3_WSW2 | k_ABL = uStar^2/sqrt(Cmu) = 2.97057 m2/s2
+dimensions      [0 2 -2 0 0 0 0];
+internalField   uniform 2.97057125;
+
+boundaryField
+{
+    inlet
+    {
+        type            atmBoundaryLayerInletK;
+        #include        "include/ABLConditions"
+        value           uniform 2.97057125;
+    }
+    outlet
+    {
+        type            inletOutlet;
+        inletValue      uniform 2.97057125;
+        value           uniform 2.97057125;
+    }
+    ground
+    {
+        type            kqRWallFunction;
+        value           uniform 2.97057125;
+    }
+    top
+    {
+        type            slip;
+    }
+    sides
+    {
+        type            symmetry;
+    }
+    buildings_roi1
+    {
+        type            kqRWallFunction;
+        value           uniform 2.97057125;
+    }
+    ground_roi1
+    {
+        type            kqRWallFunction;
+        value           uniform 2.97057125;
+    }
+}

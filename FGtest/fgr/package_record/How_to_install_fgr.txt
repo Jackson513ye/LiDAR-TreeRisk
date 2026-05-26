@@ -1,0 +1,10 @@
+How to install fgr:
+Please save the three files in a folder on your computer.
+To install the package, launch R and type the following command in the console:
+
+install.packages(file.choose(), repos=NULL)
+
+This will open a File Explorer window from which you can navigate to the folder where you have saved the files, and select the “fgr_1.0.zip” file.
+The fgr package will then be added to your R package library.
+
+Please take time to familiarise yourself with the licence document.

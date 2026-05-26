@@ -1,0 +1,45 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2312                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+// ABL conditions for scenario: S3_WSW2
+// Source: KNMI Station 330 (Hoek van Holland), Storm Poly
+// Source hour: 2023-07-05T07:00Z
+// DD = 260° (meteorological), FF = 20.0 m/s (10-min mean at 10 m)
+// Wieringa exposure correction: z0_stn=0.005 m -> z0_cfd=0.03 m
+
+// Task 1: domain rotated −10° so +x aligns with wind direction (DD=260°).
+// flowDir degenerates to (1 0 0) in rotated coordinate frame.
+flowDir          (1 0 0);
+zDir             (0 0 1);
+Uref             15.2850;
+// OpenFOAM v2312 atmBoundaryLayer uses height relative to the inlet patch
+// minimum z, not absolute z.  This anchors Uref at DTM z_max + 10 m:
+// Zref = (2.9539999961853027 - (-8.0)) + 10.0 = 20.953999996185303.
+Zref             20.953999996185303;
+z0               uniform 0.03;
+d                uniform 0.0;
+kappa            0.41;
+Cmu              0.09;
+
+// Derived quantities (for reference):
+//   u*        = 0.956725 m/s
+//   k_ABL     = 3.05107 m²/s²
+//   epsilon   = 0.101786 m²/s³  (at corrected Zref=20.953999996185303 m)
+//   I_u       ≈ 0.1333
+//   G_station = 1.400
+
+// Task 3 — analytical ABL values at the top boundary (z = 180 m):
+//   U(z)      = (u*/κ)·ln((z+z0)/z0)
+//             = (1.0783/0.41)·ln((180+0.03)/0.03)
+//             ≈ 2.6300 · 8.6996  ≈  22.880 m/s
+//   k(z)      = u*²/√Cμ  = 1.0783² / 0.3  ≈  3.876 m²/s²   (constant in ABL)
+//   ε(z)      = u*³ / (κ·(z+z0))
+//             = 1.0783³ / (0.41 · 180.03)  ≈  1.6991e-02 m²/s³
+// Used to set the `value` entries on the top boundary (atm* BCs interpolate
+// the analytical profile internally; `value` is only the initial guess).
+
+// ************************************************************************* //

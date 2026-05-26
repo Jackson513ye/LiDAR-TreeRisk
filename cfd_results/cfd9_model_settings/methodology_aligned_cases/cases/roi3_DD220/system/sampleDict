@@ -1,0 +1,39 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object sampleDict; }
+type            surfaces;
+libs            (sampling);
+writeControl    writeTime;
+interpolationScheme cellPoint;
+surfaceFormat   raw;
+fields          ( U p );
+surfaces
+{
+    horizontalSlice_z1p5
+    {
+        type            cuttingPlane;
+        point           (0 0 9.5);
+        normal          (0 0 1);
+        interpolate     true;
+    }
+    horizontalSlice_z10
+    {
+        type            cuttingPlane;
+        point           (0 0 18.0);
+        normal          (0 0 1);
+        interpolate     true;
+    }
+    verticalSlice_EW
+    {
+        type            cuttingPlane;
+        point           (0 0 50);
+        normal          (0 1 0);
+        interpolate     true;
+    }
+    verticalSlice_NS
+    {
+        type            cuttingPlane;
+        point           (0 0 50);
+        normal          (1 0 0);
+        interpolate     true;
+    }
+}

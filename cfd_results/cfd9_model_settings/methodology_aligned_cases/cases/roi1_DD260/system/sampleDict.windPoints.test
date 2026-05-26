@@ -1,0 +1,28 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      sampleDict.windPoints.test;
+}
+
+type            sets;
+libs            (sampling);
+writeControl    writeTime;
+interpolationScheme cellPoint;
+setFormat       raw;
+fields          (U p k epsilon nut);
+
+sets
+(
+    windPoints_test
+    {
+        type    cloud;
+        axis    xyz;
+        points
+        (
+            (91.422803 95.535761 13.15)
+            (-199.565650 -223.524821 15.556)
+        );
+    }
+);

@@ -1,0 +1,9 @@
+=== ROI 1 DD220 domain sizing ===
+theta_deg: -50.0
+roi centre EPSG: (80420.504, 452989.812)
+domain x: [-825.50390625, 1374.49609375] Lx=2200.0
+domain y: [-834.8125, 835.1875] Ly=1670.0
+domain z: [-10.0, 335.0] Lz=345.0
+cells: 440 x 334 x 51 = 7,494,960
+z_ref_ground: 2.888000
+blockage_ratio: 10.635%

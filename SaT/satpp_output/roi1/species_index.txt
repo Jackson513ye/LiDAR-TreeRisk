@@ -1,0 +1,63 @@
+0	Acer platanoides
+1	Acer pseudoplatanus
+2	Acer pseudoplatanus 'Erectum'
+3	Acer pseudoplatanus 'Erythrocarpum'
+4	Acer saccharinum
+5	Acer saccharinum 'Laciniatum Wieri'
+6	Aesculus hippocastanum 'Baumannii'
+7	Ailanthus altissima
+8	Alnus glutinosa
+9	Alnus incana 'Pendula'
+10	Alnus x spaethii 'Spaeth'
+11	Betula costata
+12	Betula ermanii 'Blush'
+13	Betula pendula
+14	Betula utilis 'Jacquemontii'
+15	Carpinus betulus 'Fastigiata'
+16	Celtis occidentalis
+17	Fagus sylvatica
+18	Fagus sylvatica 'Grandidentata'
+19	Fraxinus excelsior 'Westhofs Glorie'
+20	Ginkgo biloba 'Fastigiata'
+21	Gleditsia triacanthos
+22	Gleditsia triacanthos 'Skyline'
+23	Koelreuteria paniculata 'Fastigiata'
+24	Laburnum watererii 'Vossii'
+25	Liquidambar styraciflua
+26	Liquidambar styraciflua 'Slender Silhouette'
+27	Liriodendron tulipifera
+28	Malus baccata 'Street Parade'
+29	Platanus x acerifolia
+30	Platanus x hispanica
+31	Platanus x hispanica 'Bloodgood'
+32	Populus canadensis 'Robusta'
+33	Populus nigra 'Vereecken'
+34	Prunus avium 'Plena'
+35	Prunus cerasifera 'Nigra'
+36	Prunus sargentii 'Rancho'
+37	Prunus serrulata 'Kanzan'
+38	Prunus serrulata 'Pink Perfection'
+39	Prunus serrulata 'Sunset Boulevard'
+40	Prunus subhirtella 'Autumnalis'
+41	Prunus x gondouinii 'Schnee'
+42	Pterocarya fraxinifolia
+43	Pyrus calleryana 'Chanticleer'
+44	Quercus robur 'Fastigiata Koster'
+45	Quercus robur 'Pendula'
+46	Robinia pseudoacacia 'Appalachia'
+47	Robinia pseudoacacia 'Bessoniana'
+48	Robinia pseudoacacia 'Semperflorens'
+49	Robinia pseudoacacia 'Unifoliola'
+50	Salix alba 'Chermesina'
+51	Salix alba 'Lichtenvoorde'
+52	Salix babylonica
+53	Salix babylonica 'Tortuosa'
+54	Styphnolobium japonicum
+55	Taxodium ascendens 'Nutans'
+56	Taxodium distichum 'Nutans'
+57	Tilia platyphyllos
+58	Tilia x europaea
+59	Tilia x europaea 'Pallida'
+60	Ulmus 'Lobel'
+61	Ulmus resista 'New Horizon'
+62	Zelkova serrata

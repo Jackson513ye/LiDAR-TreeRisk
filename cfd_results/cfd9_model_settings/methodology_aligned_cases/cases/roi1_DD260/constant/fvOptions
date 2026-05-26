@@ -1,0 +1,52 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2312                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      fvOptions;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+// Tree crown porous zone - methodology-aligned momentum sink.
+// All crown cells are merged into the "allCrowns" cellZone.
+// LAD = 1.0 m2/m3; Cd,veg = 0.2.
+// OpenFOAM applies S = -(mu*d + rho*|U|*f/2)U.
+// The specified canopy drag S = -rho*Cd,veg*LAD*|U|U is therefore
+// represented by d = 0 and f = 2*Cd,veg*LAD = 0.4 m-1.
+
+porosity_allCrowns
+{
+    type            explicitPorositySource;
+    active          true;
+
+    explicitPorositySourceCoeffs
+    {
+        selectionMode   cellZone;
+        cellZone        allCrowns;
+
+        type            DarcyForchheimer;
+
+        d   d [0 -2 0 0 0 0 0]  (0 0 0);
+        f   f [0 -1 0 0 0 0 0]  (0.4 0.4 0.4);
+
+        coordinateSystem
+        {
+            type    cartesian;
+            origin  (0 0 0);
+            coordinateRotation
+            {
+                type    axesRotation;
+                e1      (1 0 0);
+                e2      (0 1 0);
+            }
+        }
+    }
+}
+
+// ************************************************************************* //

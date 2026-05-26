@@ -1,0 +1,93 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2312                                 |
+|   \\  /    A nd           |                                                 |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      blockMeshDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+//
+// AIJ-2008 / COST-732 / Franke-2007 compliant domain (auto-generated for roi3)
+// Coordinate system: ROI-centred, rotated +30.0 deg w.r.t. EPSG:28992 for DD=300.
+//   +x = wind flow direction, +y = cross-wind, +z = vertical.
+// Reference height H_max : 20.48 m
+// Cell counts: 330 x 281 x 52  =  4,821,960 base cells
+// dx = dy = 4.00 m, z banding (split z=38.42):
+//   band1 N=28 grading 4   dz_first ~ 0.70 m
+//   band2 N=24 grading 2   dz_first ~ 2.78 m
+
+scale   1;
+
+vertices
+(
+    (  -557.977   -563.109     -4.000 )   // 0
+    (   762.023   -563.109     -4.000 )   // 1
+    (   762.023    560.891     -4.000 )   // 2
+    (  -557.977    560.891     -4.000 )   // 3
+    (  -557.977   -563.109    132.000 )   // 4
+    (   762.023   -563.109    132.000 )   // 5
+    (   762.023    560.891    132.000 )   // 6
+    (  -557.977    560.891    132.000 )   // 7
+);
+
+blocks
+(
+    hex (0 1 2 3 4 5 6 7) (330 281 52) simpleGrading
+    (
+        1
+        1
+        (
+            (0.31194 0.53846 4)
+            (0.68806 0.46154 2)
+        )
+    )
+);
+
+edges
+(
+);
+
+boundary
+(
+    inlet
+    {
+        type patch;
+        faces ( (0 3 7 4) );
+    }
+    outlet
+    {
+        type patch;
+        faces ( (1 5 6 2) );
+    }
+    ground
+    {
+        type wall;
+        faces ( (0 1 2 3) );
+    }
+    top
+    {
+        type patch;
+        faces ( (4 7 6 5) );
+    }
+    sides
+    {
+        type symmetry;
+        faces
+        (
+            (0 4 5 1)
+            (3 2 6 7)
+        );
+    }
+);
+
+mergePatchPairs
+(
+);

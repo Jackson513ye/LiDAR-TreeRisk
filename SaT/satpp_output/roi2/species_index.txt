@@ -1,0 +1,158 @@
+0	Acer campestre
+1	Acer campestre 'Elsrijk'
+2	Acer cappadocium
+3	Acer cappadocium 'Rubrum'
+4	Acer cappadocium subsp. 'Lobelii'
+5	Acer negundo
+6	Acer platanoides
+7	Acer platanoides 'Globosum'
+8	Acer pseudoplatanus
+9	Acer pseudoplatanus  'Atropurpureum'
+10	Acer pseudoplatanus 'Bruchem'
+11	Acer pseudoplatanus 'Erectum'
+12	Acer pseudoplatanus 'Nachtegaalplein'
+13	Acer pseudoplatanus 'Negenia'
+14	Acer saccharinum
+15	Acer saccharinum 'Laciniatum Wieri'
+16	Acer zoeschense 'Annae'
+17	Aesculus hippocastanum 'Baumannii'
+18	Ailanthus altissima
+19	Alnus cordata
+20	Alnus glutinosa
+21	Alnus glutinosa 'Laciniata'
+22	Alnus incana
+23	Alnus incana 'Aurea'
+24	Alnus x spaethii 'Spaeth'
+25	Betula
+26	Betula ermanii
+27	Betula nigra 'Heritage'
+28	Betula papyrifera
+29	Betula pendula
+30	Betula pendula 'Tristis'
+31	Betula pendula 'Youngii'
+32	Betula pendula 'Zwitsers Glorie'
+33	Betula utilis 'Doorenbos'
+34	Betula utilis 'Jacquemontii'
+35	Carpinus betulus
+36	Carpinus betulus 'Fastigiata'
+37	Carpinus betulus 'Frans Fontaine'
+38	Castanea sativa
+39	Catalpa bignonioides
+40	Cercis siliquastrum
+41	Corylus avellana
+42	Corylus colurna
+43	Crataegus grignonensis
+44	Crataegus laevigata
+45	Crataegus laevigata 'Plena'
+46	Crataegus monogyna
+47	Crataegus monogyna 'Compacta'
+48	Crataegus monogyna 'Stricta'
+49	Crataegus persimillis 'Splendens'
+50	Crataegus x media 'Paul's Scarlet'
+51	Davidia involucrata 'Vilmoriana'
+52	Diversen
+53	Euonymus europaeus
+54	Fagus sylvatica
+55	Frangula alnus
+56	Fraxinus
+57	Fraxinus americana
+58	Fraxinus angustifolia 'Monophylla'
+59	Fraxinus angustifolia 'Raywood'
+60	Fraxinus excelsior
+61	Fraxinus excelsior 'Jaspidea'
+62	Fraxinus excelsior 'Westhofs Glorie'
+63	Fraxinus oxycarpa 'Raywood'
+64	Fraxinus pennsylvanica
+65	Fraxinus pennsylvanica 'Zundert'
+66	Gleditsia triacanthos
+67	Juglans nigra
+68	Juglans nigra 'Laciniata'
+69	Laburnum watererii 'Vossii'
+70	Larix kaempferi
+71	Liquidambar styraciflua
+72	Liquidambar styraciflua 'Aurea'
+73	Liquidambar styraciflua 'Lane Roberts'
+74	Liquidambar styraciflua 'Slender Silhouette'
+75	Liquidambar styraciflua 'Worplesdon'
+76	Liriodendron tulipifera
+77	Magnolia loebneri 'Merrill'
+78	Malus
+79	Malus 'Hopa'
+80	Malus 'Liset'
+81	Malus 'Rudolph'
+82	Malus baccata 'Street Parade'
+83	Malus floribunda
+84	Malus hybride
+85	Metasequoia glyptostroboïdes
+86	Nyssa sylvatica
+87	Parrotia persica
+88	Pinus nigra nigra
+89	Platanus x hispanica
+90	Populus canadensis 'Robusta'
+91	Populus canescens
+92	Populus canescens 'De Moffart'
+93	Populus canescens 'Schijndel'
+94	Populus canescens 'Witte van Haamstede'
+95	Populus nigra 'Italica'
+96	Prunus 'Accolade'
+97	Prunus avium 
+98	Prunus avium 'Plena'
+99	Prunus cerasifera
+100	Prunus cerasifera 'Nigra'
+101	Prunus padus
+102	Prunus padus 'Albertii'
+103	Prunus sargentii 'Rancho'
+104	Prunus serrulata 'Amanogawa'
+105	Prunus serrulata 'Kanzan'
+106	Prunus serrulata 'Sunset Boulevard'
+107	Prunus spinosa
+108	Prunus x gondouinii 'Schnee'
+109	Prunus x gondounii 'Schnee Goudoun's'
+110	Prunus yedoensis
+111	Pyrus calleryana 'Chanticleer'
+112	Quercus
+113	Quercus cerris
+114	Quercus coccinea
+115	Quercus palustris
+116	Quercus robur
+117	Quercus robur 'Fastigiata Kassel'
+118	Quercus robur 'Fastigiata Koster'
+119	Quercus robur 'Fastigiata'
+120	Quercus robur 'Marmorata'
+121	Quercus rubra
+122	Robinia pseudoacacia 'Bessoniana'
+123	Robinia pseudoacacia 'Sandraudiga'
+124	Robinia pseudoacacia 'Unifoliola'
+125	Salix
+126	Salix alba
+127	Salix alba 'Belders'
+128	Salix matsudana 'Tortuosa'
+129	Salix x sepulcralis  'Chrysoma'
+130	Salix x sepulcralis 'Tristis'
+131	Sorbus aria
+132	Sorbus aria 'Magnifica'
+133	Sorbus aria 'Majestica'
+134	Sorbus aucuparia
+135	Sorbus aucuparia 'Edulis'
+136	Sorbus x arnoldiana
+137	Sorbus x thuringiaca 'Fastigiata'
+138	Styphnolobium japonicum 'Princeton Upright'
+139	Taxodium distichum
+140	Tilia americana
+141	Tilia cordata
+142	Tilia cordata 'Böhlje'
+143	Tilia cordata 'Erecta'
+144	Tilia japonica
+145	Tilia tomentosa
+146	Tilia x europaea
+147	Tilia x europaea 'Euchlora'
+148	Ulmus
+149	Ulmus 'Clusius'
+150	Ulmus 'Lobel'
+151	Ulmus hollandica
+152	Ulmus hollandica 'Commelin'
+153	Ulmus hollandica 'Groeneveld'
+154	Ulmus hollandica 'Vegeta'
+155	Ulmus minor 'Hoersholmiensis'
+156	Ulmus pumila
+157	Zelkova carpinifolia 'Verschaffeltii'

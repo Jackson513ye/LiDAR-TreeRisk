@@ -1,0 +1,35 @@
+0	Acer campestre
+1	Acer platanoides
+2	Acer pseudoplatanus 'Negenia'
+3	Aesculus hippocastanum 'Baumannii'
+4	Amelanchier arborea 'Robin Hill'
+5	Betula utilis 'Jacquemontii'
+6	Corylus colurna
+7	Crataegus x media 'Paul's Scarlet'
+8	Diversen
+9	Ilex aquifolium 'J.C. van Tol'
+10	Magnolia kobus
+11	Magnolia kobus 'Borealis'
+12	Populus alba
+13	Pyrus calleryana 'Chanticleer'
+14	Robinia pseudoacacia 'Umbraculifera'
+15	Sorbus aria 'Magnifica'
+16	Sorbus aria 'Majestica'
+17	Sorbus intermedia 'Brouwers'
+18	Sorbus latifolia
+19	Sorbus latifolia 'Atrovirens'
+20	Sorbus latifolia 'Henk Vink'
+21	Tilia platyphyllos 'Örebro'
+22	Tilia x europaea
+23	Ulmus
+24	Ulmus 'Clusius'
+25	Ulmus 'Dodoens'
+26	Ulmus 'Lobel'
+27	Ulmus 'Plantijn'
+28	Ulmus hollandica
+29	Ulmus hollandica 'Commelin'
+30	Ulmus hollandica 'Groeneveld'
+31	Ulmus hollandica 'Vegeta'
+32	Ulmus minor
+33	Ulmus minor 'Sarniensis'
+34	Ulmus resista 'New Horizon'

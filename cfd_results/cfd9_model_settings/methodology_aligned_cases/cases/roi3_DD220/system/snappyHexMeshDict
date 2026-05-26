@@ -1,0 +1,6110 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2312                                 |
+|   \\  /    A nd           |                                                 |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      snappyHexMeshDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+geometry
+{
+    buildings_roi3
+    {
+        type triSurfaceMesh;
+        file "buildings_roi3.stl";
+    }
+
+    ground_roi3
+    {
+        type triSurfaceMesh;
+        file "ground_roi3.stl";
+    }
+
+    crown_1294982
+    {
+        type triSurfaceMesh;
+        file "crown_1294982.stl";
+    }
+
+    crown_1295171
+    {
+        type triSurfaceMesh;
+        file "crown_1295171.stl";
+    }
+
+    crown_1295457
+    {
+        type triSurfaceMesh;
+        file "crown_1295457.stl";
+    }
+
+    crown_1296199
+    {
+        type triSurfaceMesh;
+        file "crown_1296199.stl";
+    }
+
+    crown_1296421
+    {
+        type triSurfaceMesh;
+        file "crown_1296421.stl";
+    }
+
+    crown_1296641
+    {
+        type triSurfaceMesh;
+        file "crown_1296641.stl";
+    }
+
+    crown_1297613
+    {
+        type triSurfaceMesh;
+        file "crown_1297613.stl";
+    }
+
+    crown_1298190
+    {
+        type triSurfaceMesh;
+        file "crown_1298190.stl";
+    }
+
+    crown_1298349
+    {
+        type triSurfaceMesh;
+        file "crown_1298349.stl";
+    }
+
+    crown_1298420
+    {
+        type triSurfaceMesh;
+        file "crown_1298420.stl";
+    }
+
+    crown_1298771
+    {
+        type triSurfaceMesh;
+        file "crown_1298771.stl";
+    }
+
+    crown_1299773
+    {
+        type triSurfaceMesh;
+        file "crown_1299773.stl";
+    }
+
+    crown_1300043
+    {
+        type triSurfaceMesh;
+        file "crown_1300043.stl";
+    }
+
+    crown_1300179
+    {
+        type triSurfaceMesh;
+        file "crown_1300179.stl";
+    }
+
+    crown_1300803
+    {
+        type triSurfaceMesh;
+        file "crown_1300803.stl";
+    }
+
+    crown_1301513
+    {
+        type triSurfaceMesh;
+        file "crown_1301513.stl";
+    }
+
+    crown_1301532
+    {
+        type triSurfaceMesh;
+        file "crown_1301532.stl";
+    }
+
+    crown_1301862
+    {
+        type triSurfaceMesh;
+        file "crown_1301862.stl";
+    }
+
+    crown_1302049
+    {
+        type triSurfaceMesh;
+        file "crown_1302049.stl";
+    }
+
+    crown_1302257
+    {
+        type triSurfaceMesh;
+        file "crown_1302257.stl";
+    }
+
+    crown_1302352
+    {
+        type triSurfaceMesh;
+        file "crown_1302352.stl";
+    }
+
+    crown_1302399
+    {
+        type triSurfaceMesh;
+        file "crown_1302399.stl";
+    }
+
+    crown_1302837
+    {
+        type triSurfaceMesh;
+        file "crown_1302837.stl";
+    }
+
+    crown_1303637
+    {
+        type triSurfaceMesh;
+        file "crown_1303637.stl";
+    }
+
+    crown_1303787
+    {
+        type triSurfaceMesh;
+        file "crown_1303787.stl";
+    }
+
+    crown_1304280
+    {
+        type triSurfaceMesh;
+        file "crown_1304280.stl";
+    }
+
+    crown_1304396
+    {
+        type triSurfaceMesh;
+        file "crown_1304396.stl";
+    }
+
+    crown_1304589
+    {
+        type triSurfaceMesh;
+        file "crown_1304589.stl";
+    }
+
+    crown_1304650
+    {
+        type triSurfaceMesh;
+        file "crown_1304650.stl";
+    }
+
+    crown_1305026
+    {
+        type triSurfaceMesh;
+        file "crown_1305026.stl";
+    }
+
+    crown_1305221
+    {
+        type triSurfaceMesh;
+        file "crown_1305221.stl";
+    }
+
+    crown_1306195
+    {
+        type triSurfaceMesh;
+        file "crown_1306195.stl";
+    }
+
+    crown_1306486
+    {
+        type triSurfaceMesh;
+        file "crown_1306486.stl";
+    }
+
+    crown_1306788
+    {
+        type triSurfaceMesh;
+        file "crown_1306788.stl";
+    }
+
+    crown_1307083
+    {
+        type triSurfaceMesh;
+        file "crown_1307083.stl";
+    }
+
+    crown_1307424
+    {
+        type triSurfaceMesh;
+        file "crown_1307424.stl";
+    }
+
+    crown_1307866
+    {
+        type triSurfaceMesh;
+        file "crown_1307866.stl";
+    }
+
+    crown_1308195
+    {
+        type triSurfaceMesh;
+        file "crown_1308195.stl";
+    }
+
+    crown_1308400
+    {
+        type triSurfaceMesh;
+        file "crown_1308400.stl";
+    }
+
+    crown_1309109
+    {
+        type triSurfaceMesh;
+        file "crown_1309109.stl";
+    }
+
+    crown_1309490
+    {
+        type triSurfaceMesh;
+        file "crown_1309490.stl";
+    }
+
+    crown_1309644
+    {
+        type triSurfaceMesh;
+        file "crown_1309644.stl";
+    }
+
+    crown_1309768
+    {
+        type triSurfaceMesh;
+        file "crown_1309768.stl";
+    }
+
+    crown_1310056
+    {
+        type triSurfaceMesh;
+        file "crown_1310056.stl";
+    }
+
+    crown_1310333
+    {
+        type triSurfaceMesh;
+        file "crown_1310333.stl";
+    }
+
+    crown_1310351
+    {
+        type triSurfaceMesh;
+        file "crown_1310351.stl";
+    }
+
+    crown_1310926
+    {
+        type triSurfaceMesh;
+        file "crown_1310926.stl";
+    }
+
+    crown_1311222
+    {
+        type triSurfaceMesh;
+        file "crown_1311222.stl";
+    }
+
+    crown_1311686
+    {
+        type triSurfaceMesh;
+        file "crown_1311686.stl";
+    }
+
+    crown_1311701
+    {
+        type triSurfaceMesh;
+        file "crown_1311701.stl";
+    }
+
+    crown_1311925
+    {
+        type triSurfaceMesh;
+        file "crown_1311925.stl";
+    }
+
+    crown_1312148
+    {
+        type triSurfaceMesh;
+        file "crown_1312148.stl";
+    }
+
+    crown_1312588
+    {
+        type triSurfaceMesh;
+        file "crown_1312588.stl";
+    }
+
+    crown_1313058
+    {
+        type triSurfaceMesh;
+        file "crown_1313058.stl";
+    }
+
+    crown_1313176
+    {
+        type triSurfaceMesh;
+        file "crown_1313176.stl";
+    }
+
+    crown_1313493
+    {
+        type triSurfaceMesh;
+        file "crown_1313493.stl";
+    }
+
+    crown_1313574
+    {
+        type triSurfaceMesh;
+        file "crown_1313574.stl";
+    }
+
+    crown_1313577
+    {
+        type triSurfaceMesh;
+        file "crown_1313577.stl";
+    }
+
+    crown_1314815
+    {
+        type triSurfaceMesh;
+        file "crown_1314815.stl";
+    }
+
+    crown_1315040
+    {
+        type triSurfaceMesh;
+        file "crown_1315040.stl";
+    }
+
+    crown_1315384
+    {
+        type triSurfaceMesh;
+        file "crown_1315384.stl";
+    }
+
+    crown_1315560
+    {
+        type triSurfaceMesh;
+        file "crown_1315560.stl";
+    }
+
+    crown_1315814
+    {
+        type triSurfaceMesh;
+        file "crown_1315814.stl";
+    }
+
+    crown_1316329
+    {
+        type triSurfaceMesh;
+        file "crown_1316329.stl";
+    }
+
+    crown_1316698
+    {
+        type triSurfaceMesh;
+        file "crown_1316698.stl";
+    }
+
+    crown_1317377
+    {
+        type triSurfaceMesh;
+        file "crown_1317377.stl";
+    }
+
+    crown_1317629
+    {
+        type triSurfaceMesh;
+        file "crown_1317629.stl";
+    }
+
+    crown_1318513
+    {
+        type triSurfaceMesh;
+        file "crown_1318513.stl";
+    }
+
+    crown_1318665
+    {
+        type triSurfaceMesh;
+        file "crown_1318665.stl";
+    }
+
+    crown_1318723
+    {
+        type triSurfaceMesh;
+        file "crown_1318723.stl";
+    }
+
+    crown_1318920
+    {
+        type triSurfaceMesh;
+        file "crown_1318920.stl";
+    }
+
+    crown_1319447
+    {
+        type triSurfaceMesh;
+        file "crown_1319447.stl";
+    }
+
+    crown_1319678
+    {
+        type triSurfaceMesh;
+        file "crown_1319678.stl";
+    }
+
+    crown_1320265
+    {
+        type triSurfaceMesh;
+        file "crown_1320265.stl";
+    }
+
+    crown_1320378
+    {
+        type triSurfaceMesh;
+        file "crown_1320378.stl";
+    }
+
+    crown_1320394
+    {
+        type triSurfaceMesh;
+        file "crown_1320394.stl";
+    }
+
+    crown_1320698
+    {
+        type triSurfaceMesh;
+        file "crown_1320698.stl";
+    }
+
+    crown_1320744
+    {
+        type triSurfaceMesh;
+        file "crown_1320744.stl";
+    }
+
+    crown_1321148
+    {
+        type triSurfaceMesh;
+        file "crown_1321148.stl";
+    }
+
+    crown_1321174
+    {
+        type triSurfaceMesh;
+        file "crown_1321174.stl";
+    }
+
+    crown_1321412
+    {
+        type triSurfaceMesh;
+        file "crown_1321412.stl";
+    }
+
+    crown_1321933
+    {
+        type triSurfaceMesh;
+        file "crown_1321933.stl";
+    }
+
+    crown_1321935
+    {
+        type triSurfaceMesh;
+        file "crown_1321935.stl";
+    }
+
+    crown_1322090
+    {
+        type triSurfaceMesh;
+        file "crown_1322090.stl";
+    }
+
+    crown_1322467
+    {
+        type triSurfaceMesh;
+        file "crown_1322467.stl";
+    }
+
+    crown_1322576
+    {
+        type triSurfaceMesh;
+        file "crown_1322576.stl";
+    }
+
+    crown_1322829
+    {
+        type triSurfaceMesh;
+        file "crown_1322829.stl";
+    }
+
+    crown_1323486
+    {
+        type triSurfaceMesh;
+        file "crown_1323486.stl";
+    }
+
+    crown_1323609
+    {
+        type triSurfaceMesh;
+        file "crown_1323609.stl";
+    }
+
+    crown_1323699
+    {
+        type triSurfaceMesh;
+        file "crown_1323699.stl";
+    }
+
+    crown_1323906
+    {
+        type triSurfaceMesh;
+        file "crown_1323906.stl";
+    }
+
+    crown_1325112
+    {
+        type triSurfaceMesh;
+        file "crown_1325112.stl";
+    }
+
+    crown_1325334
+    {
+        type triSurfaceMesh;
+        file "crown_1325334.stl";
+    }
+
+    crown_1326092
+    {
+        type triSurfaceMesh;
+        file "crown_1326092.stl";
+    }
+
+    crown_1326439
+    {
+        type triSurfaceMesh;
+        file "crown_1326439.stl";
+    }
+
+    crown_1326489
+    {
+        type triSurfaceMesh;
+        file "crown_1326489.stl";
+    }
+
+    crown_1327621
+    {
+        type triSurfaceMesh;
+        file "crown_1327621.stl";
+    }
+
+    crown_1327770
+    {
+        type triSurfaceMesh;
+        file "crown_1327770.stl";
+    }
+
+    crown_1328055
+    {
+        type triSurfaceMesh;
+        file "crown_1328055.stl";
+    }
+
+    crown_1328284
+    {
+        type triSurfaceMesh;
+        file "crown_1328284.stl";
+    }
+
+    crown_1328946
+    {
+        type triSurfaceMesh;
+        file "crown_1328946.stl";
+    }
+
+    crown_1329182
+    {
+        type triSurfaceMesh;
+        file "crown_1329182.stl";
+    }
+
+    crown_1329392
+    {
+        type triSurfaceMesh;
+        file "crown_1329392.stl";
+    }
+
+    crown_1329458
+    {
+        type triSurfaceMesh;
+        file "crown_1329458.stl";
+    }
+
+    crown_1329544
+    {
+        type triSurfaceMesh;
+        file "crown_1329544.stl";
+    }
+
+    crown_1329613
+    {
+        type triSurfaceMesh;
+        file "crown_1329613.stl";
+    }
+
+    crown_1329623
+    {
+        type triSurfaceMesh;
+        file "crown_1329623.stl";
+    }
+
+    crown_1330240
+    {
+        type triSurfaceMesh;
+        file "crown_1330240.stl";
+    }
+
+    crown_1330489
+    {
+        type triSurfaceMesh;
+        file "crown_1330489.stl";
+    }
+
+    crown_1330765
+    {
+        type triSurfaceMesh;
+        file "crown_1330765.stl";
+    }
+
+    crown_1330985
+    {
+        type triSurfaceMesh;
+        file "crown_1330985.stl";
+    }
+
+    crown_1331004
+    {
+        type triSurfaceMesh;
+        file "crown_1331004.stl";
+    }
+
+    crown_1331305
+    {
+        type triSurfaceMesh;
+        file "crown_1331305.stl";
+    }
+
+    crown_1331752
+    {
+        type triSurfaceMesh;
+        file "crown_1331752.stl";
+    }
+
+    crown_1331979
+    {
+        type triSurfaceMesh;
+        file "crown_1331979.stl";
+    }
+
+    crown_1332006
+    {
+        type triSurfaceMesh;
+        file "crown_1332006.stl";
+    }
+
+    crown_1332410
+    {
+        type triSurfaceMesh;
+        file "crown_1332410.stl";
+    }
+
+    crown_1332640
+    {
+        type triSurfaceMesh;
+        file "crown_1332640.stl";
+    }
+
+    crown_1333669
+    {
+        type triSurfaceMesh;
+        file "crown_1333669.stl";
+    }
+
+    crown_1334747
+    {
+        type triSurfaceMesh;
+        file "crown_1334747.stl";
+    }
+
+    crown_1334846
+    {
+        type triSurfaceMesh;
+        file "crown_1334846.stl";
+    }
+
+    crown_1336235
+    {
+        type triSurfaceMesh;
+        file "crown_1336235.stl";
+    }
+
+    crown_1336382
+    {
+        type triSurfaceMesh;
+        file "crown_1336382.stl";
+    }
+
+    crown_1336457
+    {
+        type triSurfaceMesh;
+        file "crown_1336457.stl";
+    }
+
+    crown_1336515
+    {
+        type triSurfaceMesh;
+        file "crown_1336515.stl";
+    }
+
+    crown_1337831
+    {
+        type triSurfaceMesh;
+        file "crown_1337831.stl";
+    }
+
+    crown_1338131
+    {
+        type triSurfaceMesh;
+        file "crown_1338131.stl";
+    }
+
+    crown_1338399
+    {
+        type triSurfaceMesh;
+        file "crown_1338399.stl";
+    }
+
+    crown_1338816
+    {
+        type triSurfaceMesh;
+        file "crown_1338816.stl";
+    }
+
+    crown_1339091
+    {
+        type triSurfaceMesh;
+        file "crown_1339091.stl";
+    }
+
+    crown_1339751
+    {
+        type triSurfaceMesh;
+        file "crown_1339751.stl";
+    }
+
+    crown_1340200
+    {
+        type triSurfaceMesh;
+        file "crown_1340200.stl";
+    }
+
+    crown_1340280
+    {
+        type triSurfaceMesh;
+        file "crown_1340280.stl";
+    }
+
+    crown_1340316
+    {
+        type triSurfaceMesh;
+        file "crown_1340316.stl";
+    }
+
+    crown_1340896
+    {
+        type triSurfaceMesh;
+        file "crown_1340896.stl";
+    }
+
+    crown_1342107
+    {
+        type triSurfaceMesh;
+        file "crown_1342107.stl";
+    }
+
+    crown_1342182
+    {
+        type triSurfaceMesh;
+        file "crown_1342182.stl";
+    }
+
+    crown_1342524
+    {
+        type triSurfaceMesh;
+        file "crown_1342524.stl";
+    }
+
+    crown_1343808
+    {
+        type triSurfaceMesh;
+        file "crown_1343808.stl";
+    }
+
+    crown_1344844
+    {
+        type triSurfaceMesh;
+        file "crown_1344844.stl";
+    }
+
+    crown_1344965
+    {
+        type triSurfaceMesh;
+        file "crown_1344965.stl";
+    }
+
+    crown_1345183
+    {
+        type triSurfaceMesh;
+        file "crown_1345183.stl";
+    }
+
+    crown_1345228
+    {
+        type triSurfaceMesh;
+        file "crown_1345228.stl";
+    }
+
+    crown_1345447
+    {
+        type triSurfaceMesh;
+        file "crown_1345447.stl";
+    }
+
+    crown_1347115
+    {
+        type triSurfaceMesh;
+        file "crown_1347115.stl";
+    }
+
+    crown_1347270
+    {
+        type triSurfaceMesh;
+        file "crown_1347270.stl";
+    }
+
+    crown_1347640
+    {
+        type triSurfaceMesh;
+        file "crown_1347640.stl";
+    }
+
+    crown_1347717
+    {
+        type triSurfaceMesh;
+        file "crown_1347717.stl";
+    }
+
+    crown_1348039
+    {
+        type triSurfaceMesh;
+        file "crown_1348039.stl";
+    }
+
+    crown_1348141
+    {
+        type triSurfaceMesh;
+        file "crown_1348141.stl";
+    }
+
+    crown_1348384
+    {
+        type triSurfaceMesh;
+        file "crown_1348384.stl";
+    }
+
+    crown_1348633
+    {
+        type triSurfaceMesh;
+        file "crown_1348633.stl";
+    }
+
+    crown_1348866
+    {
+        type triSurfaceMesh;
+        file "crown_1348866.stl";
+    }
+
+    crown_1349649
+    {
+        type triSurfaceMesh;
+        file "crown_1349649.stl";
+    }
+
+    crown_1349912
+    {
+        type triSurfaceMesh;
+        file "crown_1349912.stl";
+    }
+
+    crown_1350388
+    {
+        type triSurfaceMesh;
+        file "crown_1350388.stl";
+    }
+
+    crown_1350627
+    {
+        type triSurfaceMesh;
+        file "crown_1350627.stl";
+    }
+
+    crown_1350732
+    {
+        type triSurfaceMesh;
+        file "crown_1350732.stl";
+    }
+
+    crown_1351019
+    {
+        type triSurfaceMesh;
+        file "crown_1351019.stl";
+    }
+
+    crown_1351041
+    {
+        type triSurfaceMesh;
+        file "crown_1351041.stl";
+    }
+
+    crown_1351583
+    {
+        type triSurfaceMesh;
+        file "crown_1351583.stl";
+    }
+
+    crown_1352199
+    {
+        type triSurfaceMesh;
+        file "crown_1352199.stl";
+    }
+
+    crown_1353049
+    {
+        type triSurfaceMesh;
+        file "crown_1353049.stl";
+    }
+
+    crown_1353191
+    {
+        type triSurfaceMesh;
+        file "crown_1353191.stl";
+    }
+
+    crown_1353557
+    {
+        type triSurfaceMesh;
+        file "crown_1353557.stl";
+    }
+
+    crown_1354531
+    {
+        type triSurfaceMesh;
+        file "crown_1354531.stl";
+    }
+
+    crown_1354549
+    {
+        type triSurfaceMesh;
+        file "crown_1354549.stl";
+    }
+
+    crown_1356164
+    {
+        type triSurfaceMesh;
+        file "crown_1356164.stl";
+    }
+
+    crown_1356248
+    {
+        type triSurfaceMesh;
+        file "crown_1356248.stl";
+    }
+
+    crown_1356287
+    {
+        type triSurfaceMesh;
+        file "crown_1356287.stl";
+    }
+
+    crown_1356425
+    {
+        type triSurfaceMesh;
+        file "crown_1356425.stl";
+    }
+
+    crown_1356860
+    {
+        type triSurfaceMesh;
+        file "crown_1356860.stl";
+    }
+
+    crown_1356935
+    {
+        type triSurfaceMesh;
+        file "crown_1356935.stl";
+    }
+
+    crown_1357189
+    {
+        type triSurfaceMesh;
+        file "crown_1357189.stl";
+    }
+
+    crown_1357385
+    {
+        type triSurfaceMesh;
+        file "crown_1357385.stl";
+    }
+
+    crown_1357680
+    {
+        type triSurfaceMesh;
+        file "crown_1357680.stl";
+    }
+
+    crown_1357713
+    {
+        type triSurfaceMesh;
+        file "crown_1357713.stl";
+    }
+
+    crown_1357766
+    {
+        type triSurfaceMesh;
+        file "crown_1357766.stl";
+    }
+
+    crown_1357895
+    {
+        type triSurfaceMesh;
+        file "crown_1357895.stl";
+    }
+
+    crown_1357977
+    {
+        type triSurfaceMesh;
+        file "crown_1357977.stl";
+    }
+
+    crown_1357986
+    {
+        type triSurfaceMesh;
+        file "crown_1357986.stl";
+    }
+
+    crown_1358366
+    {
+        type triSurfaceMesh;
+        file "crown_1358366.stl";
+    }
+
+    crown_1359255
+    {
+        type triSurfaceMesh;
+        file "crown_1359255.stl";
+    }
+
+    crown_1359474
+    {
+        type triSurfaceMesh;
+        file "crown_1359474.stl";
+    }
+
+    crown_1360061
+    {
+        type triSurfaceMesh;
+        file "crown_1360061.stl";
+    }
+
+    crown_1360500
+    {
+        type triSurfaceMesh;
+        file "crown_1360500.stl";
+    }
+
+    crown_1360646
+    {
+        type triSurfaceMesh;
+        file "crown_1360646.stl";
+    }
+
+    crown_1361593
+    {
+        type triSurfaceMesh;
+        file "crown_1361593.stl";
+    }
+
+    crown_1361683
+    {
+        type triSurfaceMesh;
+        file "crown_1361683.stl";
+    }
+
+    crown_1361913
+    {
+        type triSurfaceMesh;
+        file "crown_1361913.stl";
+    }
+
+    crown_1363203
+    {
+        type triSurfaceMesh;
+        file "crown_1363203.stl";
+    }
+
+    crown_1363633
+    {
+        type triSurfaceMesh;
+        file "crown_1363633.stl";
+    }
+
+    crown_1364346
+    {
+        type triSurfaceMesh;
+        file "crown_1364346.stl";
+    }
+
+    crown_1364871
+    {
+        type triSurfaceMesh;
+        file "crown_1364871.stl";
+    }
+
+    crown_1365413
+    {
+        type triSurfaceMesh;
+        file "crown_1365413.stl";
+    }
+
+    crown_1365462
+    {
+        type triSurfaceMesh;
+        file "crown_1365462.stl";
+    }
+
+    crown_1366641
+    {
+        type triSurfaceMesh;
+        file "crown_1366641.stl";
+    }
+
+    crown_1366781
+    {
+        type triSurfaceMesh;
+        file "crown_1366781.stl";
+    }
+
+    crown_1367074
+    {
+        type triSurfaceMesh;
+        file "crown_1367074.stl";
+    }
+
+    crown_1367200
+    {
+        type triSurfaceMesh;
+        file "crown_1367200.stl";
+    }
+
+    crown_1369412
+    {
+        type triSurfaceMesh;
+        file "crown_1369412.stl";
+    }
+
+    crown_1369467
+    {
+        type triSurfaceMesh;
+        file "crown_1369467.stl";
+    }
+
+    crown_1369841
+    {
+        type triSurfaceMesh;
+        file "crown_1369841.stl";
+    }
+
+    crown_1369868
+    {
+        type triSurfaceMesh;
+        file "crown_1369868.stl";
+    }
+
+    crown_1370061
+    {
+        type triSurfaceMesh;
+        file "crown_1370061.stl";
+    }
+
+    crown_1372229
+    {
+        type triSurfaceMesh;
+        file "crown_1372229.stl";
+    }
+
+    crown_1372416
+    {
+        type triSurfaceMesh;
+        file "crown_1372416.stl";
+    }
+
+    crown_1372740
+    {
+        type triSurfaceMesh;
+        file "crown_1372740.stl";
+    }
+
+    crown_1372848
+    {
+        type triSurfaceMesh;
+        file "crown_1372848.stl";
+    }
+
+    crown_1373833
+    {
+        type triSurfaceMesh;
+        file "crown_1373833.stl";
+    }
+
+    crown_1375064
+    {
+        type triSurfaceMesh;
+        file "crown_1375064.stl";
+    }
+
+    crown_1375280
+    {
+        type triSurfaceMesh;
+        file "crown_1375280.stl";
+    }
+
+    crown_1375768
+    {
+        type triSurfaceMesh;
+        file "crown_1375768.stl";
+    }
+
+    crown_1375935
+    {
+        type triSurfaceMesh;
+        file "crown_1375935.stl";
+    }
+
+    crown_1375972
+    {
+        type triSurfaceMesh;
+        file "crown_1375972.stl";
+    }
+
+    crown_1377482
+    {
+        type triSurfaceMesh;
+        file "crown_1377482.stl";
+    }
+
+    crown_1378047
+    {
+        type triSurfaceMesh;
+        file "crown_1378047.stl";
+    }
+
+    crown_1378135
+    {
+        type triSurfaceMesh;
+        file "crown_1378135.stl";
+    }
+
+    crown_1378358
+    {
+        type triSurfaceMesh;
+        file "crown_1378358.stl";
+    }
+
+    crown_1378877
+    {
+        type triSurfaceMesh;
+        file "crown_1378877.stl";
+    }
+
+    crown_1378978
+    {
+        type triSurfaceMesh;
+        file "crown_1378978.stl";
+    }
+
+    crown_1379243
+    {
+        type triSurfaceMesh;
+        file "crown_1379243.stl";
+    }
+
+    crown_1379857
+    {
+        type triSurfaceMesh;
+        file "crown_1379857.stl";
+    }
+
+    crown_1379995
+    {
+        type triSurfaceMesh;
+        file "crown_1379995.stl";
+    }
+
+    crown_1380315
+    {
+        type triSurfaceMesh;
+        file "crown_1380315.stl";
+    }
+
+    crown_1380409
+    {
+        type triSurfaceMesh;
+        file "crown_1380409.stl";
+    }
+
+    crown_1381061
+    {
+        type triSurfaceMesh;
+        file "crown_1381061.stl";
+    }
+
+    crown_1381278
+    {
+        type triSurfaceMesh;
+        file "crown_1381278.stl";
+    }
+
+    crown_1381820
+    {
+        type triSurfaceMesh;
+        file "crown_1381820.stl";
+    }
+
+    crown_1382047
+    {
+        type triSurfaceMesh;
+        file "crown_1382047.stl";
+    }
+
+    crown_1382053
+    {
+        type triSurfaceMesh;
+        file "crown_1382053.stl";
+    }
+
+    crown_1382057
+    {
+        type triSurfaceMesh;
+        file "crown_1382057.stl";
+    }
+
+    crown_1382089
+    {
+        type triSurfaceMesh;
+        file "crown_1382089.stl";
+    }
+
+    crown_1382221
+    {
+        type triSurfaceMesh;
+        file "crown_1382221.stl";
+    }
+
+    crown_1382286
+    {
+        type triSurfaceMesh;
+        file "crown_1382286.stl";
+    }
+
+    crown_1382319
+    {
+        type triSurfaceMesh;
+        file "crown_1382319.stl";
+    }
+
+    crown_1382772
+    {
+        type triSurfaceMesh;
+        file "crown_1382772.stl";
+    }
+
+    crown_1382786
+    {
+        type triSurfaceMesh;
+        file "crown_1382786.stl";
+    }
+
+    crown_1382947
+    {
+        type triSurfaceMesh;
+        file "crown_1382947.stl";
+    }
+
+    crown_1383078
+    {
+        type triSurfaceMesh;
+        file "crown_1383078.stl";
+    }
+
+    crown_1383307
+    {
+        type triSurfaceMesh;
+        file "crown_1383307.stl";
+    }
+
+    crown_1385246
+    {
+        type triSurfaceMesh;
+        file "crown_1385246.stl";
+    }
+
+    crown_1385251
+    {
+        type triSurfaceMesh;
+        file "crown_1385251.stl";
+    }
+
+    crown_1385495
+    {
+        type triSurfaceMesh;
+        file "crown_1385495.stl";
+    }
+
+    crown_1386077
+    {
+        type triSurfaceMesh;
+        file "crown_1386077.stl";
+    }
+
+    crown_1386523
+    {
+        type triSurfaceMesh;
+        file "crown_1386523.stl";
+    }
+
+    crown_1387495
+    {
+        type triSurfaceMesh;
+        file "crown_1387495.stl";
+    }
+
+    crown_1388242
+    {
+        type triSurfaceMesh;
+        file "crown_1388242.stl";
+    }
+
+    crown_1390022
+    {
+        type triSurfaceMesh;
+        file "crown_1390022.stl";
+    }
+
+    crown_1390180
+    {
+        type triSurfaceMesh;
+        file "crown_1390180.stl";
+    }
+
+    crown_1390225
+    {
+        type triSurfaceMesh;
+        file "crown_1390225.stl";
+    }
+
+    crown_1391228
+    {
+        type triSurfaceMesh;
+        file "crown_1391228.stl";
+    }
+
+    crown_1391619
+    {
+        type triSurfaceMesh;
+        file "crown_1391619.stl";
+    }
+
+    crown_1391746
+    {
+        type triSurfaceMesh;
+        file "crown_1391746.stl";
+    }
+
+    crown_1391914
+    {
+        type triSurfaceMesh;
+        file "crown_1391914.stl";
+    }
+
+    crown_1392216
+    {
+        type triSurfaceMesh;
+        file "crown_1392216.stl";
+    }
+
+    crown_1392252
+    {
+        type triSurfaceMesh;
+        file "crown_1392252.stl";
+    }
+
+    crown_1392332
+    {
+        type triSurfaceMesh;
+        file "crown_1392332.stl";
+    }
+
+    crown_1394460
+    {
+        type triSurfaceMesh;
+        file "crown_1394460.stl";
+    }
+
+    crown_1394555
+    {
+        type triSurfaceMesh;
+        file "crown_1394555.stl";
+    }
+
+    crown_1394666
+    {
+        type triSurfaceMesh;
+        file "crown_1394666.stl";
+    }
+
+    crown_1397385
+    {
+        type triSurfaceMesh;
+        file "crown_1397385.stl";
+    }
+
+    crown_1397703
+    {
+        type triSurfaceMesh;
+        file "crown_1397703.stl";
+    }
+
+    crown_1398166
+    {
+        type triSurfaceMesh;
+        file "crown_1398166.stl";
+    }
+
+    crown_1398451
+    {
+        type triSurfaceMesh;
+        file "crown_1398451.stl";
+    }
+
+    crown_1398772
+    {
+        type triSurfaceMesh;
+        file "crown_1398772.stl";
+    }
+
+    crown_1399035
+    {
+        type triSurfaceMesh;
+        file "crown_1399035.stl";
+    }
+
+    crown_1399566
+    {
+        type triSurfaceMesh;
+        file "crown_1399566.stl";
+    }
+
+    crown_1399765
+    {
+        type triSurfaceMesh;
+        file "crown_1399765.stl";
+    }
+
+    crown_1401147
+    {
+        type triSurfaceMesh;
+        file "crown_1401147.stl";
+    }
+
+    crown_1401428
+    {
+        type triSurfaceMesh;
+        file "crown_1401428.stl";
+    }
+
+    crown_1402078
+    {
+        type triSurfaceMesh;
+        file "crown_1402078.stl";
+    }
+
+    crown_1402397
+    {
+        type triSurfaceMesh;
+        file "crown_1402397.stl";
+    }
+
+    crown_1402668
+    {
+        type triSurfaceMesh;
+        file "crown_1402668.stl";
+    }
+
+    crown_1403483
+    {
+        type triSurfaceMesh;
+        file "crown_1403483.stl";
+    }
+
+    crown_1403744
+    {
+        type triSurfaceMesh;
+        file "crown_1403744.stl";
+    }
+
+    crown_1404350
+    {
+        type triSurfaceMesh;
+        file "crown_1404350.stl";
+    }
+
+    crown_1404575
+    {
+        type triSurfaceMesh;
+        file "crown_1404575.stl";
+    }
+
+    crown_1404946
+    {
+        type triSurfaceMesh;
+        file "crown_1404946.stl";
+    }
+
+    crown_1405665
+    {
+        type triSurfaceMesh;
+        file "crown_1405665.stl";
+    }
+
+    crown_1406036
+    {
+        type triSurfaceMesh;
+        file "crown_1406036.stl";
+    }
+
+    crown_1406113
+    {
+        type triSurfaceMesh;
+        file "crown_1406113.stl";
+    }
+
+    crown_1406586
+    {
+        type triSurfaceMesh;
+        file "crown_1406586.stl";
+    }
+
+    crown_1406925
+    {
+        type triSurfaceMesh;
+        file "crown_1406925.stl";
+    }
+
+    crown_1407038
+    {
+        type triSurfaceMesh;
+        file "crown_1407038.stl";
+    }
+
+    crown_1407124
+    {
+        type triSurfaceMesh;
+        file "crown_1407124.stl";
+    }
+
+    crown_1407156
+    {
+        type triSurfaceMesh;
+        file "crown_1407156.stl";
+    }
+
+    crown_1407493
+    {
+        type triSurfaceMesh;
+        file "crown_1407493.stl";
+    }
+
+    crown_1408073
+    {
+        type triSurfaceMesh;
+        file "crown_1408073.stl";
+    }
+
+    crown_1408241
+    {
+        type triSurfaceMesh;
+        file "crown_1408241.stl";
+    }
+
+    crown_1408288
+    {
+        type triSurfaceMesh;
+        file "crown_1408288.stl";
+    }
+
+    crown_1408411
+    {
+        type triSurfaceMesh;
+        file "crown_1408411.stl";
+    }
+
+    crown_1408571
+    {
+        type triSurfaceMesh;
+        file "crown_1408571.stl";
+    }
+
+    crown_1408644
+    {
+        type triSurfaceMesh;
+        file "crown_1408644.stl";
+    }
+
+    crown_1409078
+    {
+        type triSurfaceMesh;
+        file "crown_1409078.stl";
+    }
+
+    crown_1409404
+    {
+        type triSurfaceMesh;
+        file "crown_1409404.stl";
+    }
+
+    crown_1410607
+    {
+        type triSurfaceMesh;
+        file "crown_1410607.stl";
+    }
+
+    crown_1410943
+    {
+        type triSurfaceMesh;
+        file "crown_1410943.stl";
+    }
+
+    crown_1410964
+    {
+        type triSurfaceMesh;
+        file "crown_1410964.stl";
+    }
+
+    crown_1411245
+    {
+        type triSurfaceMesh;
+        file "crown_1411245.stl";
+    }
+
+    crown_1411895
+    {
+        type triSurfaceMesh;
+        file "crown_1411895.stl";
+    }
+
+    crown_1412245
+    {
+        type triSurfaceMesh;
+        file "crown_1412245.stl";
+    }
+
+    crown_1412481
+    {
+        type triSurfaceMesh;
+        file "crown_1412481.stl";
+    }
+
+    crown_1412653
+    {
+        type triSurfaceMesh;
+        file "crown_1412653.stl";
+    }
+
+    crown_1412713
+    {
+        type triSurfaceMesh;
+        file "crown_1412713.stl";
+    }
+
+    crown_1413091
+    {
+        type triSurfaceMesh;
+        file "crown_1413091.stl";
+    }
+
+    crown_1413166
+    {
+        type triSurfaceMesh;
+        file "crown_1413166.stl";
+    }
+
+    crown_1413276
+    {
+        type triSurfaceMesh;
+        file "crown_1413276.stl";
+    }
+
+    crown_1413404
+    {
+        type triSurfaceMesh;
+        file "crown_1413404.stl";
+    }
+
+    crown_1413504
+    {
+        type triSurfaceMesh;
+        file "crown_1413504.stl";
+    }
+
+    crown_1413544
+    {
+        type triSurfaceMesh;
+        file "crown_1413544.stl";
+    }
+
+    crown_1413634
+    {
+        type triSurfaceMesh;
+        file "crown_1413634.stl";
+    }
+
+    crown_1413955
+    {
+        type triSurfaceMesh;
+        file "crown_1413955.stl";
+    }
+
+    crown_1414603
+    {
+        type triSurfaceMesh;
+        file "crown_1414603.stl";
+    }
+
+    crown_1416071
+    {
+        type triSurfaceMesh;
+        file "crown_1416071.stl";
+    }
+
+    crown_1416800
+    {
+        type triSurfaceMesh;
+        file "crown_1416800.stl";
+    }
+
+    crown_1416929
+    {
+        type triSurfaceMesh;
+        file "crown_1416929.stl";
+    }
+
+    crown_1418364
+    {
+        type triSurfaceMesh;
+        file "crown_1418364.stl";
+    }
+
+    crown_1418636
+    {
+        type triSurfaceMesh;
+        file "crown_1418636.stl";
+    }
+
+    crown_1419398
+    {
+        type triSurfaceMesh;
+        file "crown_1419398.stl";
+    }
+
+    crown_1420933
+    {
+        type triSurfaceMesh;
+        file "crown_1420933.stl";
+    }
+
+    crown_1421046
+    {
+        type triSurfaceMesh;
+        file "crown_1421046.stl";
+    }
+
+    crown_1421064
+    {
+        type triSurfaceMesh;
+        file "crown_1421064.stl";
+    }
+
+    crown_1422402
+    {
+        type triSurfaceMesh;
+        file "crown_1422402.stl";
+    }
+
+    crown_1422655
+    {
+        type triSurfaceMesh;
+        file "crown_1422655.stl";
+    }
+
+    crown_1422812
+    {
+        type triSurfaceMesh;
+        file "crown_1422812.stl";
+    }
+
+    crown_1422983
+    {
+        type triSurfaceMesh;
+        file "crown_1422983.stl";
+    }
+
+    crown_1424080
+    {
+        type triSurfaceMesh;
+        file "crown_1424080.stl";
+    }
+
+    crown_1424769
+    {
+        type triSurfaceMesh;
+        file "crown_1424769.stl";
+    }
+
+    crown_1425383
+    {
+        type triSurfaceMesh;
+        file "crown_1425383.stl";
+    }
+
+    crown_1425872
+    {
+        type triSurfaceMesh;
+        file "crown_1425872.stl";
+    }
+
+    crown_1425998
+    {
+        type triSurfaceMesh;
+        file "crown_1425998.stl";
+    }
+
+    crown_1426576
+    {
+        type triSurfaceMesh;
+        file "crown_1426576.stl";
+    }
+
+    crown_1426742
+    {
+        type triSurfaceMesh;
+        file "crown_1426742.stl";
+    }
+
+    crown_1427000
+    {
+        type triSurfaceMesh;
+        file "crown_1427000.stl";
+    }
+
+    crown_1427685
+    {
+        type triSurfaceMesh;
+        file "crown_1427685.stl";
+    }
+
+    crown_1427731
+    {
+        type triSurfaceMesh;
+        file "crown_1427731.stl";
+    }
+
+    crown_1427759
+    {
+        type triSurfaceMesh;
+        file "crown_1427759.stl";
+    }
+
+    crown_1429728
+    {
+        type triSurfaceMesh;
+        file "crown_1429728.stl";
+    }
+
+    crown_1430121
+    {
+        type triSurfaceMesh;
+        file "crown_1430121.stl";
+    }
+
+    crown_1431061
+    {
+        type triSurfaceMesh;
+        file "crown_1431061.stl";
+    }
+
+    crown_1431267
+    {
+        type triSurfaceMesh;
+        file "crown_1431267.stl";
+    }
+
+    crown_1431510
+    {
+        type triSurfaceMesh;
+        file "crown_1431510.stl";
+    }
+
+    crown_1431781
+    {
+        type triSurfaceMesh;
+        file "crown_1431781.stl";
+    }
+
+    crown_1432172
+    {
+        type triSurfaceMesh;
+        file "crown_1432172.stl";
+    }
+
+    crown_1433411
+    {
+        type triSurfaceMesh;
+        file "crown_1433411.stl";
+    }
+
+    crown_1433454
+    {
+        type triSurfaceMesh;
+        file "crown_1433454.stl";
+    }
+
+    crown_1434671
+    {
+        type triSurfaceMesh;
+        file "crown_1434671.stl";
+    }
+
+    crown_1434775
+    {
+        type triSurfaceMesh;
+        file "crown_1434775.stl";
+    }
+
+    crown_1435606
+    {
+        type triSurfaceMesh;
+        file "crown_1435606.stl";
+    }
+
+    crown_1435735
+    {
+        type triSurfaceMesh;
+        file "crown_1435735.stl";
+    }
+
+    crown_1435874
+    {
+        type triSurfaceMesh;
+        file "crown_1435874.stl";
+    }
+
+    crown_1435917
+    {
+        type triSurfaceMesh;
+        file "crown_1435917.stl";
+    }
+
+    crown_1436321
+    {
+        type triSurfaceMesh;
+        file "crown_1436321.stl";
+    }
+
+    crown_1436450
+    {
+        type triSurfaceMesh;
+        file "crown_1436450.stl";
+    }
+
+    crown_1436664
+    {
+        type triSurfaceMesh;
+        file "crown_1436664.stl";
+    }
+
+    crown_1436803
+    {
+        type triSurfaceMesh;
+        file "crown_1436803.stl";
+    }
+
+    crown_1437108
+    {
+        type triSurfaceMesh;
+        file "crown_1437108.stl";
+    }
+
+    crown_1437372
+    {
+        type triSurfaceMesh;
+        file "crown_1437372.stl";
+    }
+
+    crown_1437600
+    {
+        type triSurfaceMesh;
+        file "crown_1437600.stl";
+    }
+
+    crown_1437819
+    {
+        type triSurfaceMesh;
+        file "crown_1437819.stl";
+    }
+
+    crown_1438294
+    {
+        type triSurfaceMesh;
+        file "crown_1438294.stl";
+    }
+
+    crown_1438559
+    {
+        type triSurfaceMesh;
+        file "crown_1438559.stl";
+    }
+
+    crown_1439057
+    {
+        type triSurfaceMesh;
+        file "crown_1439057.stl";
+    }
+
+    crown_1439149
+    {
+        type triSurfaceMesh;
+        file "crown_1439149.stl";
+    }
+
+    crown_1439319
+    {
+        type triSurfaceMesh;
+        file "crown_1439319.stl";
+    }
+
+    crown_1439355
+    {
+        type triSurfaceMesh;
+        file "crown_1439355.stl";
+    }
+
+    crown_1439625
+    {
+        type triSurfaceMesh;
+        file "crown_1439625.stl";
+    }
+
+    crown_1439989
+    {
+        type triSurfaceMesh;
+        file "crown_1439989.stl";
+    }
+
+    crown_1440123
+    {
+        type triSurfaceMesh;
+        file "crown_1440123.stl";
+    }
+
+    crown_1440797
+    {
+        type triSurfaceMesh;
+        file "crown_1440797.stl";
+    }
+
+    crown_1440945
+    {
+        type triSurfaceMesh;
+        file "crown_1440945.stl";
+    }
+
+    crown_1441494
+    {
+        type triSurfaceMesh;
+        file "crown_1441494.stl";
+    }
+
+    crown_1442107
+    {
+        type triSurfaceMesh;
+        file "crown_1442107.stl";
+    }
+
+    crown_1442423
+    {
+        type triSurfaceMesh;
+        file "crown_1442423.stl";
+    }
+
+    crown_1442930
+    {
+        type triSurfaceMesh;
+        file "crown_1442930.stl";
+    }
+
+    crown_1443394
+    {
+        type triSurfaceMesh;
+        file "crown_1443394.stl";
+    }
+
+    crown_1444557
+    {
+        type triSurfaceMesh;
+        file "crown_1444557.stl";
+    }
+
+    crown_1445217
+    {
+        type triSurfaceMesh;
+        file "crown_1445217.stl";
+    }
+
+    crown_1445337
+    {
+        type triSurfaceMesh;
+        file "crown_1445337.stl";
+    }
+
+    crown_1446269
+    {
+        type triSurfaceMesh;
+        file "crown_1446269.stl";
+    }
+
+    crown_1446842
+    {
+        type triSurfaceMesh;
+        file "crown_1446842.stl";
+    }
+
+    crown_1446987
+    {
+        type triSurfaceMesh;
+        file "crown_1446987.stl";
+    }
+
+    crown_1447383
+    {
+        type triSurfaceMesh;
+        file "crown_1447383.stl";
+    }
+
+    crown_1447701
+    {
+        type triSurfaceMesh;
+        file "crown_1447701.stl";
+    }
+
+    crown_1448193
+    {
+        type triSurfaceMesh;
+        file "crown_1448193.stl";
+    }
+
+    crown_1448245
+    {
+        type triSurfaceMesh;
+        file "crown_1448245.stl";
+    }
+
+    crown_1448394
+    {
+        type triSurfaceMesh;
+        file "crown_1448394.stl";
+    }
+
+    crown_1448561
+    {
+        type triSurfaceMesh;
+        file "crown_1448561.stl";
+    }
+
+    crown_1449105
+    {
+        type triSurfaceMesh;
+        file "crown_1449105.stl";
+    }
+
+    crown_1449646
+    {
+        type triSurfaceMesh;
+        file "crown_1449646.stl";
+    }
+
+    crown_1451152
+    {
+        type triSurfaceMesh;
+        file "crown_1451152.stl";
+    }
+
+    crown_1451555
+    {
+        type triSurfaceMesh;
+        file "crown_1451555.stl";
+    }
+
+    crown_1452235
+    {
+        type triSurfaceMesh;
+        file "crown_1452235.stl";
+    }
+
+    crown_1454563
+    {
+        type triSurfaceMesh;
+        file "crown_1454563.stl";
+    }
+
+    crown_1454842
+    {
+        type triSurfaceMesh;
+        file "crown_1454842.stl";
+    }
+
+    crown_1454848
+    {
+        type triSurfaceMesh;
+        file "crown_1454848.stl";
+    }
+
+    crown_1455565
+    {
+        type triSurfaceMesh;
+        file "crown_1455565.stl";
+    }
+
+    crown_1455608
+    {
+        type triSurfaceMesh;
+        file "crown_1455608.stl";
+    }
+
+    crown_1455833
+    {
+        type triSurfaceMesh;
+        file "crown_1455833.stl";
+    }
+
+    crown_1456207
+    {
+        type triSurfaceMesh;
+        file "crown_1456207.stl";
+    }
+
+    crown_1456592
+    {
+        type triSurfaceMesh;
+        file "crown_1456592.stl";
+    }
+
+    crown_1456833
+    {
+        type triSurfaceMesh;
+        file "crown_1456833.stl";
+    }
+
+    crown_1457203
+    {
+        type triSurfaceMesh;
+        file "crown_1457203.stl";
+    }
+
+    crown_1457214
+    {
+        type triSurfaceMesh;
+        file "crown_1457214.stl";
+    }
+
+    crown_2835284
+    {
+        type triSurfaceMesh;
+        file "crown_2835284.stl";
+    }
+
+    crown_2835285
+    {
+        type triSurfaceMesh;
+        file "crown_2835285.stl";
+    }
+
+    crown_2835366
+    {
+        type triSurfaceMesh;
+        file "crown_2835366.stl";
+    }
+
+    crown_2835715
+    {
+        type triSurfaceMesh;
+        file "crown_2835715.stl";
+    }
+
+    crown_2835716
+    {
+        type triSurfaceMesh;
+        file "crown_2835716.stl";
+    }
+
+    crown_2955472
+    {
+        type triSurfaceMesh;
+        file "crown_2955472.stl";
+    }
+
+    crown_2961619
+    {
+        type triSurfaceMesh;
+        file "crown_2961619.stl";
+    }
+
+    crown_3403087
+    {
+        type triSurfaceMesh;
+        file "crown_3403087.stl";
+    }
+
+    crown_4637432
+    {
+        type triSurfaceMesh;
+        file "crown_4637432.stl";
+    }
+
+    crown_4685539
+    {
+        type triSurfaceMesh;
+        file "crown_4685539.stl";
+    }
+
+    crown_4685540
+    {
+        type triSurfaceMesh;
+        file "crown_4685540.stl";
+    }
+
+    crown_4908862
+    {
+        type triSurfaceMesh;
+        file "crown_4908862.stl";
+    }
+
+    crown_4908863
+    {
+        type triSurfaceMesh;
+        file "crown_4908863.stl";
+    }
+
+    crown_4909919
+    {
+        type triSurfaceMesh;
+        file "crown_4909919.stl";
+    }
+
+    crown_4909928
+    {
+        type triSurfaceMesh;
+        file "crown_4909928.stl";
+    }
+
+    crown_4909929
+    {
+        type triSurfaceMesh;
+        file "crown_4909929.stl";
+    }
+
+    crown_4909930
+    {
+        type triSurfaceMesh;
+        file "crown_4909930.stl";
+    }
+
+    crown_4909936
+    {
+        type triSurfaceMesh;
+        file "crown_4909936.stl";
+    }
+
+    crown_4909937
+    {
+        type triSurfaceMesh;
+        file "crown_4909937.stl";
+    }
+
+    crown_4909938
+    {
+        type triSurfaceMesh;
+        file "crown_4909938.stl";
+    }
+
+    crown_4910921
+    {
+        type triSurfaceMesh;
+        file "crown_4910921.stl";
+    }
+
+    crown_4994109
+    {
+        type triSurfaceMesh;
+        file "crown_4994109.stl";
+    }
+
+    crown_4994111
+    {
+        type triSurfaceMesh;
+        file "crown_4994111.stl";
+    }
+
+    crown_4994112
+    {
+        type triSurfaceMesh;
+        file "crown_4994112.stl";
+    }
+
+    crown_4994118
+    {
+        type triSurfaceMesh;
+        file "crown_4994118.stl";
+    }
+
+    crown_4994121
+    {
+        type triSurfaceMesh;
+        file "crown_4994121.stl";
+    }
+
+    crown_4994123
+    {
+        type triSurfaceMesh;
+        file "crown_4994123.stl";
+    }
+
+    crown_4994131
+    {
+        type triSurfaceMesh;
+        file "crown_4994131.stl";
+    }
+
+    crown_4994133
+    {
+        type triSurfaceMesh;
+        file "crown_4994133.stl";
+    }
+
+    crown_5008035
+    {
+        type triSurfaceMesh;
+        file "crown_5008035.stl";
+    }
+
+    crown_5008038
+    {
+        type triSurfaceMesh;
+        file "crown_5008038.stl";
+    }
+
+    crown_5008039
+    {
+        type triSurfaceMesh;
+        file "crown_5008039.stl";
+    }
+
+    crown_5008045
+    {
+        type triSurfaceMesh;
+        file "crown_5008045.stl";
+    }
+
+    crown_5008047
+    {
+        type triSurfaceMesh;
+        file "crown_5008047.stl";
+    }
+
+    crown_5010496
+    {
+        type triSurfaceMesh;
+        file "crown_5010496.stl";
+    }
+
+    crown_5015782
+    {
+        type triSurfaceMesh;
+        file "crown_5015782.stl";
+    }
+
+    crown_5015790
+    {
+        type triSurfaceMesh;
+        file "crown_5015790.stl";
+    }
+
+    crown_5015799
+    {
+        type triSurfaceMesh;
+        file "crown_5015799.stl";
+    }
+
+    crown_5015807
+    {
+        type triSurfaceMesh;
+        file "crown_5015807.stl";
+    }
+
+    crown_5351480
+    {
+        type triSurfaceMesh;
+        file "crown_5351480.stl";
+    }
+
+    crown_5351522
+    {
+        type triSurfaceMesh;
+        file "crown_5351522.stl";
+    }
+
+    crown_5737046
+    {
+        type triSurfaceMesh;
+        file "crown_5737046.stl";
+    }
+
+    crown_5737057
+    {
+        type triSurfaceMesh;
+        file "crown_5737057.stl";
+    }
+
+    crown_5737120
+    {
+        type triSurfaceMesh;
+        file "crown_5737120.stl";
+    }
+
+    crown_5737138
+    {
+        type triSurfaceMesh;
+        file "crown_5737138.stl";
+    }
+
+    crown_5737139
+    {
+        type triSurfaceMesh;
+        file "crown_5737139.stl";
+    }
+
+    crown_5737141
+    {
+        type triSurfaceMesh;
+        file "crown_5737141.stl";
+    }
+
+    crown_5737144
+    {
+        type triSurfaceMesh;
+        file "crown_5737144.stl";
+    }
+
+    crown_6208936
+    {
+        type triSurfaceMesh;
+        file "crown_6208936.stl";
+    }
+
+    crown_6916264
+    {
+        type triSurfaceMesh;
+        file "crown_6916264.stl";
+    }
+
+    crown_6916265
+    {
+        type triSurfaceMesh;
+        file "crown_6916265.stl";
+    }
+
+    crown_6916266
+    {
+        type triSurfaceMesh;
+        file "crown_6916266.stl";
+    }
+
+    crown_6916267
+    {
+        type triSurfaceMesh;
+        file "crown_6916267.stl";
+    }
+
+    crown_6916268
+    {
+        type triSurfaceMesh;
+        file "crown_6916268.stl";
+    }
+
+    crown_7137228
+    {
+        type triSurfaceMesh;
+        file "crown_7137228.stl";
+    }
+
+}
+
+
+mergeTolerance 1e-6;
+
+castellatedMesh true;
+snap            true;
+addLayers       false;
+
+castellatedMeshControls
+{
+    maxLocalCells   30000000;
+    maxGlobalCells  80000000;
+    minRefinementCells 10;
+    nCellsBetweenLevels 4;
+    resolveFeatureAngle 30;
+    allowFreeStandingZoneFaces true;
+    locationInMesh (-523.8536 0.4560 18.9725);
+
+    features
+    (
+        { file "buildings_roi3.eMesh"; level 1; }
+    );
+
+    refinementSurfaces
+    {
+        buildings_roi3
+        {
+            level (2 3);
+            patchInfo { type wall; }
+        }
+
+        ground_roi3
+        {
+            level (1 2);
+            patchInfo { type wall; }
+        }
+
+        crown_1294982
+        {
+            level (2 3);
+            faceZone   crown_1294982_faces;
+            faceType   internal;
+        }
+
+        crown_1295171
+        {
+            level (2 3);
+            faceZone   crown_1295171_faces;
+            faceType   internal;
+        }
+
+        crown_1295457
+        {
+            level (2 3);
+            faceZone   crown_1295457_faces;
+            faceType   internal;
+        }
+
+        crown_1296199
+        {
+            level (2 3);
+            faceZone   crown_1296199_faces;
+            faceType   internal;
+        }
+
+        crown_1296421
+        {
+            level (2 3);
+            faceZone   crown_1296421_faces;
+            faceType   internal;
+        }
+
+        crown_1296641
+        {
+            level (2 3);
+            faceZone   crown_1296641_faces;
+            faceType   internal;
+        }
+
+        crown_1297613
+        {
+            level (2 3);
+            faceZone   crown_1297613_faces;
+            faceType   internal;
+        }
+
+        crown_1298190
+        {
+            level (2 3);
+            faceZone   crown_1298190_faces;
+            faceType   internal;
+        }
+
+        crown_1298349
+        {
+            level (2 3);
+            faceZone   crown_1298349_faces;
+            faceType   internal;
+        }
+
+        crown_1298420
+        {
+            level (2 3);
+            faceZone   crown_1298420_faces;
+            faceType   internal;
+        }
+
+        crown_1298771
+        {
+            level (2 3);
+            faceZone   crown_1298771_faces;
+            faceType   internal;
+        }
+
+        crown_1299773
+        {
+            level (2 3);
+            faceZone   crown_1299773_faces;
+            faceType   internal;
+        }
+
+        crown_1300043
+        {
+            level (2 3);
+            faceZone   crown_1300043_faces;
+            faceType   internal;
+        }
+
+        crown_1300179
+        {
+            level (2 3);
+            faceZone   crown_1300179_faces;
+            faceType   internal;
+        }
+
+        crown_1300803
+        {
+            level (2 3);
+            faceZone   crown_1300803_faces;
+            faceType   internal;
+        }
+
+        crown_1301513
+        {
+            level (2 3);
+            faceZone   crown_1301513_faces;
+            faceType   internal;
+        }
+
+        crown_1301532
+        {
+            level (2 3);
+            faceZone   crown_1301532_faces;
+            faceType   internal;
+        }
+
+        crown_1301862
+        {
+            level (2 3);
+            faceZone   crown_1301862_faces;
+            faceType   internal;
+        }
+
+        crown_1302049
+        {
+            level (2 3);
+            faceZone   crown_1302049_faces;
+            faceType   internal;
+        }
+
+        crown_1302257
+        {
+            level (2 3);
+            faceZone   crown_1302257_faces;
+            faceType   internal;
+        }
+
+        crown_1302352
+        {
+            level (2 3);
+            faceZone   crown_1302352_faces;
+            faceType   internal;
+        }
+
+        crown_1302399
+        {
+            level (2 3);
+            faceZone   crown_1302399_faces;
+            faceType   internal;
+        }
+
+        crown_1302837
+        {
+            level (2 3);
+            faceZone   crown_1302837_faces;
+            faceType   internal;
+        }
+
+        crown_1303637
+        {
+            level (2 3);
+            faceZone   crown_1303637_faces;
+            faceType   internal;
+        }
+
+        crown_1303787
+        {
+            level (2 3);
+            faceZone   crown_1303787_faces;
+            faceType   internal;
+        }
+
+        crown_1304280
+        {
+            level (2 3);
+            faceZone   crown_1304280_faces;
+            faceType   internal;
+        }
+
+        crown_1304396
+        {
+            level (2 3);
+            faceZone   crown_1304396_faces;
+            faceType   internal;
+        }
+
+        crown_1304589
+        {
+            level (2 3);
+            faceZone   crown_1304589_faces;
+            faceType   internal;
+        }
+
+        crown_1304650
+        {
+            level (2 3);
+            faceZone   crown_1304650_faces;
+            faceType   internal;
+        }
+
+        crown_1305026
+        {
+            level (2 3);
+            faceZone   crown_1305026_faces;
+            faceType   internal;
+        }
+
+        crown_1305221
+        {
+            level (2 3);
+            faceZone   crown_1305221_faces;
+            faceType   internal;
+        }
+
+        crown_1306195
+        {
+            level (2 3);
+            faceZone   crown_1306195_faces;
+            faceType   internal;
+        }
+
+        crown_1306486
+        {
+            level (2 3);
+            faceZone   crown_1306486_faces;
+            faceType   internal;
+        }
+
+        crown_1306788
+        {
+            level (2 3);
+            faceZone   crown_1306788_faces;
+            faceType   internal;
+        }
+
+        crown_1307083
+        {
+            level (2 3);
+            faceZone   crown_1307083_faces;
+            faceType   internal;
+        }
+
+        crown_1307424
+        {
+            level (2 3);
+            faceZone   crown_1307424_faces;
+            faceType   internal;
+        }
+
+        crown_1307866
+        {
+            level (2 3);
+            faceZone   crown_1307866_faces;
+            faceType   internal;
+        }
+
+        crown_1308195
+        {
+            level (2 3);
+            faceZone   crown_1308195_faces;
+            faceType   internal;
+        }
+
+        crown_1308400
+        {
+            level (2 3);
+            faceZone   crown_1308400_faces;
+            faceType   internal;
+        }
+
+        crown_1309109
+        {
+            level (2 3);
+            faceZone   crown_1309109_faces;
+            faceType   internal;
+        }
+
+        crown_1309490
+        {
+            level (2 3);
+            faceZone   crown_1309490_faces;
+            faceType   internal;
+        }
+
+        crown_1309644
+        {
+            level (2 3);
+            faceZone   crown_1309644_faces;
+            faceType   internal;
+        }
+
+        crown_1309768
+        {
+            level (2 3);
+            faceZone   crown_1309768_faces;
+            faceType   internal;
+        }
+
+        crown_1310056
+        {
+            level (2 3);
+            faceZone   crown_1310056_faces;
+            faceType   internal;
+        }
+
+        crown_1310333
+        {
+            level (2 3);
+            faceZone   crown_1310333_faces;
+            faceType   internal;
+        }
+
+        crown_1310351
+        {
+            level (2 3);
+            faceZone   crown_1310351_faces;
+            faceType   internal;
+        }
+
+        crown_1310926
+        {
+            level (2 3);
+            faceZone   crown_1310926_faces;
+            faceType   internal;
+        }
+
+        crown_1311222
+        {
+            level (2 3);
+            faceZone   crown_1311222_faces;
+            faceType   internal;
+        }
+
+        crown_1311686
+        {
+            level (2 3);
+            faceZone   crown_1311686_faces;
+            faceType   internal;
+        }
+
+        crown_1311701
+        {
+            level (2 3);
+            faceZone   crown_1311701_faces;
+            faceType   internal;
+        }
+
+        crown_1311925
+        {
+            level (2 3);
+            faceZone   crown_1311925_faces;
+            faceType   internal;
+        }
+
+        crown_1312148
+        {
+            level (2 3);
+            faceZone   crown_1312148_faces;
+            faceType   internal;
+        }
+
+        crown_1312588
+        {
+            level (2 3);
+            faceZone   crown_1312588_faces;
+            faceType   internal;
+        }
+
+        crown_1313058
+        {
+            level (2 3);
+            faceZone   crown_1313058_faces;
+            faceType   internal;
+        }
+
+        crown_1313176
+        {
+            level (2 3);
+            faceZone   crown_1313176_faces;
+            faceType   internal;
+        }
+
+        crown_1313493
+        {
+            level (2 3);
+            faceZone   crown_1313493_faces;
+            faceType   internal;
+        }
+
+        crown_1313574
+        {
+            level (2 3);
+            faceZone   crown_1313574_faces;
+            faceType   internal;
+        }
+
+        crown_1313577
+        {
+            level (2 3);
+            faceZone   crown_1313577_faces;
+            faceType   internal;
+        }
+
+        crown_1314815
+        {
+            level (2 3);
+            faceZone   crown_1314815_faces;
+            faceType   internal;
+        }
+
+        crown_1315040
+        {
+            level (2 3);
+            faceZone   crown_1315040_faces;
+            faceType   internal;
+        }
+
+        crown_1315384
+        {
+            level (2 3);
+            faceZone   crown_1315384_faces;
+            faceType   internal;
+        }
+
+        crown_1315560
+        {
+            level (2 3);
+            faceZone   crown_1315560_faces;
+            faceType   internal;
+        }
+
+        crown_1315814
+        {
+            level (2 3);
+            faceZone   crown_1315814_faces;
+            faceType   internal;
+        }
+
+        crown_1316329
+        {
+            level (2 3);
+            faceZone   crown_1316329_faces;
+            faceType   internal;
+        }
+
+        crown_1316698
+        {
+            level (2 3);
+            faceZone   crown_1316698_faces;
+            faceType   internal;
+        }
+
+        crown_1317377
+        {
+            level (2 3);
+            faceZone   crown_1317377_faces;
+            faceType   internal;
+        }
+
+        crown_1317629
+        {
+            level (2 3);
+            faceZone   crown_1317629_faces;
+            faceType   internal;
+        }
+
+        crown_1318513
+        {
+            level (2 3);
+            faceZone   crown_1318513_faces;
+            faceType   internal;
+        }
+
+        crown_1318665
+        {
+            level (2 3);
+            faceZone   crown_1318665_faces;
+            faceType   internal;
+        }
+
+        crown_1318723
+        {
+            level (2 3);
+            faceZone   crown_1318723_faces;
+            faceType   internal;
+        }
+
+        crown_1318920
+        {
+            level (2 3);
+            faceZone   crown_1318920_faces;
+            faceType   internal;
+        }
+
+        crown_1319447
+        {
+            level (2 3);
+            faceZone   crown_1319447_faces;
+            faceType   internal;
+        }
+
+        crown_1319678
+        {
+            level (2 3);
+            faceZone   crown_1319678_faces;
+            faceType   internal;
+        }
+
+        crown_1320265
+        {
+            level (2 3);
+            faceZone   crown_1320265_faces;
+            faceType   internal;
+        }
+
+        crown_1320378
+        {
+            level (2 3);
+            faceZone   crown_1320378_faces;
+            faceType   internal;
+        }
+
+        crown_1320394
+        {
+            level (2 3);
+            faceZone   crown_1320394_faces;
+            faceType   internal;
+        }
+
+        crown_1320698
+        {
+            level (2 3);
+            faceZone   crown_1320698_faces;
+            faceType   internal;
+        }
+
+        crown_1320744
+        {
+            level (2 3);
+            faceZone   crown_1320744_faces;
+            faceType   internal;
+        }
+
+        crown_1321148
+        {
+            level (2 3);
+            faceZone   crown_1321148_faces;
+            faceType   internal;
+        }
+
+        crown_1321174
+        {
+            level (2 3);
+            faceZone   crown_1321174_faces;
+            faceType   internal;
+        }
+
+        crown_1321412
+        {
+            level (2 3);
+            faceZone   crown_1321412_faces;
+            faceType   internal;
+        }
+
+        crown_1321933
+        {
+            level (2 3);
+            faceZone   crown_1321933_faces;
+            faceType   internal;
+        }
+
+        crown_1321935
+        {
+            level (2 3);
+            faceZone   crown_1321935_faces;
+            faceType   internal;
+        }
+
+        crown_1322090
+        {
+            level (2 3);
+            faceZone   crown_1322090_faces;
+            faceType   internal;
+        }
+
+        crown_1322467
+        {
+            level (2 3);
+            faceZone   crown_1322467_faces;
+            faceType   internal;
+        }
+
+        crown_1322576
+        {
+            level (2 3);
+            faceZone   crown_1322576_faces;
+            faceType   internal;
+        }
+
+        crown_1322829
+        {
+            level (2 3);
+            faceZone   crown_1322829_faces;
+            faceType   internal;
+        }
+
+        crown_1323486
+        {
+            level (2 3);
+            faceZone   crown_1323486_faces;
+            faceType   internal;
+        }
+
+        crown_1323609
+        {
+            level (2 3);
+            faceZone   crown_1323609_faces;
+            faceType   internal;
+        }
+
+        crown_1323699
+        {
+            level (2 3);
+            faceZone   crown_1323699_faces;
+            faceType   internal;
+        }
+
+        crown_1323906
+        {
+            level (2 3);
+            faceZone   crown_1323906_faces;
+            faceType   internal;
+        }
+
+        crown_1325112
+        {
+            level (2 3);
+            faceZone   crown_1325112_faces;
+            faceType   internal;
+        }
+
+        crown_1325334
+        {
+            level (2 3);
+            faceZone   crown_1325334_faces;
+            faceType   internal;
+        }
+
+        crown_1326092
+        {
+            level (2 3);
+            faceZone   crown_1326092_faces;
+            faceType   internal;
+        }
+
+        crown_1326439
+        {
+            level (2 3);
+            faceZone   crown_1326439_faces;
+            faceType   internal;
+        }
+
+        crown_1326489
+        {
+            level (2 3);
+            faceZone   crown_1326489_faces;
+            faceType   internal;
+        }
+
+        crown_1327621
+        {
+            level (2 3);
+            faceZone   crown_1327621_faces;
+            faceType   internal;
+        }
+
+        crown_1327770
+        {
+            level (2 3);
+            faceZone   crown_1327770_faces;
+            faceType   internal;
+        }
+
+        crown_1328055
+        {
+            level (2 3);
+            faceZone   crown_1328055_faces;
+            faceType   internal;
+        }
+
+        crown_1328284
+        {
+            level (2 3);
+            faceZone   crown_1328284_faces;
+            faceType   internal;
+        }
+
+        crown_1328946
+        {
+            level (2 3);
+            faceZone   crown_1328946_faces;
+            faceType   internal;
+        }
+
+        crown_1329182
+        {
+            level (2 3);
+            faceZone   crown_1329182_faces;
+            faceType   internal;
+        }
+
+        crown_1329392
+        {
+            level (2 3);
+            faceZone   crown_1329392_faces;
+            faceType   internal;
+        }
+
+        crown_1329458
+        {
+            level (2 3);
+            faceZone   crown_1329458_faces;
+            faceType   internal;
+        }
+
+        crown_1329544
+        {
+            level (2 3);
+            faceZone   crown_1329544_faces;
+            faceType   internal;
+        }
+
+        crown_1329613
+        {
+            level (2 3);
+            faceZone   crown_1329613_faces;
+            faceType   internal;
+        }
+
+        crown_1329623
+        {
+            level (2 3);
+            faceZone   crown_1329623_faces;
+            faceType   internal;
+        }
+
+        crown_1330240
+        {
+            level (2 3);
+            faceZone   crown_1330240_faces;
+            faceType   internal;
+        }
+
+        crown_1330489
+        {
+            level (2 3);
+            faceZone   crown_1330489_faces;
+            faceType   internal;
+        }
+
+        crown_1330765
+        {
+            level (2 3);
+            faceZone   crown_1330765_faces;
+            faceType   internal;
+        }
+
+        crown_1330985
+        {
+            level (2 3);
+            faceZone   crown_1330985_faces;
+            faceType   internal;
+        }
+
+        crown_1331004
+        {
+            level (2 3);
+            faceZone   crown_1331004_faces;
+            faceType   internal;
+        }
+
+        crown_1331305
+        {
+            level (2 3);
+            faceZone   crown_1331305_faces;
+            faceType   internal;
+        }
+
+        crown_1331752
+        {
+            level (2 3);
+            faceZone   crown_1331752_faces;
+            faceType   internal;
+        }
+
+        crown_1331979
+        {
+            level (2 3);
+            faceZone   crown_1331979_faces;
+            faceType   internal;
+        }
+
+        crown_1332006
+        {
+            level (2 3);
+            faceZone   crown_1332006_faces;
+            faceType   internal;
+        }
+
+        crown_1332410
+        {
+            level (2 3);
+            faceZone   crown_1332410_faces;
+            faceType   internal;
+        }
+
+        crown_1332640
+        {
+            level (2 3);
+            faceZone   crown_1332640_faces;
+            faceType   internal;
+        }
+
+        crown_1333669
+        {
+            level (2 3);
+            faceZone   crown_1333669_faces;
+            faceType   internal;
+        }
+
+        crown_1334747
+        {
+            level (2 3);
+            faceZone   crown_1334747_faces;
+            faceType   internal;
+        }
+
+        crown_1334846
+        {
+            level (2 3);
+            faceZone   crown_1334846_faces;
+            faceType   internal;
+        }
+
+        crown_1336235
+        {
+            level (2 3);
+            faceZone   crown_1336235_faces;
+            faceType   internal;
+        }
+
+        crown_1336382
+        {
+            level (2 3);
+            faceZone   crown_1336382_faces;
+            faceType   internal;
+        }
+
+        crown_1336457
+        {
+            level (2 3);
+            faceZone   crown_1336457_faces;
+            faceType   internal;
+        }
+
+        crown_1336515
+        {
+            level (2 3);
+            faceZone   crown_1336515_faces;
+            faceType   internal;
+        }
+
+        crown_1337831
+        {
+            level (2 3);
+            faceZone   crown_1337831_faces;
+            faceType   internal;
+        }
+
+        crown_1338131
+        {
+            level (2 3);
+            faceZone   crown_1338131_faces;
+            faceType   internal;
+        }
+
+        crown_1338399
+        {
+            level (2 3);
+            faceZone   crown_1338399_faces;
+            faceType   internal;
+        }
+
+        crown_1338816
+        {
+            level (2 3);
+            faceZone   crown_1338816_faces;
+            faceType   internal;
+        }
+
+        crown_1339091
+        {
+            level (2 3);
+            faceZone   crown_1339091_faces;
+            faceType   internal;
+        }
+
+        crown_1339751
+        {
+            level (2 3);
+            faceZone   crown_1339751_faces;
+            faceType   internal;
+        }
+
+        crown_1340200
+        {
+            level (2 3);
+            faceZone   crown_1340200_faces;
+            faceType   internal;
+        }
+
+        crown_1340280
+        {
+            level (2 3);
+            faceZone   crown_1340280_faces;
+            faceType   internal;
+        }
+
+        crown_1340316
+        {
+            level (2 3);
+            faceZone   crown_1340316_faces;
+            faceType   internal;
+        }
+
+        crown_1340896
+        {
+            level (2 3);
+            faceZone   crown_1340896_faces;
+            faceType   internal;
+        }
+
+        crown_1342107
+        {
+            level (2 3);
+            faceZone   crown_1342107_faces;
+            faceType   internal;
+        }
+
+        crown_1342182
+        {
+            level (2 3);
+            faceZone   crown_1342182_faces;
+            faceType   internal;
+        }
+
+        crown_1342524
+        {
+            level (2 3);
+            faceZone   crown_1342524_faces;
+            faceType   internal;
+        }
+
+        crown_1343808
+        {
+            level (2 3);
+            faceZone   crown_1343808_faces;
+            faceType   internal;
+        }
+
+        crown_1344844
+        {
+            level (2 3);
+            faceZone   crown_1344844_faces;
+            faceType   internal;
+        }
+
+        crown_1344965
+        {
+            level (2 3);
+            faceZone   crown_1344965_faces;
+            faceType   internal;
+        }
+
+        crown_1345183
+        {
+            level (2 3);
+            faceZone   crown_1345183_faces;
+            faceType   internal;
+        }
+
+        crown_1345228
+        {
+            level (2 3);
+            faceZone   crown_1345228_faces;
+            faceType   internal;
+        }
+
+        crown_1345447
+        {
+            level (2 3);
+            faceZone   crown_1345447_faces;
+            faceType   internal;
+        }
+
+        crown_1347115
+        {
+            level (2 3);
+            faceZone   crown_1347115_faces;
+            faceType   internal;
+        }
+
+        crown_1347270
+        {
+            level (2 3);
+            faceZone   crown_1347270_faces;
+            faceType   internal;
+        }
+
+        crown_1347640
+        {
+            level (2 3);
+            faceZone   crown_1347640_faces;
+            faceType   internal;
+        }
+
+        crown_1347717
+        {
+            level (2 3);
+            faceZone   crown_1347717_faces;
+            faceType   internal;
+        }
+
+        crown_1348039
+        {
+            level (2 3);
+            faceZone   crown_1348039_faces;
+            faceType   internal;
+        }
+
+        crown_1348141
+        {
+            level (2 3);
+            faceZone   crown_1348141_faces;
+            faceType   internal;
+        }
+
+        crown_1348384
+        {
+            level (2 3);
+            faceZone   crown_1348384_faces;
+            faceType   internal;
+        }
+
+        crown_1348633
+        {
+            level (2 3);
+            faceZone   crown_1348633_faces;
+            faceType   internal;
+        }
+
+        crown_1348866
+        {
+            level (2 3);
+            faceZone   crown_1348866_faces;
+            faceType   internal;
+        }
+
+        crown_1349649
+        {
+            level (2 3);
+            faceZone   crown_1349649_faces;
+            faceType   internal;
+        }
+
+        crown_1349912
+        {
+            level (2 3);
+            faceZone   crown_1349912_faces;
+            faceType   internal;
+        }
+
+        crown_1350388
+        {
+            level (2 3);
+            faceZone   crown_1350388_faces;
+            faceType   internal;
+        }
+
+        crown_1350627
+        {
+            level (2 3);
+            faceZone   crown_1350627_faces;
+            faceType   internal;
+        }
+
+        crown_1350732
+        {
+            level (2 3);
+            faceZone   crown_1350732_faces;
+            faceType   internal;
+        }
+
+        crown_1351019
+        {
+            level (2 3);
+            faceZone   crown_1351019_faces;
+            faceType   internal;
+        }
+
+        crown_1351041
+        {
+            level (2 3);
+            faceZone   crown_1351041_faces;
+            faceType   internal;
+        }
+
+        crown_1351583
+        {
+            level (2 3);
+            faceZone   crown_1351583_faces;
+            faceType   internal;
+        }
+
+        crown_1352199
+        {
+            level (2 3);
+            faceZone   crown_1352199_faces;
+            faceType   internal;
+        }
+
+        crown_1353049
+        {
+            level (2 3);
+            faceZone   crown_1353049_faces;
+            faceType   internal;
+        }
+
+        crown_1353191
+        {
+            level (2 3);
+            faceZone   crown_1353191_faces;
+            faceType   internal;
+        }
+
+        crown_1353557
+        {
+            level (2 3);
+            faceZone   crown_1353557_faces;
+            faceType   internal;
+        }
+
+        crown_1354531
+        {
+            level (2 3);
+            faceZone   crown_1354531_faces;
+            faceType   internal;
+        }
+
+        crown_1354549
+        {
+            level (2 3);
+            faceZone   crown_1354549_faces;
+            faceType   internal;
+        }
+
+        crown_1356164
+        {
+            level (2 3);
+            faceZone   crown_1356164_faces;
+            faceType   internal;
+        }
+
+        crown_1356248
+        {
+            level (2 3);
+            faceZone   crown_1356248_faces;
+            faceType   internal;
+        }
+
+        crown_1356287
+        {
+            level (2 3);
+            faceZone   crown_1356287_faces;
+            faceType   internal;
+        }
+
+        crown_1356425
+        {
+            level (2 3);
+            faceZone   crown_1356425_faces;
+            faceType   internal;
+        }
+
+        crown_1356860
+        {
+            level (2 3);
+            faceZone   crown_1356860_faces;
+            faceType   internal;
+        }
+
+        crown_1356935
+        {
+            level (2 3);
+            faceZone   crown_1356935_faces;
+            faceType   internal;
+        }
+
+        crown_1357189
+        {
+            level (2 3);
+            faceZone   crown_1357189_faces;
+            faceType   internal;
+        }
+
+        crown_1357385
+        {
+            level (2 3);
+            faceZone   crown_1357385_faces;
+            faceType   internal;
+        }
+
+        crown_1357680
+        {
+            level (2 3);
+            faceZone   crown_1357680_faces;
+            faceType   internal;
+        }
+
+        crown_1357713
+        {
+            level (2 3);
+            faceZone   crown_1357713_faces;
+            faceType   internal;
+        }
+
+        crown_1357766
+        {
+            level (2 3);
+            faceZone   crown_1357766_faces;
+            faceType   internal;
+        }
+
+        crown_1357895
+        {
+            level (2 3);
+            faceZone   crown_1357895_faces;
+            faceType   internal;
+        }
+
+        crown_1357977
+        {
+            level (2 3);
+            faceZone   crown_1357977_faces;
+            faceType   internal;
+        }
+
+        crown_1357986
+        {
+            level (2 3);
+            faceZone   crown_1357986_faces;
+            faceType   internal;
+        }
+
+        crown_1358366
+        {
+            level (2 3);
+            faceZone   crown_1358366_faces;
+            faceType   internal;
+        }
+
+        crown_1359255
+        {
+            level (2 3);
+            faceZone   crown_1359255_faces;
+            faceType   internal;
+        }
+
+        crown_1359474
+        {
+            level (2 3);
+            faceZone   crown_1359474_faces;
+            faceType   internal;
+        }
+
+        crown_1360061
+        {
+            level (2 3);
+            faceZone   crown_1360061_faces;
+            faceType   internal;
+        }
+
+        crown_1360500
+        {
+            level (2 3);
+            faceZone   crown_1360500_faces;
+            faceType   internal;
+        }
+
+        crown_1360646
+        {
+            level (2 3);
+            faceZone   crown_1360646_faces;
+            faceType   internal;
+        }
+
+        crown_1361593
+        {
+            level (2 3);
+            faceZone   crown_1361593_faces;
+            faceType   internal;
+        }
+
+        crown_1361683
+        {
+            level (2 3);
+            faceZone   crown_1361683_faces;
+            faceType   internal;
+        }
+
+        crown_1361913
+        {
+            level (2 3);
+            faceZone   crown_1361913_faces;
+            faceType   internal;
+        }
+
+        crown_1363203
+        {
+            level (2 3);
+            faceZone   crown_1363203_faces;
+            faceType   internal;
+        }
+
+        crown_1363633
+        {
+            level (2 3);
+            faceZone   crown_1363633_faces;
+            faceType   internal;
+        }
+
+        crown_1364346
+        {
+            level (2 3);
+            faceZone   crown_1364346_faces;
+            faceType   internal;
+        }
+
+        crown_1364871
+        {
+            level (2 3);
+            faceZone   crown_1364871_faces;
+            faceType   internal;
+        }
+
+        crown_1365413
+        {
+            level (2 3);
+            faceZone   crown_1365413_faces;
+            faceType   internal;
+        }
+
+        crown_1365462
+        {
+            level (2 3);
+            faceZone   crown_1365462_faces;
+            faceType   internal;
+        }
+
+        crown_1366641
+        {
+            level (2 3);
+            faceZone   crown_1366641_faces;
+            faceType   internal;
+        }
+
+        crown_1366781
+        {
+            level (2 3);
+            faceZone   crown_1366781_faces;
+            faceType   internal;
+        }
+
+        crown_1367074
+        {
+            level (2 3);
+            faceZone   crown_1367074_faces;
+            faceType   internal;
+        }
+
+        crown_1367200
+        {
+            level (2 3);
+            faceZone   crown_1367200_faces;
+            faceType   internal;
+        }
+
+        crown_1369412
+        {
+            level (2 3);
+            faceZone   crown_1369412_faces;
+            faceType   internal;
+        }
+
+        crown_1369467
+        {
+            level (2 3);
+            faceZone   crown_1369467_faces;
+            faceType   internal;
+        }
+
+        crown_1369841
+        {
+            level (2 3);
+            faceZone   crown_1369841_faces;
+            faceType   internal;
+        }
+
+        crown_1369868
+        {
+            level (2 3);
+            faceZone   crown_1369868_faces;
+            faceType   internal;
+        }
+
+        crown_1370061
+        {
+            level (2 3);
+            faceZone   crown_1370061_faces;
+            faceType   internal;
+        }
+
+        crown_1372229
+        {
+            level (2 3);
+            faceZone   crown_1372229_faces;
+            faceType   internal;
+        }
+
+        crown_1372416
+        {
+            level (2 3);
+            faceZone   crown_1372416_faces;
+            faceType   internal;
+        }
+
+        crown_1372740
+        {
+            level (2 3);
+            faceZone   crown_1372740_faces;
+            faceType   internal;
+        }
+
+        crown_1372848
+        {
+            level (2 3);
+            faceZone   crown_1372848_faces;
+            faceType   internal;
+        }
+
+        crown_1373833
+        {
+            level (2 3);
+            faceZone   crown_1373833_faces;
+            faceType   internal;
+        }
+
+        crown_1375064
+        {
+            level (2 3);
+            faceZone   crown_1375064_faces;
+            faceType   internal;
+        }
+
+        crown_1375280
+        {
+            level (2 3);
+            faceZone   crown_1375280_faces;
+            faceType   internal;
+        }
+
+        crown_1375768
+        {
+            level (2 3);
+            faceZone   crown_1375768_faces;
+            faceType   internal;
+        }
+
+        crown_1375935
+        {
+            level (2 3);
+            faceZone   crown_1375935_faces;
+            faceType   internal;
+        }
+
+        crown_1375972
+        {
+            level (2 3);
+            faceZone   crown_1375972_faces;
+            faceType   internal;
+        }
+
+        crown_1377482
+        {
+            level (2 3);
+            faceZone   crown_1377482_faces;
+            faceType   internal;
+        }
+
+        crown_1378047
+        {
+            level (2 3);
+            faceZone   crown_1378047_faces;
+            faceType   internal;
+        }
+
+        crown_1378135
+        {
+            level (2 3);
+            faceZone   crown_1378135_faces;
+            faceType   internal;
+        }
+
+        crown_1378358
+        {
+            level (2 3);
+            faceZone   crown_1378358_faces;
+            faceType   internal;
+        }
+
+        crown_1378877
+        {
+            level (2 3);
+            faceZone   crown_1378877_faces;
+            faceType   internal;
+        }
+
+        crown_1378978
+        {
+            level (2 3);
+            faceZone   crown_1378978_faces;
+            faceType   internal;
+        }
+
+        crown_1379243
+        {
+            level (2 3);
+            faceZone   crown_1379243_faces;
+            faceType   internal;
+        }
+
+        crown_1379857
+        {
+            level (2 3);
+            faceZone   crown_1379857_faces;
+            faceType   internal;
+        }
+
+        crown_1379995
+        {
+            level (2 3);
+            faceZone   crown_1379995_faces;
+            faceType   internal;
+        }
+
+        crown_1380315
+        {
+            level (2 3);
+            faceZone   crown_1380315_faces;
+            faceType   internal;
+        }
+
+        crown_1380409
+        {
+            level (2 3);
+            faceZone   crown_1380409_faces;
+            faceType   internal;
+        }
+
+        crown_1381061
+        {
+            level (2 3);
+            faceZone   crown_1381061_faces;
+            faceType   internal;
+        }
+
+        crown_1381278
+        {
+            level (2 3);
+            faceZone   crown_1381278_faces;
+            faceType   internal;
+        }
+
+        crown_1381820
+        {
+            level (2 3);
+            faceZone   crown_1381820_faces;
+            faceType   internal;
+        }
+
+        crown_1382047
+        {
+            level (2 3);
+            faceZone   crown_1382047_faces;
+            faceType   internal;
+        }
+
+        crown_1382053
+        {
+            level (2 3);
+            faceZone   crown_1382053_faces;
+            faceType   internal;
+        }
+
+        crown_1382057
+        {
+            level (2 3);
+            faceZone   crown_1382057_faces;
+            faceType   internal;
+        }
+
+        crown_1382089
+        {
+            level (2 3);
+            faceZone   crown_1382089_faces;
+            faceType   internal;
+        }
+
+        crown_1382221
+        {
+            level (2 3);
+            faceZone   crown_1382221_faces;
+            faceType   internal;
+        }
+
+        crown_1382286
+        {
+            level (2 3);
+            faceZone   crown_1382286_faces;
+            faceType   internal;
+        }
+
+        crown_1382319
+        {
+            level (2 3);
+            faceZone   crown_1382319_faces;
+            faceType   internal;
+        }
+
+        crown_1382772
+        {
+            level (2 3);
+            faceZone   crown_1382772_faces;
+            faceType   internal;
+        }
+
+        crown_1382786
+        {
+            level (2 3);
+            faceZone   crown_1382786_faces;
+            faceType   internal;
+        }
+
+        crown_1382947
+        {
+            level (2 3);
+            faceZone   crown_1382947_faces;
+            faceType   internal;
+        }
+
+        crown_1383078
+        {
+            level (2 3);
+            faceZone   crown_1383078_faces;
+            faceType   internal;
+        }
+
+        crown_1383307
+        {
+            level (2 3);
+            faceZone   crown_1383307_faces;
+            faceType   internal;
+        }
+
+        crown_1385246
+        {
+            level (2 3);
+            faceZone   crown_1385246_faces;
+            faceType   internal;
+        }
+
+        crown_1385251
+        {
+            level (2 3);
+            faceZone   crown_1385251_faces;
+            faceType   internal;
+        }
+
+        crown_1385495
+        {
+            level (2 3);
+            faceZone   crown_1385495_faces;
+            faceType   internal;
+        }
+
+        crown_1386077
+        {
+            level (2 3);
+            faceZone   crown_1386077_faces;
+            faceType   internal;
+        }
+
+        crown_1386523
+        {
+            level (2 3);
+            faceZone   crown_1386523_faces;
+            faceType   internal;
+        }
+
+        crown_1387495
+        {
+            level (2 3);
+            faceZone   crown_1387495_faces;
+            faceType   internal;
+        }
+
+        crown_1388242
+        {
+            level (2 3);
+            faceZone   crown_1388242_faces;
+            faceType   internal;
+        }
+
+        crown_1390022
+        {
+            level (2 3);
+            faceZone   crown_1390022_faces;
+            faceType   internal;
+        }
+
+        crown_1390180
+        {
+            level (2 3);
+            faceZone   crown_1390180_faces;
+            faceType   internal;
+        }
+
+        crown_1390225
+        {
+            level (2 3);
+            faceZone   crown_1390225_faces;
+            faceType   internal;
+        }
+
+        crown_1391228
+        {
+            level (2 3);
+            faceZone   crown_1391228_faces;
+            faceType   internal;
+        }
+
+        crown_1391619
+        {
+            level (2 3);
+            faceZone   crown_1391619_faces;
+            faceType   internal;
+        }
+
+        crown_1391746
+        {
+            level (2 3);
+            faceZone   crown_1391746_faces;
+            faceType   internal;
+        }
+
+        crown_1391914
+        {
+            level (2 3);
+            faceZone   crown_1391914_faces;
+            faceType   internal;
+        }
+
+        crown_1392216
+        {
+            level (2 3);
+            faceZone   crown_1392216_faces;
+            faceType   internal;
+        }
+
+        crown_1392252
+        {
+            level (2 3);
+            faceZone   crown_1392252_faces;
+            faceType   internal;
+        }
+
+        crown_1392332
+        {
+            level (2 3);
+            faceZone   crown_1392332_faces;
+            faceType   internal;
+        }
+
+        crown_1394460
+        {
+            level (2 3);
+            faceZone   crown_1394460_faces;
+            faceType   internal;
+        }
+
+        crown_1394555
+        {
+            level (2 3);
+            faceZone   crown_1394555_faces;
+            faceType   internal;
+        }
+
+        crown_1394666
+        {
+            level (2 3);
+            faceZone   crown_1394666_faces;
+            faceType   internal;
+        }
+
+        crown_1397385
+        {
+            level (2 3);
+            faceZone   crown_1397385_faces;
+            faceType   internal;
+        }
+
+        crown_1397703
+        {
+            level (2 3);
+            faceZone   crown_1397703_faces;
+            faceType   internal;
+        }
+
+        crown_1398166
+        {
+            level (2 3);
+            faceZone   crown_1398166_faces;
+            faceType   internal;
+        }
+
+        crown_1398451
+        {
+            level (2 3);
+            faceZone   crown_1398451_faces;
+            faceType   internal;
+        }
+
+        crown_1398772
+        {
+            level (2 3);
+            faceZone   crown_1398772_faces;
+            faceType   internal;
+        }
+
+        crown_1399035
+        {
+            level (2 3);
+            faceZone   crown_1399035_faces;
+            faceType   internal;
+        }
+
+        crown_1399566
+        {
+            level (2 3);
+            faceZone   crown_1399566_faces;
+            faceType   internal;
+        }
+
+        crown_1399765
+        {
+            level (2 3);
+            faceZone   crown_1399765_faces;
+            faceType   internal;
+        }
+
+        crown_1401147
+        {
+            level (2 3);
+            faceZone   crown_1401147_faces;
+            faceType   internal;
+        }
+
+        crown_1401428
+        {
+            level (2 3);
+            faceZone   crown_1401428_faces;
+            faceType   internal;
+        }
+
+        crown_1402078
+        {
+            level (2 3);
+            faceZone   crown_1402078_faces;
+            faceType   internal;
+        }
+
+        crown_1402397
+        {
+            level (2 3);
+            faceZone   crown_1402397_faces;
+            faceType   internal;
+        }
+
+        crown_1402668
+        {
+            level (2 3);
+            faceZone   crown_1402668_faces;
+            faceType   internal;
+        }
+
+        crown_1403483
+        {
+            level (2 3);
+            faceZone   crown_1403483_faces;
+            faceType   internal;
+        }
+
+        crown_1403744
+        {
+            level (2 3);
+            faceZone   crown_1403744_faces;
+            faceType   internal;
+        }
+
+        crown_1404350
+        {
+            level (2 3);
+            faceZone   crown_1404350_faces;
+            faceType   internal;
+        }
+
+        crown_1404575
+        {
+            level (2 3);
+            faceZone   crown_1404575_faces;
+            faceType   internal;
+        }
+
+        crown_1404946
+        {
+            level (2 3);
+            faceZone   crown_1404946_faces;
+            faceType   internal;
+        }
+
+        crown_1405665
+        {
+            level (2 3);
+            faceZone   crown_1405665_faces;
+            faceType   internal;
+        }
+
+        crown_1406036
+        {
+            level (2 3);
+            faceZone   crown_1406036_faces;
+            faceType   internal;
+        }
+
+        crown_1406113
+        {
+            level (2 3);
+            faceZone   crown_1406113_faces;
+            faceType   internal;
+        }
+
+        crown_1406586
+        {
+            level (2 3);
+            faceZone   crown_1406586_faces;
+            faceType   internal;
+        }
+
+        crown_1406925
+        {
+            level (2 3);
+            faceZone   crown_1406925_faces;
+            faceType   internal;
+        }
+
+        crown_1407038
+        {
+            level (2 3);
+            faceZone   crown_1407038_faces;
+            faceType   internal;
+        }
+
+        crown_1407124
+        {
+            level (2 3);
+            faceZone   crown_1407124_faces;
+            faceType   internal;
+        }
+
+        crown_1407156
+        {
+            level (2 3);
+            faceZone   crown_1407156_faces;
+            faceType   internal;
+        }
+
+        crown_1407493
+        {
+            level (2 3);
+            faceZone   crown_1407493_faces;
+            faceType   internal;
+        }
+
+        crown_1408073
+        {
+            level (2 3);
+            faceZone   crown_1408073_faces;
+            faceType   internal;
+        }
+
+        crown_1408241
+        {
+            level (2 3);
+            faceZone   crown_1408241_faces;
+            faceType   internal;
+        }
+
+        crown_1408288
+        {
+            level (2 3);
+            faceZone   crown_1408288_faces;
+            faceType   internal;
+        }
+
+        crown_1408411
+        {
+            level (2 3);
+            faceZone   crown_1408411_faces;
+            faceType   internal;
+        }
+
+        crown_1408571
+        {
+            level (2 3);
+            faceZone   crown_1408571_faces;
+            faceType   internal;
+        }
+
+        crown_1408644
+        {
+            level (2 3);
+            faceZone   crown_1408644_faces;
+            faceType   internal;
+        }
+
+        crown_1409078
+        {
+            level (2 3);
+            faceZone   crown_1409078_faces;
+            faceType   internal;
+        }
+
+        crown_1409404
+        {
+            level (2 3);
+            faceZone   crown_1409404_faces;
+            faceType   internal;
+        }
+
+        crown_1410607
+        {
+            level (2 3);
+            faceZone   crown_1410607_faces;
+            faceType   internal;
+        }
+
+        crown_1410943
+        {
+            level (2 3);
+            faceZone   crown_1410943_faces;
+            faceType   internal;
+        }
+
+        crown_1410964
+        {
+            level (2 3);
+            faceZone   crown_1410964_faces;
+            faceType   internal;
+        }
+
+        crown_1411245
+        {
+            level (2 3);
+            faceZone   crown_1411245_faces;
+            faceType   internal;
+        }
+
+        crown_1411895
+        {
+            level (2 3);
+            faceZone   crown_1411895_faces;
+            faceType   internal;
+        }
+
+        crown_1412245
+        {
+            level (2 3);
+            faceZone   crown_1412245_faces;
+            faceType   internal;
+        }
+
+        crown_1412481
+        {
+            level (2 3);
+            faceZone   crown_1412481_faces;
+            faceType   internal;
+        }
+
+        crown_1412653
+        {
+            level (2 3);
+            faceZone   crown_1412653_faces;
+            faceType   internal;
+        }
+
+        crown_1412713
+        {
+            level (2 3);
+            faceZone   crown_1412713_faces;
+            faceType   internal;
+        }
+
+        crown_1413091
+        {
+            level (2 3);
+            faceZone   crown_1413091_faces;
+            faceType   internal;
+        }
+
+        crown_1413166
+        {
+            level (2 3);
+            faceZone   crown_1413166_faces;
+            faceType   internal;
+        }
+
+        crown_1413276
+        {
+            level (2 3);
+            faceZone   crown_1413276_faces;
+            faceType   internal;
+        }
+
+        crown_1413404
+        {
+            level (2 3);
+            faceZone   crown_1413404_faces;
+            faceType   internal;
+        }
+
+        crown_1413504
+        {
+            level (2 3);
+            faceZone   crown_1413504_faces;
+            faceType   internal;
+        }
+
+        crown_1413544
+        {
+            level (2 3);
+            faceZone   crown_1413544_faces;
+            faceType   internal;
+        }
+
+        crown_1413634
+        {
+            level (2 3);
+            faceZone   crown_1413634_faces;
+            faceType   internal;
+        }
+
+        crown_1413955
+        {
+            level (2 3);
+            faceZone   crown_1413955_faces;
+            faceType   internal;
+        }
+
+        crown_1414603
+        {
+            level (2 3);
+            faceZone   crown_1414603_faces;
+            faceType   internal;
+        }
+
+        crown_1416071
+        {
+            level (2 3);
+            faceZone   crown_1416071_faces;
+            faceType   internal;
+        }
+
+        crown_1416800
+        {
+            level (2 3);
+            faceZone   crown_1416800_faces;
+            faceType   internal;
+        }
+
+        crown_1416929
+        {
+            level (2 3);
+            faceZone   crown_1416929_faces;
+            faceType   internal;
+        }
+
+        crown_1418364
+        {
+            level (2 3);
+            faceZone   crown_1418364_faces;
+            faceType   internal;
+        }
+
+        crown_1418636
+        {
+            level (2 3);
+            faceZone   crown_1418636_faces;
+            faceType   internal;
+        }
+
+        crown_1419398
+        {
+            level (2 3);
+            faceZone   crown_1419398_faces;
+            faceType   internal;
+        }
+
+        crown_1420933
+        {
+            level (2 3);
+            faceZone   crown_1420933_faces;
+            faceType   internal;
+        }
+
+        crown_1421046
+        {
+            level (2 3);
+            faceZone   crown_1421046_faces;
+            faceType   internal;
+        }
+
+        crown_1421064
+        {
+            level (2 3);
+            faceZone   crown_1421064_faces;
+            faceType   internal;
+        }
+
+        crown_1422402
+        {
+            level (2 3);
+            faceZone   crown_1422402_faces;
+            faceType   internal;
+        }
+
+        crown_1422655
+        {
+            level (2 3);
+            faceZone   crown_1422655_faces;
+            faceType   internal;
+        }
+
+        crown_1422812
+        {
+            level (2 3);
+            faceZone   crown_1422812_faces;
+            faceType   internal;
+        }
+
+        crown_1422983
+        {
+            level (2 3);
+            faceZone   crown_1422983_faces;
+            faceType   internal;
+        }
+
+        crown_1424080
+        {
+            level (2 3);
+            faceZone   crown_1424080_faces;
+            faceType   internal;
+        }
+
+        crown_1424769
+        {
+            level (2 3);
+            faceZone   crown_1424769_faces;
+            faceType   internal;
+        }
+
+        crown_1425383
+        {
+            level (2 3);
+            faceZone   crown_1425383_faces;
+            faceType   internal;
+        }
+
+        crown_1425872
+        {
+            level (2 3);
+            faceZone   crown_1425872_faces;
+            faceType   internal;
+        }
+
+        crown_1425998
+        {
+            level (2 3);
+            faceZone   crown_1425998_faces;
+            faceType   internal;
+        }
+
+        crown_1426576
+        {
+            level (2 3);
+            faceZone   crown_1426576_faces;
+            faceType   internal;
+        }
+
+        crown_1426742
+        {
+            level (2 3);
+            faceZone   crown_1426742_faces;
+            faceType   internal;
+        }
+
+        crown_1427000
+        {
+            level (2 3);
+            faceZone   crown_1427000_faces;
+            faceType   internal;
+        }
+
+        crown_1427685
+        {
+            level (2 3);
+            faceZone   crown_1427685_faces;
+            faceType   internal;
+        }
+
+        crown_1427731
+        {
+            level (2 3);
+            faceZone   crown_1427731_faces;
+            faceType   internal;
+        }
+
+        crown_1427759
+        {
+            level (2 3);
+            faceZone   crown_1427759_faces;
+            faceType   internal;
+        }
+
+        crown_1429728
+        {
+            level (2 3);
+            faceZone   crown_1429728_faces;
+            faceType   internal;
+        }
+
+        crown_1430121
+        {
+            level (2 3);
+            faceZone   crown_1430121_faces;
+            faceType   internal;
+        }
+
+        crown_1431061
+        {
+            level (2 3);
+            faceZone   crown_1431061_faces;
+            faceType   internal;
+        }
+
+        crown_1431267
+        {
+            level (2 3);
+            faceZone   crown_1431267_faces;
+            faceType   internal;
+        }
+
+        crown_1431510
+        {
+            level (2 3);
+            faceZone   crown_1431510_faces;
+            faceType   internal;
+        }
+
+        crown_1431781
+        {
+            level (2 3);
+            faceZone   crown_1431781_faces;
+            faceType   internal;
+        }
+
+        crown_1432172
+        {
+            level (2 3);
+            faceZone   crown_1432172_faces;
+            faceType   internal;
+        }
+
+        crown_1433411
+        {
+            level (2 3);
+            faceZone   crown_1433411_faces;
+            faceType   internal;
+        }
+
+        crown_1433454
+        {
+            level (2 3);
+            faceZone   crown_1433454_faces;
+            faceType   internal;
+        }
+
+        crown_1434671
+        {
+            level (2 3);
+            faceZone   crown_1434671_faces;
+            faceType   internal;
+        }
+
+        crown_1434775
+        {
+            level (2 3);
+            faceZone   crown_1434775_faces;
+            faceType   internal;
+        }
+
+        crown_1435606
+        {
+            level (2 3);
+            faceZone   crown_1435606_faces;
+            faceType   internal;
+        }
+
+        crown_1435735
+        {
+            level (2 3);
+            faceZone   crown_1435735_faces;
+            faceType   internal;
+        }
+
+        crown_1435874
+        {
+            level (2 3);
+            faceZone   crown_1435874_faces;
+            faceType   internal;
+        }
+
+        crown_1435917
+        {
+            level (2 3);
+            faceZone   crown_1435917_faces;
+            faceType   internal;
+        }
+
+        crown_1436321
+        {
+            level (2 3);
+            faceZone   crown_1436321_faces;
+            faceType   internal;
+        }
+
+        crown_1436450
+        {
+            level (2 3);
+            faceZone   crown_1436450_faces;
+            faceType   internal;
+        }
+
+        crown_1436664
+        {
+            level (2 3);
+            faceZone   crown_1436664_faces;
+            faceType   internal;
+        }
+
+        crown_1436803
+        {
+            level (2 3);
+            faceZone   crown_1436803_faces;
+            faceType   internal;
+        }
+
+        crown_1437108
+        {
+            level (2 3);
+            faceZone   crown_1437108_faces;
+            faceType   internal;
+        }
+
+        crown_1437372
+        {
+            level (2 3);
+            faceZone   crown_1437372_faces;
+            faceType   internal;
+        }
+
+        crown_1437600
+        {
+            level (2 3);
+            faceZone   crown_1437600_faces;
+            faceType   internal;
+        }
+
+        crown_1437819
+        {
+            level (2 3);
+            faceZone   crown_1437819_faces;
+            faceType   internal;
+        }
+
+        crown_1438294
+        {
+            level (2 3);
+            faceZone   crown_1438294_faces;
+            faceType   internal;
+        }
+
+        crown_1438559
+        {
+            level (2 3);
+            faceZone   crown_1438559_faces;
+            faceType   internal;
+        }
+
+        crown_1439057
+        {
+            level (2 3);
+            faceZone   crown_1439057_faces;
+            faceType   internal;
+        }
+
+        crown_1439149
+        {
+            level (2 3);
+            faceZone   crown_1439149_faces;
+            faceType   internal;
+        }
+
+        crown_1439319
+        {
+            level (2 3);
+            faceZone   crown_1439319_faces;
+            faceType   internal;
+        }
+
+        crown_1439355
+        {
+            level (2 3);
+            faceZone   crown_1439355_faces;
+            faceType   internal;
+        }
+
+        crown_1439625
+        {
+            level (2 3);
+            faceZone   crown_1439625_faces;
+            faceType   internal;
+        }
+
+        crown_1439989
+        {
+            level (2 3);
+            faceZone   crown_1439989_faces;
+            faceType   internal;
+        }
+
+        crown_1440123
+        {
+            level (2 3);
+            faceZone   crown_1440123_faces;
+            faceType   internal;
+        }
+
+        crown_1440797
+        {
+            level (2 3);
+            faceZone   crown_1440797_faces;
+            faceType   internal;
+        }
+
+        crown_1440945
+        {
+            level (2 3);
+            faceZone   crown_1440945_faces;
+            faceType   internal;
+        }
+
+        crown_1441494
+        {
+            level (2 3);
+            faceZone   crown_1441494_faces;
+            faceType   internal;
+        }
+
+        crown_1442107
+        {
+            level (2 3);
+            faceZone   crown_1442107_faces;
+            faceType   internal;
+        }
+
+        crown_1442423
+        {
+            level (2 3);
+            faceZone   crown_1442423_faces;
+            faceType   internal;
+        }
+
+        crown_1442930
+        {
+            level (2 3);
+            faceZone   crown_1442930_faces;
+            faceType   internal;
+        }
+
+        crown_1443394
+        {
+            level (2 3);
+            faceZone   crown_1443394_faces;
+            faceType   internal;
+        }
+
+        crown_1444557
+        {
+            level (2 3);
+            faceZone   crown_1444557_faces;
+            faceType   internal;
+        }
+
+        crown_1445217
+        {
+            level (2 3);
+            faceZone   crown_1445217_faces;
+            faceType   internal;
+        }
+
+        crown_1445337
+        {
+            level (2 3);
+            faceZone   crown_1445337_faces;
+            faceType   internal;
+        }
+
+        crown_1446269
+        {
+            level (2 3);
+            faceZone   crown_1446269_faces;
+            faceType   internal;
+        }
+
+        crown_1446842
+        {
+            level (2 3);
+            faceZone   crown_1446842_faces;
+            faceType   internal;
+        }
+
+        crown_1446987
+        {
+            level (2 3);
+            faceZone   crown_1446987_faces;
+            faceType   internal;
+        }
+
+        crown_1447383
+        {
+            level (2 3);
+            faceZone   crown_1447383_faces;
+            faceType   internal;
+        }
+
+        crown_1447701
+        {
+            level (2 3);
+            faceZone   crown_1447701_faces;
+            faceType   internal;
+        }
+
+        crown_1448193
+        {
+            level (2 3);
+            faceZone   crown_1448193_faces;
+            faceType   internal;
+        }
+
+        crown_1448245
+        {
+            level (2 3);
+            faceZone   crown_1448245_faces;
+            faceType   internal;
+        }
+
+        crown_1448394
+        {
+            level (2 3);
+            faceZone   crown_1448394_faces;
+            faceType   internal;
+        }
+
+        crown_1448561
+        {
+            level (2 3);
+            faceZone   crown_1448561_faces;
+            faceType   internal;
+        }
+
+        crown_1449105
+        {
+            level (2 3);
+            faceZone   crown_1449105_faces;
+            faceType   internal;
+        }
+
+        crown_1449646
+        {
+            level (2 3);
+            faceZone   crown_1449646_faces;
+            faceType   internal;
+        }
+
+        crown_1451152
+        {
+            level (2 3);
+            faceZone   crown_1451152_faces;
+            faceType   internal;
+        }
+
+        crown_1451555
+        {
+            level (2 3);
+            faceZone   crown_1451555_faces;
+            faceType   internal;
+        }
+
+        crown_1452235
+        {
+            level (2 3);
+            faceZone   crown_1452235_faces;
+            faceType   internal;
+        }
+
+        crown_1454563
+        {
+            level (2 3);
+            faceZone   crown_1454563_faces;
+            faceType   internal;
+        }
+
+        crown_1454842
+        {
+            level (2 3);
+            faceZone   crown_1454842_faces;
+            faceType   internal;
+        }
+
+        crown_1454848
+        {
+            level (2 3);
+            faceZone   crown_1454848_faces;
+            faceType   internal;
+        }
+
+        crown_1455565
+        {
+            level (2 3);
+            faceZone   crown_1455565_faces;
+            faceType   internal;
+        }
+
+        crown_1455608
+        {
+            level (2 3);
+            faceZone   crown_1455608_faces;
+            faceType   internal;
+        }
+
+        crown_1455833
+        {
+            level (2 3);
+            faceZone   crown_1455833_faces;
+            faceType   internal;
+        }
+
+        crown_1456207
+        {
+            level (2 3);
+            faceZone   crown_1456207_faces;
+            faceType   internal;
+        }
+
+        crown_1456592
+        {
+            level (2 3);
+            faceZone   crown_1456592_faces;
+            faceType   internal;
+        }
+
+        crown_1456833
+        {
+            level (2 3);
+            faceZone   crown_1456833_faces;
+            faceType   internal;
+        }
+
+        crown_1457203
+        {
+            level (2 3);
+            faceZone   crown_1457203_faces;
+            faceType   internal;
+        }
+
+        crown_1457214
+        {
+            level (2 3);
+            faceZone   crown_1457214_faces;
+            faceType   internal;
+        }
+
+        crown_2835284
+        {
+            level (2 3);
+            faceZone   crown_2835284_faces;
+            faceType   internal;
+        }
+
+        crown_2835285
+        {
+            level (2 3);
+            faceZone   crown_2835285_faces;
+            faceType   internal;
+        }
+
+        crown_2835366
+        {
+            level (2 3);
+            faceZone   crown_2835366_faces;
+            faceType   internal;
+        }
+
+        crown_2835715
+        {
+            level (2 3);
+            faceZone   crown_2835715_faces;
+            faceType   internal;
+        }
+
+        crown_2835716
+        {
+            level (2 3);
+            faceZone   crown_2835716_faces;
+            faceType   internal;
+        }
+
+        crown_2955472
+        {
+            level (2 3);
+            faceZone   crown_2955472_faces;
+            faceType   internal;
+        }
+
+        crown_2961619
+        {
+            level (2 3);
+            faceZone   crown_2961619_faces;
+            faceType   internal;
+        }
+
+        crown_3403087
+        {
+            level (2 3);
+            faceZone   crown_3403087_faces;
+            faceType   internal;
+        }
+
+        crown_4637432
+        {
+            level (2 3);
+            faceZone   crown_4637432_faces;
+            faceType   internal;
+        }
+
+        crown_4685539
+        {
+            level (2 3);
+            faceZone   crown_4685539_faces;
+            faceType   internal;
+        }
+
+        crown_4685540
+        {
+            level (2 3);
+            faceZone   crown_4685540_faces;
+            faceType   internal;
+        }
+
+        crown_4908862
+        {
+            level (2 3);
+            faceZone   crown_4908862_faces;
+            faceType   internal;
+        }
+
+        crown_4908863
+        {
+            level (2 3);
+            faceZone   crown_4908863_faces;
+            faceType   internal;
+        }
+
+        crown_4909919
+        {
+            level (2 3);
+            faceZone   crown_4909919_faces;
+            faceType   internal;
+        }
+
+        crown_4909928
+        {
+            level (2 3);
+            faceZone   crown_4909928_faces;
+            faceType   internal;
+        }
+
+        crown_4909929
+        {
+            level (2 3);
+            faceZone   crown_4909929_faces;
+            faceType   internal;
+        }
+
+        crown_4909930
+        {
+            level (2 3);
+            faceZone   crown_4909930_faces;
+            faceType   internal;
+        }
+
+        crown_4909936
+        {
+            level (2 3);
+            faceZone   crown_4909936_faces;
+            faceType   internal;
+        }
+
+        crown_4909937
+        {
+            level (2 3);
+            faceZone   crown_4909937_faces;
+            faceType   internal;
+        }
+
+        crown_4909938
+        {
+            level (2 3);
+            faceZone   crown_4909938_faces;
+            faceType   internal;
+        }
+
+        crown_4910921
+        {
+            level (2 3);
+            faceZone   crown_4910921_faces;
+            faceType   internal;
+        }
+
+        crown_4994109
+        {
+            level (2 3);
+            faceZone   crown_4994109_faces;
+            faceType   internal;
+        }
+
+        crown_4994111
+        {
+            level (2 3);
+            faceZone   crown_4994111_faces;
+            faceType   internal;
+        }
+
+        crown_4994112
+        {
+            level (2 3);
+            faceZone   crown_4994112_faces;
+            faceType   internal;
+        }
+
+        crown_4994118
+        {
+            level (2 3);
+            faceZone   crown_4994118_faces;
+            faceType   internal;
+        }
+
+        crown_4994121
+        {
+            level (2 3);
+            faceZone   crown_4994121_faces;
+            faceType   internal;
+        }
+
+        crown_4994123
+        {
+            level (2 3);
+            faceZone   crown_4994123_faces;
+            faceType   internal;
+        }
+
+        crown_4994131
+        {
+            level (2 3);
+            faceZone   crown_4994131_faces;
+            faceType   internal;
+        }
+
+        crown_4994133
+        {
+            level (2 3);
+            faceZone   crown_4994133_faces;
+            faceType   internal;
+        }
+
+        crown_5008035
+        {
+            level (2 3);
+            faceZone   crown_5008035_faces;
+            faceType   internal;
+        }
+
+        crown_5008038
+        {
+            level (2 3);
+            faceZone   crown_5008038_faces;
+            faceType   internal;
+        }
+
+        crown_5008039
+        {
+            level (2 3);
+            faceZone   crown_5008039_faces;
+            faceType   internal;
+        }
+
+        crown_5008045
+        {
+            level (2 3);
+            faceZone   crown_5008045_faces;
+            faceType   internal;
+        }
+
+        crown_5008047
+        {
+            level (2 3);
+            faceZone   crown_5008047_faces;
+            faceType   internal;
+        }
+
+        crown_5010496
+        {
+            level (2 3);
+            faceZone   crown_5010496_faces;
+            faceType   internal;
+        }
+
+        crown_5015782
+        {
+            level (2 3);
+            faceZone   crown_5015782_faces;
+            faceType   internal;
+        }
+
+        crown_5015790
+        {
+            level (2 3);
+            faceZone   crown_5015790_faces;
+            faceType   internal;
+        }
+
+        crown_5015799
+        {
+            level (2 3);
+            faceZone   crown_5015799_faces;
+            faceType   internal;
+        }
+
+        crown_5015807
+        {
+            level (2 3);
+            faceZone   crown_5015807_faces;
+            faceType   internal;
+        }
+
+        crown_5351480
+        {
+            level (2 3);
+            faceZone   crown_5351480_faces;
+            faceType   internal;
+        }
+
+        crown_5351522
+        {
+            level (2 3);
+            faceZone   crown_5351522_faces;
+            faceType   internal;
+        }
+
+        crown_5737046
+        {
+            level (2 3);
+            faceZone   crown_5737046_faces;
+            faceType   internal;
+        }
+
+        crown_5737057
+        {
+            level (2 3);
+            faceZone   crown_5737057_faces;
+            faceType   internal;
+        }
+
+        crown_5737120
+        {
+            level (2 3);
+            faceZone   crown_5737120_faces;
+            faceType   internal;
+        }
+
+        crown_5737138
+        {
+            level (2 3);
+            faceZone   crown_5737138_faces;
+            faceType   internal;
+        }
+
+        crown_5737139
+        {
+            level (2 3);
+            faceZone   crown_5737139_faces;
+            faceType   internal;
+        }
+
+        crown_5737141
+        {
+            level (2 3);
+            faceZone   crown_5737141_faces;
+            faceType   internal;
+        }
+
+        crown_5737144
+        {
+            level (2 3);
+            faceZone   crown_5737144_faces;
+            faceType   internal;
+        }
+
+        crown_6208936
+        {
+            level (2 3);
+            faceZone   crown_6208936_faces;
+            faceType   internal;
+        }
+
+        crown_6916264
+        {
+            level (2 3);
+            faceZone   crown_6916264_faces;
+            faceType   internal;
+        }
+
+        crown_6916265
+        {
+            level (2 3);
+            faceZone   crown_6916265_faces;
+            faceType   internal;
+        }
+
+        crown_6916266
+        {
+            level (2 3);
+            faceZone   crown_6916266_faces;
+            faceType   internal;
+        }
+
+        crown_6916267
+        {
+            level (2 3);
+            faceZone   crown_6916267_faces;
+            faceType   internal;
+        }
+
+        crown_6916268
+        {
+            level (2 3);
+            faceZone   crown_6916268_faces;
+            faceType   internal;
+        }
+
+        crown_7137228
+        {
+            level (2 3);
+            faceZone   crown_7137228_faces;
+            faceType   internal;
+        }
+
+    }
+
+    refinementRegions
+    {
+    }
+}
+
+snapControls
+{
+    nSmoothPatch    3;
+    tolerance       2.0;
+    nSolveIter      100;
+    nRelaxIter      5;
+    nFeatureSnapIter 10;
+    implicitFeatureSnap false;
+    explicitFeatureSnap true;
+    multiRegionFeatureSnap false;
+}
+
+addLayersControls
+{
+    relativeSizes       true;
+    expansionRatio      1.0;
+    finalLayerThickness 0.3;
+    minThickness        0.1;
+    nGrow               0;
+    featureAngle        60;
+    nRelaxIter          3;
+    nSmoothSurfaceNormals 1;
+    nSmoothNormals      3;
+    nSmoothThickness    10;
+    maxFaceThicknessRatio 0.5;
+    maxThicknessToMedialRatio 0.3;
+    minMedialAxisAngle  90;
+    nBufferCellsNoExtrude 0;
+    nLayerIter          50;
+    layers {}
+}
+
+meshQualityControls
+{
+    maxNonOrtho     65;
+    maxBoundarySkewness 20;
+    maxInternalSkewness 4;
+    maxConcave      80;
+    minVol          1e-13;
+    minTetQuality   -1e30;
+    minArea         -1;
+    minTwist        0.02;
+    minDeterminant  0.001;
+    minFaceWeight   0.02;
+    minVolRatio     0.01;
+    minTriangleTwist -1;
+    nSmoothScale    4;
+    errorReduction  0.75;
+
+    relaxed
+    {
+        maxNonOrtho     75;
+    }
+}
+
+// ************************************************************************* //

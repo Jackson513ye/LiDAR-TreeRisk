@@ -1,0 +1,18 @@
+// ABL conditions for DD=300 deg.
+// Domain is rotated theta=+30.0 deg, so wind is parallel to +x.
+flowDir          (1 0 0);
+zDir             (0 0 1);
+Uref             15.2850;
+// OpenFOAM v2312 uses height relative to the inlet patch minimum z.
+// Zref = DTM_z_max - blockMesh_Zmin + 10 m
+//      = 2.9539999961853 - (-8) + 10 = 20.9539999961853.
+Zref             20.9539999961853;
+z0               uniform 0.03;
+d                uniform 0.0;
+kappa            0.41;
+Cmu              0.09;
+
+// Derived:
+//   uStar   = 0.956724523 m/s
+//   k_ABL   = 3.05107271 m2/s2
+//   epsilon = 0.101786126 m2/s3 at corrected Zref

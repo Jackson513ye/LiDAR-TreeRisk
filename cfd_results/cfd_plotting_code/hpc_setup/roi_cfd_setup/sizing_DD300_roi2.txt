@@ -1,0 +1,9 @@
+=== ROI 2 DD300 domain sizing ===
+theta_deg: +30.0
+roi centre EPSG: (76164.160, 453031.156)
+domain x: [-648.16015625, 967.83984375] Lx=1616.0
+domain y: [-607.15625, 608.84375] Ly=1216.0
+domain z: [-8.0, 196.0] Lz=204.0
+cells: 404 x 304 x 38 = 4,667,008
+z_ref_ground: 2.954000
+blockage_ratio: 9.120%

@@ -1,0 +1,38 @@
+=== ROI 2 domain sizing report ===
+ROI centre (EPSG:28992):   (76164.160, 453031.156)
+Rotation:                  -10.0 deg about z (CW)
+Crown STLs (input):        1177
+H_max (sizing reference):  31.93 m  (buildings=25.37, crowns=31.93, floor=15.0)
+z_ref_ground (= ground_z_max): 2.95 m
+
+Object bbox (rotated, ROI-centred):
+  x: [-440.06, 440.06]
+  y: [-350.58, 350.58]
+  z_top: 34.89
+
+Domain extents (ROI-centred, rotated frame):
+  x: [-600.2, 919.8]   Lx = 1520.0 m
+  y: [-511.2, 512.8]   Ly = 1024.0 m
+  z: [-8.0, 196.0]   Lz = 204.0 m
+
+Padding (over object bbox) and ratio over H_max:
+  upstream:   160.1 m  (5.01 H)   [AIJ >= 5H]
+  downstream: 479.8 m  (15.02 H)   [AIJ >= 15H]
+  lateral S:  160.6 m  (5.03 H)   [AIJ >= 5H]
+  lateral N:  162.3 m  (5.08 H)
+  top:        161.1 m  (5.05 H)        [AIJ >= 5H]
+  bottom:     6.0 m
+
+Mesh:
+  dx = dy = 4.0 m (uniform)
+  Nx x Ny x Nz = 380 x 256 x 48  =  4,669,440 base cells
+  z banding (split at z=44.9 m):
+    band1: Nz=23  grading 4   dz_first ~ 1.06 m   (near-ground ABL)
+    band2: Nz=25  grading 2   dz_first ~ 4.23 m
+  Target <= 5,000,000  -> OK
+
+Blockage ratio: 8.51%   [AIJ <= 3% target]
+
+locationInMesh (rotated frame): (-550.037 0.456 19.710)
+
+(processing took 26.0 s)

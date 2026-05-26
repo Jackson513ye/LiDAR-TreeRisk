@@ -1,0 +1,55 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      nut;
+}
+// Scenario: S3_WSW2 | z0_cfd = 0.03 m (open terrain after Wieringa correction)
+dimensions      [0 2 -1 0 0 0 0];
+internalField   uniform 0;
+
+boundaryField
+{
+    inlet
+    {
+        type            calculated;
+        value           uniform 0;
+    }
+    outlet
+    {
+        type            calculated;
+        value           uniform 0;
+    }
+    ground
+    {
+        // FIX: atmNutkWallFunction (z0 self-consistent with inlet ABL)
+        // Replaces nutkRoughWallFunction (sand-grain Ks approximation
+        // breaks horizontal homogeneity).
+        type            atmNutkWallFunction;
+        z0              uniform 0.03;
+        value           uniform 0;
+    }
+    top
+    {
+        type            calculated;
+        value           uniform 0;
+    }
+    sides
+    {
+        type            symmetry;
+    }
+    buildings_roi3
+    {
+        // Buildings: smooth wall (no roughness)
+        type            nutkWallFunction;
+        value           uniform 0;
+    }
+    ground_roi3
+    {
+        // FIX: atmNutkWallFunction (same as ground)
+        type            atmNutkWallFunction;
+        z0              uniform 0.03;
+        value           uniform 0;
+    }
+}

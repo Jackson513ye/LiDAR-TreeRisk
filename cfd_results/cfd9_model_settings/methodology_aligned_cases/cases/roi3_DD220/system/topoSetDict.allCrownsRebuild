@@ -1,0 +1,28 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2312                                 |
+|   \\  /    A nd           |                                                 |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      topoSetDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+// Convert the cellSet 'allCrownsSet' (built by build_allcrowns_from_stls.py)
+// into a cellZone 'allCrowns'. Replaces any stale zone of the same name.
+actions
+(
+    {
+        name    allCrowns;
+        type    cellZoneSet;
+        action  new;
+        source  setToCellZone;
+        sourceInfo { set allCrownsSet; }
+    }
+);

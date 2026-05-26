@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools >= 68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sat_pp"
+version = "0.1.0"
+description = "Post-processing pipeline for SegmentAnyTree (SaT) point cloud output: instance deduplication, building filtering, anchor-based merging, tree matching, and structural parameter extraction."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Your Name"}]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "laspy>=2.5",
+    "lazrs>=0.6",
+    "shapely>=2.0",
+]
+
+[project.optional-dependencies]
+preprocess = ["pdal"]       # PDAL CLI needed for clip/filter steps
+postprocess = []            # no extra deps beyond core
+
+[project.scripts]
+sat-pp = "sat_pp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

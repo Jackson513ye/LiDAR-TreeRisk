@@ -1,0 +1,594 @@
+roi,tree_id,x,y,species,z_base,height_m,wind_extraction_abs_z_m
+roi1,1294450,80510.701,453102.769,Gleditsia triacanthos 'Skyline',2.65,10.0,13.15
+roi1,1295061,80269.185,452731.027,Platanus x hispanica,1.58,13.31,15.556
+roi1,1295096,80312.888,452941.933,Gleditsia triacanthos 'Skyline',2.67,7.6,10.65
+roi1,1295183,80577.545,453055.351,Robinia pseudoacacia 'Bessoniana',3.39,7.27,11.024
+roi1,1295288,80211.456,452935.819,Robinia pseudoacacia 'Bessoniana',2.31,7.74,10.437
+roi1,1295371,80276.32,452905.369,Gleditsia triacanthos 'Skyline',2.74,7.37,10.478
+roi1,1295392,80600.062,453065.825,Robinia pseudoacacia 'Bessoniana',2.58,9.15,12.188
+roi1,1296358,80622.959,453045.126,Gleditsia triacanthos 'Skyline',3.01,4.44,7.672
+roi1,1297139,80348.102,452938.974,Robinia pseudoacacia 'Bessoniana',2.36,9.31,12.136
+roi1,1297629,80414.873,452834.498,Gleditsia triacanthos 'Skyline',2.86,8.01,11.27
+roi1,1297647,80388.458,452785.895,Gleditsia triacanthos 'Skyline',3.32,4.68,8.234
+roi1,1298011,80412.536,453023.184,Gleditsia triacanthos 'Skyline',2.47,6.83,9.642
+roi1,1298221,80335.427,453080.007,Robinia pseudoacacia 'Bessoniana',1.88,10.16,12.548
+roi1,1298535,80310.38,452818.707,Gleditsia triacanthos 'Skyline',4.05,6.22,10.581
+roi1,1298987,80737.309,453161.469,Tilia platyphyllos,2.55,12.36,15.528
+roi1,1299538,80280.893,452732.449,Platanus x hispanica,1.77,13.45,15.892
+roi1,1299793,80285.889,452812.455,Fraxinus excelsior 'Westhofs Glorie',4.14,8.53,13.096
+roi1,1299912,80417.284,452988.548,Ailanthus altissima,2.79,4.75,7.778
+roi1,1300167,80219.782,452731.106,Tilia x europaea 'Pallida',2.08,10.66,13.273
+roi1,1300439,80281.429,452818.29,Fraxinus excelsior 'Westhofs Glorie',1.93,11.57,14.078
+roi1,1301766,80585.904,453122.341,Gleditsia triacanthos 'Skyline',2.95,6.05,9.302
+roi1,1302389,80296.884,452919.684,Gleditsia triacanthos 'Skyline',2.14,7.33,9.836
+roi1,1302394,80486.959,453166.781,Robinia pseudoacacia 'Unifoliola',2.75,10.54,13.817
+roi1,1302469,80272.033,452912.707,Gleditsia triacanthos 'Skyline',3.71,6.45,10.483
+roi1,1303202,80551.208,452969.355,Gleditsia triacanthos 'Skyline',2.53,7.62,10.531
+roi1,1303352,80330.416,453042.559,Robinia pseudoacacia 'Unifoliola',3.13,11.46,15.163
+roi1,1303738,80508.839,452979.241,Robinia pseudoacacia 'Bessoniana',3.69,5.45,9.412
+roi1,1304231,80360.035,453028.707,Robinia pseudoacacia 'Bessoniana',2.22,10.14,12.867
+roi1,1304308,80545.811,452931.161,Acer saccharinum 'Laciniatum Wieri',2.29,8.81,11.541
+roi1,1304369,80120.606,452951.925,Robinia pseudoacacia 'Unifoliola',2.32,10.35,13.188
+roi1,1304768,80422.807,452778.725,Gleditsia triacanthos 'Skyline',3.91,7.58,11.869
+roi1,1304808,80759.796,453111.119,Aesculus hippocastanum 'Baumannii',1.62,11.29,13.474
+roi1,1305958,80230.745,452884.316,Gleditsia triacanthos 'Skyline',4.3,5.44,10.012
+roi1,1306710,80229.215,452750.106,Platanus x hispanica,5.46,8.07,13.934
+roi1,1307224,80193.371,452969.752,Robinia pseudoacacia 'Unifoliola',2.28,13.16,16.098
+roi1,1307663,80279.988,452949.053,Gleditsia triacanthos 'Skyline',2.42,4.96,7.628
+roi1,1307812,80402.3,453105.996,Robinia pseudoacacia 'Unifoliola',2.88,11.03,14.462
+roi1,1307822,80647.894,453180.156,Ulmus resista 'New Horizon',1.75,7.09,9.195
+roi1,1308217,80591.742,452999.153,Gleditsia triacanthos 'Skyline',3.24,7.41,11.021
+roi1,1308711,80543.232,453146.68,Gleditsia triacanthos 'Skyline',2.69,8.55,11.668
+roi1,1309176,80639.987,453086.688,Platanus x hispanica,3.09,8.3,11.805
+roi1,1309636,80354.279,452842.458,Gleditsia triacanthos 'Skyline',3.0,8.02,11.421
+roi1,1309683,80385.786,453094.058,Robinia pseudoacacia 'Unifoliola',5.23,7.52,13.126
+roi1,1309837,80255.978,452890.534,Gleditsia triacanthos 'Skyline',3.58,6.4,10.3
+roi1,1309876,80626.445,453039.075,Gleditsia triacanthos 'Skyline',2.83,5.22,8.311
+roi1,1310246,80521.093,453134.822,Gleditsia triacanthos 'Skyline',7.66,2.82,10.621
+roi1,1310299,80439.035,452816.229,Prunus subhirtella 'Autumnalis',2.68,1.97,4.748
+roi1,1310792,80345.912,453048.298,Ulmus resista 'New Horizon',2.24,2.14,4.487
+roi1,1311889,80304.363,452956.735,Gleditsia triacanthos 'Skyline',2.99,6.93,10.266
+roi1,1312073,80450.7,453127.758,Robinia pseudoacacia 'Unifoliola',4.46,8.96,13.868
+roi1,1312407,80388.126,453008.238,Robinia pseudoacacia 'Bessoniana',2.58,7.02,9.951
+roi1,1312880,80365.912,453066.975,Robinia pseudoacacia 'Unifoliola',1.87,12.02,14.491
+roi1,1313032,80688.298,453165.582,Prunus serrulata 'Kanzan',2.28,3.63,6.092
+roi1,1313515,80320.675,452978.542,Gleditsia triacanthos 'Skyline',2.87,7.08,10.304
+roi1,1314299,80267.901,452802.127,Tilia x europaea,1.09,13.22,14.971
+roi1,1314644,80317.22,452710.958,Platanus x hispanica,2.28,12.48,15.384
+roi1,1315187,80528.448,452926.743,Acer saccharinum 'Laciniatum Wieri',2.62,7.83,10.842
+roi1,1315270,80803.011,453135.684,Tilia platyphyllos,1.21,15.25,17.222
+roi1,1315459,80134.511,452946.437,Robinia pseudoacacia 'Unifoliola',3.54,6.36,10.218
+roi1,1316195,80608.507,453020.176,Gleditsia triacanthos 'Skyline',2.37,8.33,11.117
+roi1,1316629,80295.195,452796.664,Betula ermanii 'Blush',2.02,9.78,12.289
+roi1,1316734,80263.538,452927.5,Gleditsia triacanthos 'Skyline',4.84,5.04,10.132
+roi1,1317018,80466.235,453080.032,Gleditsia triacanthos 'Skyline',3.54,7.69,11.614
+roi1,1317911,80179.957,452975.423,Robinia pseudoacacia 'Unifoliola',2.26,12.9,15.805
+roi1,1317959,80304.566,452913.158,Robinia pseudoacacia 'Bessoniana',2.67,9.21,12.34
+roi1,1318374,80559.035,452884.94,Acer saccharinum 'Laciniatum Wieri',2.31,8.01,10.721
+roi1,1318955,80432.965,452857.373,Gleditsia triacanthos 'Skyline',2.12,5.93,8.346
+roi1,1319349,80788.594,453139.703,Tilia platyphyllos,2.43,12.93,16.007
+roi1,1319562,80435.682,453032.853,Gleditsia triacanthos 'Skyline',5.89,5.95,12.138
+roi1,1319980,80574.194,453029.465,Gleditsia triacanthos 'Skyline',2.78,7.34,10.487
+roi1,1320389,80150.19,452715.303,Pyrus calleryana 'Chanticleer',2.91,4.03,7.142
+roi1,1320878,80387.656,452830.128,Gleditsia triacanthos 'Skyline',2.81,9.63,12.922
+roi1,1320961,80713.128,453174.029,Tilia platyphyllos,2.3,12.73,15.666
+roi1,1321007,80254.501,452808.505,Tilia x europaea,1.71,11.4,13.68
+roi1,1321153,80250.172,452718.371,Tilia x europaea 'Pallida',1.06,11.74,13.387
+roi1,1321511,80278.844,452726.638,Platanus x hispanica,1.57,12.8,15.01
+roi1,1321945,80309.921,452693.339,Tilia x europaea 'Pallida',1.97,10.75,13.258
+roi1,1322088,80620.711,453228.889,Tilia platyphyllos,2.03,13.06,15.743
+roi1,1322371,80598.078,453038.302,Gleditsia triacanthos 'Skyline',2.46,8.41,11.291
+roi1,1322477,80417.459,452788.08,Gleditsia triacanthos 'Skyline',2.57,9.15,12.178
+roi1,1322692,80547.166,452976.346,Gleditsia triacanthos 'Skyline',3.67,7.34,11.377
+roi1,1323074,80405.831,453034.865,Gleditsia triacanthos 'Skyline',4.91,7.14,12.407
+roi1,1324079,80218.757,452844.001,Betula costata,2.91,7.32,10.596
+roi1,1324990,80668.772,453264.54,Prunus x gondouinii 'Schnee',3.08,1.83,5.002
+roi1,1325312,80089.206,452785.759,Tilia x europaea 'Pallida',5.21,8.62,14.261
+roi1,1325452,80612.487,453063.327,Gleditsia triacanthos 'Skyline',2.15,7.54,10.067
+roi1,1325594,80392.935,452820.825,Gleditsia triacanthos 'Skyline',3.05,7.52,10.946
+roi1,1326073,80557.041,453122.446,Gleditsia triacanthos 'Skyline',6.31,5.31,11.886
+roi1,1326574,80614.804,453140.315,Platanus x hispanica,1.53,14.14,16.377
+roi1,1326595,80768.859,453147.306,Tilia platyphyllos,1.46,13.89,16.045
+roi1,1327015,80453.06,453052.677,Gleditsia triacanthos 'Skyline',4.9,6.44,11.662
+roi1,1327264,80531.945,453002.592,Gleditsia triacanthos 'Skyline',3.54,7.88,11.814
+roi1,1327440,80666.561,453200.709,Tilia platyphyllos,2.27,13.15,16.078
+roi1,1327941,80399.385,452767.12,Gleditsia triacanthos 'Skyline',4.46,6.22,10.991
+roi1,1328318,80519.244,453177.601,Robinia pseudoacacia 'Unifoliola',1.98,11.42,13.971
+roi1,1328708,80073.139,452792.684,Tilia x europaea 'Pallida',3.59,6.97,10.908
+roi1,1328790,80252.219,452878.752,Robinia pseudoacacia 'Bessoniana',2.19,10.53,13.246
+roi1,1328976,80796.0,453116.855,Betula pendula,1.35,11.22,13.131
+roi1,1329094,80503.958,453179.186,Robinia pseudoacacia 'Unifoliola',2.76,9.47,12.704
+roi1,1329195,80153.884,452954.102,Robinia pseudoacacia 'Unifoliola',3.01,11.4,14.98
+roi1,1329514,80486.647,453094.676,Gleditsia triacanthos 'Skyline',3.29,8.54,12.257
+roi1,1329765,80410.926,452894.497,Gleditsia triacanthos 'Skyline',2.74,7.46,10.573
+roi1,1329809,80724.1,453168.51,Tilia platyphyllos,2.02,12.34,14.977
+roi1,1329882,80459.576,453091.614,Gleditsia triacanthos 'Skyline',3.63,8.5,12.555
+roi1,1330715,80397.531,453007.038,Robinia pseudoacacia 'Bessoniana',2.45,10.12,13.076
+roi1,1331415,80425.627,453050.464,Gleditsia triacanthos 'Skyline',3.29,8.5,12.215
+roi1,1331419,80298.0,452719.058,Platanus x hispanica,1.51,13.27,15.444
+roi1,1332319,80553.126,452892.967,Acer saccharinum 'Laciniatum Wieri',2.24,7.76,10.388
+roi1,1332470,80317.955,452805.523,Gleditsia triacanthos 'Skyline',2.2,8.23,10.842
+roi1,1332551,80243.156,452912.672,Gleditsia triacanthos 'Skyline',6.03,4.4,10.65
+roi1,1333292,80442.719,453028.43,Robinia pseudoacacia 'Bessoniana',2.52,8.63,11.582
+roi1,1333456,80679.198,453193.28,Tilia platyphyllos,1.82,14.63,17.182
+roi1,1333676,80255.108,452942.053,Gleditsia triacanthos 'Skyline',2.7,7.09,10.144
+roi1,1333939,80351.851,452974.522,Gleditsia triacanthos 'Skyline',2.44,8.21,11.061
+roi1,1334630,80200.323,452762.029,Platanus x hispanica,1.4,14.02,16.121
+roi1,1335096,80347.554,452853.894,Gleditsia triacanthos 'Skyline',4.33,6.35,10.997
+roi1,1335134,80507.132,453108.884,Gleditsia triacanthos 'Skyline',4.02,8.08,12.504
+roi1,1335599,80307.989,452714.788,Platanus x hispanica,1.57,13.18,15.409
+roi1,1336129,80641.148,453056.148,Platanus x hispanica,2.09,7.68,10.154
+roi1,1336194,80228.904,452942.128,Robinia pseudoacacia 'Bessoniana',2.68,8.55,11.658
+roi1,1336997,80160.078,452967.503,Robinia pseudoacacia 'Unifoliola',2.61,9.49,12.574
+roi1,1337402,80334.813,453004.223,Gleditsia triacanthos 'Skyline',3.5,7.89,11.784
+roi1,1337645,80200.761,452833.909,Tilia x europaea,1.92,11.48,13.974
+roi1,1337768,80234.981,452877.016,Gleditsia triacanthos 'Skyline',2.06,7.63,10.072
+roi1,1338491,80660.584,453204.204,Tilia platyphyllos,2.05,13.32,16.036
+roi1,1338642,80392.49,452876.251,Gleditsia triacanthos 'Skyline',2.63,7.93,10.956
+roi1,1338973,80575.79,453257.405,Celtis occidentalis,2.29,4.51,7.026
+roi1,1339468,80584.998,453247.007,Pterocarya fraxinifolia,2.11,3.72,6.016
+roi1,1339881,80483.415,453100.078,Gleditsia triacanthos 'Skyline',3.44,8.92,12.806
+roi1,1339944,80301.805,452696.835,Tilia x europaea 'Pallida',1.85,10.72,13.106
+roi1,1340111,80368.43,453081.378,Robinia pseudoacacia 'Unifoliola',5.06,9.48,15.014
+roi1,1341246,80517.382,452836.543,Robinia pseudoacacia 'Bessoniana',2.3,9.45,12.222
+roi1,1341537,80298.875,452838.525,Gleditsia triacanthos 'Skyline',2.13,8.03,10.561
+roi1,1341585,80422.2,452874.814,Gleditsia triacanthos 'Skyline',3.75,6.11,10.166
+roi1,1341983,80409.583,452843.915,Gleditsia triacanthos 'Skyline',3.01,6.83,10.182
+roi1,1342143,80563.515,452997.984,Gleditsia triacanthos 'Skyline',4.02,6.07,10.394
+roi1,1342215,80359.841,452944.619,Robinia pseudoacacia 'Bessoniana',2.07,10.04,12.612
+roi1,1342269,80041.502,452921.748,Carpinus betulus 'Fastigiata',2.62,9.32,12.406
+roi1,1342343,80535.76,452996.1,Gleditsia triacanthos 'Skyline',2.4,6.6,9.33
+roi1,1343012,80616.01,453057.312,Gleditsia triacanthos 'Skyline',3.75,4.59,8.57
+roi1,1343045,80706.912,453177.342,Tilia platyphyllos,2.56,13.35,16.578
+roi1,1343137,80552.098,453201.189,Robinia pseudoacacia 'Unifoliola',2.81,10.3,13.625
+roi1,1343776,80493.49,453082.846,Gleditsia triacanthos 'Skyline',2.53,10.04,13.072
+roi1,1344296,80383.016,452955.644,Robinia pseudoacacia 'Bessoniana',2.09,9.15,11.698
+roi1,1344315,80442.848,453070.511,Gleditsia triacanthos 'Skyline',4.22,6.84,11.402
+roi1,1345109,80317.701,452784.545,Tilia x europaea 'Pallida',2.42,7.59,10.39
+roi1,1345229,80095.718,452931.073,Robinia pseudoacacia 'Unifoliola',3.26,10.55,14.338
+roi1,1345965,80125.258,452793.223,Platanus x hispanica,1.32,13.35,15.338
+roi1,1345970,80381.364,453017.455,Robinia pseudoacacia 'Bessoniana',2.45,8.66,11.543
+roi1,1346129,80621.85,453248.14,Prunus cerasifera 'Nigra',2.96,3.41,6.54
+roi1,1346205,80283.437,452899.277,Robinia pseudoacacia 'Bessoniana',2.57,8.78,11.789
+roi1,1346309,80384.673,452976.717,Robinia pseudoacacia 'Bessoniana',4.15,6.96,11.458
+roi1,1347335,80514.225,453096.626,Gleditsia triacanthos 'Skyline',2.73,9.55,12.758
+roi1,1348239,80798.389,453112.271,Styphnolobium japonicum,3.19,9.82,13.501
+roi1,1348938,80535.093,453110.578,Gleditsia triacanthos 'Skyline',2.28,9.76,12.528
+roi1,1349098,80626.961,453195.205,Acer pseudoplatanus,2.76,12.65,16.042
+roi1,1349239,80645.282,453045.59,Platanus x hispanica,3.07,8.11,11.586
+roi1,1349278,80566.506,453049.915,Robinia pseudoacacia 'Bessoniana',4.15,7.99,12.54
+roi1,1349620,80122.558,452771.741,Tilia x europaea 'Pallida',2.58,10.25,13.343
+roi1,1349638,80399.014,452796.706,Prunus subhirtella 'Autumnalis',3.14,2.63,5.902
+roi1,1350083,80447.351,452955.603,Platanus x hispanica,3.59,7.53,11.497
+roi1,1350215,80171.534,452845.386,Tilia x europaea,1.43,12.95,15.028
+roi1,1351084,80157.137,452779.905,Platanus x hispanica,2.58,11.01,14.141
+roi1,1351525,80383.089,453078.978,Robinia pseudoacacia 'Unifoliola',4.9,8.22,13.531
+roi1,1351994,80281.959,452705.122,Tilia x europaea 'Pallida',1.79,9.69,11.965
+roi1,1352556,80333.374,453066.195,Robinia pseudoacacia 'Bessoniana',2.94,6.07,9.314
+roi1,1352922,80579.723,453133.304,Gleditsia triacanthos 'Skyline',3.32,7.17,10.848
+roi1,1353004,80306.34,452825.699,Gleditsia triacanthos 'Skyline',4.04,6.35,10.708
+roi1,1353170,80288.434,452934.255,Gleditsia triacanthos 'Skyline',2.84,7.2,10.4
+roi1,1353728,80608.386,453238.536,Tilia platyphyllos,1.52,12.54,14.687
+roi1,1354145,80505.069,453005.866,Robinia pseudoacacia 'Bessoniana',3.19,8.06,11.653
+roi1,1354457,80259.31,452934.697,Gleditsia triacanthos 'Skyline',3.93,6.19,10.43
+roi1,1354460,80611.984,453014.141,Gleditsia triacanthos 'Skyline',3.47,6.98,10.799
+roi1,1355020,80202.161,452871.816,Tilia x europaea,1.59,11.89,14.074
+roi1,1355186,80559.587,453004.86,Gleditsia triacanthos 'Skyline',2.55,8.49,11.465
+roi1,1355306,80234.972,452926.92,Gleditsia triacanthos 'Skyline',2.12,7.64,10.142
+roi1,1355383,80112.168,452776.161,Tilia x europaea 'Pallida',2.4,11.55,14.528
+roi1,1355673,80203.907,452934.489,Robinia pseudoacacia 'Bessoniana',1.65,10.46,12.633
+roi1,1356132,80230.004,452984.257,Robinia pseudoacacia 'Unifoliola',2.27,12.15,15.028
+roi1,1356270,80437.358,453009.897,Robinia pseudoacacia 'Bessoniana',4.22,6.86,11.423
+roi1,1356288,80262.63,452885.649,Robinia pseudoacacia 'Bessoniana',2.05,10.0,12.55
+roi1,1357064,80074.497,452919.597,Robinia pseudoacacia 'Unifoliola',2.41,9.85,12.752
+roi1,1357090,80148.936,452729.419,Pyrus calleryana 'Chanticleer',2.31,6.04,8.652
+roi1,1357207,80429.014,453044.461,Gleditsia triacanthos 'Skyline',3.58,7.95,11.928
+roi1,1357509,80409.274,452976.512,Ailanthus altissima,3.5,4.3,8.015
+roi1,1357512,80688.299,453181.838,Styphnolobium japonicum,2.1,13.08,15.834
+roi1,1357542,80360.219,452959.94,Gleditsia triacanthos 'Skyline',4.11,6.83,11.282
+roi1,1357801,80289.542,452801.398,Betula ermanii 'Blush',1.86,11.04,13.452
+roi1,1359087,80448.405,453014.734,Robinia pseudoacacia 'Bessoniana',4.45,5.73,10.466
+roi1,1359401,80757.242,453152.204,Tilia platyphyllos,2.47,12.66,15.763
+roi1,1359655,80336.713,452933.479,Robinia pseudoacacia 'Bessoniana',2.73,7.2,10.29
+roi1,1359931,80339.536,452818.193,Gleditsia triacanthos 'Skyline',2.32,6.27,8.904
+roi1,1360289,80588.789,453158.035,Platanus x hispanica,1.81,12.34,14.767
+roi1,1360502,80179.664,452770.312,Platanus x hispanica,4.28,10.11,14.895
+roi1,1360732,80418.993,453061.727,Gleditsia triacanthos 'Skyline',2.26,9.2,11.92
+roi1,1360899,80420.482,452825.058,Gleditsia triacanthos 'Skyline',3.25,8.63,12.312
+roi1,1360957,80520.991,452962.237,Robinia pseudoacacia 'Bessoniana',2.51,6.96,9.818
+roi1,1361243,80537.787,453203.607,Robinia pseudoacacia 'Unifoliola',2.68,11.11,14.346
+roi1,1361562,80393.908,452776.473,Gleditsia triacanthos 'Skyline',4.42,5.26,9.943
+roi1,1361765,80526.579,452954.623,Robinia pseudoacacia 'Bessoniana',1.87,8.14,10.417
+roi1,1361829,80341.141,452943.07,Gleditsia triacanthos 'Skyline',4.54,6.11,10.956
+roi1,1361835,80399.864,453091.269,Robinia pseudoacacia 'Unifoliola',1.88,10.65,13.062
+roi1,1362129,80649.82,453210.48,Tilia platyphyllos,2.45,14.13,17.286
+roi1,1362257,80659.185,453270.07,Prunus x gondouinii 'Schnee',3.13,2.34,5.587
+roi1,1362339,80351.032,453068.983,Robinia pseudoacacia 'Unifoliola',2.28,10.38,13.179
+roi1,1362349,80361.409,452880.069,Gleditsia triacanthos 'Skyline',5.3,5.27,10.834
+roi1,1362476,80565.731,453157.665,Gleditsia triacanthos 'Skyline',2.64,7.9,10.935
+roi1,1362786,80739.658,453120.058,Aesculus hippocastanum 'Baumannii',1.47,11.97,14.039
+roi1,1363111,80697.154,453158.377,Acer pseudoplatanus,2.02,9.18,11.659
+roi1,1363660,80520.876,453191.388,Robinia pseudoacacia 'Unifoliola',2.52,11.57,14.668
+roi1,1363776,80414.664,452887.899,Gleditsia triacanthos 'Skyline',2.19,6.75,9.278
+roi1,1364478,80644.213,453213.775,Tilia platyphyllos,2.08,14.81,17.63
+roi1,1364786,80469.923,453154.787,Robinia pseudoacacia 'Unifoliola',2.44,11.39,14.4
+roi1,1364798,80431.267,453022.943,Robinia pseudoacacia 'Bessoniana',3.02,7.25,10.632
+roi1,1365612,80208.864,452735.667,Tilia x europaea 'Pallida',5.37,9.19,15.02
+roi1,1366203,80555.994,453042.827,Robinia pseudoacacia 'Bessoniana',2.03,10.64,13.202
+roi1,1366625,80347.612,452981.81,Gleditsia triacanthos 'Skyline',4.32,6.51,11.156
+roi1,1366867,80101.942,452944.396,Robinia pseudoacacia 'Unifoliola',2.34,12.26,15.213
+roi1,1366903,80747.547,453132.331,Betula pendula,2.29,8.0,10.69
+roi1,1367288,80439.083,453076.915,Gleditsia triacanthos 'Skyline',2.83,7.77,10.988
+roi1,1367319,80574.643,453223.333,Aesculus hippocastanum 'Baumannii',1.68,5.39,7.339
+roi1,1367356,80327.415,453074.224,Robinia pseudoacacia 'Bessoniana',2.43,9.31,12.206
+roi1,1367652,80542.667,453254.948,Aesculus hippocastanum 'Baumannii',1.57,9.08,11.104
+roi1,1367870,80414.742,452999.231,Robinia pseudoacacia 'Bessoniana',2.95,7.39,10.71
+roi1,1368840,80611.372,453133.546,Platanus x hispanica,1.84,11.78,14.209
+roi1,1369281,80786.132,453133.659,Betula pendula,2.15,11.18,13.889
+roi1,1369522,80680.399,453257.71,Prunus serrulata 'Kanzan',2.96,2.3,5.375
+roi1,1369592,80363.867,452954.268,Gleditsia triacanthos 'Skyline',5.1,6.19,11.599
+roi1,1369865,80790.9,453118.18,Betula pendula,1.21,13.45,15.332
+roi1,1369920,80672.718,453197.123,Tilia platyphyllos,2.09,13.84,16.622
+roi1,1370815,80588.228,453005.255,Gleditsia triacanthos 'Skyline',4.74,6.02,11.061
+roi1,1371099,80422.562,453055.613,Gleditsia triacanthos 'Skyline',2.78,8.72,11.936
+roi1,1371193,80535.36,453027.936,Robinia pseudoacacia 'Bessoniana',2.79,7.71,10.886
+roi1,1371247,80271.513,452736.411,Platanus x hispanica,1.43,12.94,15.017
+roi1,1371897,80300.089,452964.134,Gleditsia triacanthos 'Skyline',2.55,7.63,10.561
+roi1,1372148,80531.539,453116.722,Gleditsia triacanthos 'Skyline',4.48,6.74,11.557
+roi1,1372247,80483.732,452984.198,Pterocarya fraxinifolia,2.71,4.49,7.424
+roi1,1372460,80315.56,453090.89,Robinia pseudoacacia 'Bessoniana',3.59,8.15,12.148
+roi1,1373263,80317.108,452934.634,Gleditsia triacanthos 'Skyline',2.6,8.29,11.304
+roi1,1373555,80112.825,452937.788,Robinia pseudoacacia 'Unifoliola',3.51,11.6,15.69
+roi1,1373617,80440.445,452997.151,Ailanthus altissima,4.45,4.41,9.08
+roi1,1373638,80567.356,453041.358,Gleditsia triacanthos 'Skyline',4.22,6.36,10.898
+roi1,1373806,80407.116,452901.057,Gleditsia triacanthos 'Skyline',2.87,7.4,10.64
+roi1,1373992,80380.967,452846.388,Gleditsia triacanthos 'Skyline',3.18,7.07,10.604
+roi1,1374408,80209.762,452758.084,Platanus x hispanica,2.1,12.77,15.508
+roi1,1374812,80391.086,452968.003,Robinia pseudoacacia 'Bessoniana',5.59,4.79,10.62
+roi1,1375371,80334.935,452826.036,Gleditsia triacanthos 'Skyline',2.6,7.4,10.37
+roi1,1375796,80685.18,453189.924,Tilia platyphyllos,2.8,14.17,17.678
+roi1,1375851,80821.092,453130.617,Tilia platyphyllos,1.17,15.59,17.54
+roi1,1376111,80501.534,453164.707,Robinia pseudoacacia 'Unifoliola',5.32,7.75,13.458
+roi1,1377069,80562.372,453163.497,Gleditsia triacanthos 'Skyline',3.15,8.07,11.624
+roi1,1377288,80444.637,453003.137,Ailanthus altissima,2.61,6.72,9.666
+roi1,1377408,80213.688,452913.826,Gleditsia triacanthos 'Skyline',3.36,6.57,10.258
+roi1,1377735,80258.456,452737.529,Platanus x hispanica,1.69,13.76,16.138
+roi1,1378013,80496.885,453076.691,Gleditsia triacanthos 'Skyline',3.26,5.95,9.508
+roi1,1378180,80604.918,453026.606,Gleditsia triacanthos 'Skyline',2.39,8.88,11.714
+roi1,1378362,80432.526,453038.315,Gleditsia triacanthos 'Skyline',4.77,6.8,11.91
+roi1,1379176,80629.99,453032.995,Gleditsia triacanthos 'Skyline',2.51,6.13,8.946
+roi1,1379656,80546.645,453140.4,Gleditsia triacanthos 'Skyline',5.26,5.13,10.646
+roi1,1380038,80221.37,452941.894,Liriodendron tulipifera,2.41,5.82,8.521
+roi1,1380122,80309.981,453040.521,Robinia pseudoacacia 'Unifoliola',1.52,13.23,15.412
+roi1,1380813,80186.301,452903.276,Betula ermanii 'Blush',2.74,6.75,9.828
+roi1,1381013,80638.682,453216.909,Tilia platyphyllos,1.78,14.29,16.784
+roi1,1381276,80584.582,453011.659,Gleditsia triacanthos 'Skyline',2.92,7.34,10.627
+roi1,1381573,80429.379,452945.941,Ailanthus altissima,3.2,3.76,7.148
+roi1,1382863,80353.555,453037.805,Robinia pseudoacacia 'Bessoniana',2.8,7.95,11.148
+roi1,1383042,80153.086,452739.246,Pyrus calleryana 'Chanticleer',3.23,3.28,6.674
+roi1,1383280,80553.663,453128.373,Gleditsia triacanthos 'Skyline',3.82,8.17,12.398
+roi1,1383330,80731.469,453139.811,Betula pendula,3.22,7.59,11.19
+roi1,1383460,80314.97,452919.956,Robinia pseudoacacia 'Bessoniana',2.4,7.62,10.401
+roi1,1383540,80414.556,452803.295,Prunus subhirtella 'Autumnalis',3.64,0.68,4.354
+roi1,1383618,80416.635,453103.299,Robinia pseudoacacia 'Unifoliola',4.21,9.2,13.87
+roi1,1383921,80197.297,452982.286,Robinia pseudoacacia 'Unifoliola',2.16,12.35,15.128
+roi1,1384111,80222.217,452899.088,Gleditsia triacanthos 'Skyline',5.02,5.13,10.406
+roi1,1384537,80524.987,453128.234,Gleditsia triacanthos 'Skyline',3.69,4.55,8.468
+roi1,1385342,80375.072,453026.355,Robinia pseudoacacia 'Bessoniana',2.83,8.56,11.818
+roi1,1385453,80515.367,453013.029,Robinia pseudoacacia 'Bessoniana',2.7,8.42,11.541
+roi1,1385644,80294.009,452906.209,Robinia pseudoacacia 'Bessoniana',2.41,9.11,11.976
+roi1,1385948,80398.848,453046.885,Gleditsia triacanthos 'Skyline',6.67,4.49,11.384
+roi1,1386467,80373.022,452860.033,Gleditsia triacanthos 'Skyline',3.65,7.19,11.2
+roi1,1386617,80369.036,452765.272,Prunus subhirtella 'Autumnalis',3.1,1.91,5.106
+roi1,1386785,80600.115,453130.018,Platanus x hispanica,2.39,9.83,12.712
+roi1,1386844,80539.283,452990.12,Gleditsia triacanthos 'Skyline',2.57,8.7,11.705
+roi1,1386900,80063.045,452930.509,Carpinus betulus 'Fastigiata',3.06,7.66,11.103
+roi1,1386944,80681.836,453151.008,Aesculus hippocastanum 'Baumannii',1.72,11.27,13.554
+roi1,1386985,80640.485,453210.043,Robinia pseudoacacia 'Bessoniana',1.83,14.13,16.666
+roi1,1387099,80538.504,453104.562,Gleditsia triacanthos 'Skyline',2.19,6.61,9.131
+roi1,1387880,80463.292,453085.137,Gleditsia triacanthos 'Skyline',2.82,8.89,12.154
+roi1,1387923,80572.888,453145.482,Gleditsia triacanthos 'Skyline',2.85,7.59,10.82
+roi1,1389092,80273.125,452892.332,Robinia pseudoacacia 'Bessoniana',1.85,12.15,14.608
+roi1,1389161,80779.402,453104.143,Aesculus hippocastanum 'Baumannii',1.62,9.69,11.794
+roi1,1389169,80178.006,452881.782,Quercus robur 'Pendula',2.2,1.84,4.132
+roi1,1389274,80819.951,453125.375,Styphnolobium japonicum,1.56,13.38,15.609
+roi1,1389344,80372.638,453011.439,Robinia pseudoacacia 'Bessoniana',3.26,5.47,9.003
+roi1,1390001,80547.085,452926.446,Acer saccharinum 'Laciniatum Wieri',2.36,9.23,12.052
+roi1,1390632,80242.109,452821.072,Betula ermanii 'Blush',2.06,8.28,10.754
+roi1,1390646,80316.385,452985.95,Gleditsia triacanthos 'Skyline',2.73,7.04,10.122
+roi1,1390721,80319.569,452716.266,Platanus x hispanica,1.93,13.19,15.78
+roi1,1390950,80796.562,453137.522,Tilia platyphyllos,1.69,14.12,16.516
+roi1,1391299,80184.789,452881.325,Fagus sylvatica 'Grandidentata',2.05,2.54,4.717
+roi1,1391315,80471.397,452804.782,Gleditsia triacanthos 'Skyline',3.28,7.9,11.575
+roi1,1391735,80554.638,452923.731,Acer saccharinum 'Laciniatum Wieri',3.13,6.87,10.344
+roi1,1392257,80449.223,452790.315,Gleditsia triacanthos 'Skyline',2.01,8.51,10.946
+roi1,1392636,80490.406,453087.949,Gleditsia triacanthos 'Skyline',3.36,6.4,10.08
+roi1,1393222,80827.765,453128.883,Tilia platyphyllos,2.01,15.2,17.97
+roi1,1394106,80674.853,453170.87,Styphnolobium japonicum,1.91,12.5,15.035
+roi1,1394109,80595.32,453239.001,Acer pseudoplatanus 'Erythrocarpum',1.98,9.77,12.238
+roi1,1394124,80357.789,452836.378,Gleditsia triacanthos 'Skyline',2.56,8.26,11.233
+roi1,1394127,80556.105,453010.87,Gleditsia triacanthos 'Skyline',3.68,6.65,10.663
+roi1,1394313,80545.968,453035.678,Robinia pseudoacacia 'Bessoniana',2.08,10.64,13.252
+roi1,1394326,80189.812,452766.66,Platanus x hispanica,2.29,10.24,13.042
+roi1,1394409,80154.906,452726.895,Pyrus calleryana 'Chanticleer',3.67,3.22,7.051
+roi1,1394632,80189.598,452892.417,Betula ermanii 'Blush',2.55,8.58,11.559
+roi1,1395049,80420.422,453017.829,Robinia pseudoacacia 'Bessoniana',2.71,9.39,12.57
+roi1,1395465,80333.821,452955.701,Gleditsia triacanthos 'Skyline',2.59,7.46,10.423
+roi1,1395534,80114.664,452797.557,Platanus x hispanica,1.67,12.89,15.205
+roi1,1395585,80786.97,453119.176,Betula pendula,3.05,10.58,14.159
+roi1,1395592,80031.455,452917.815,Carpinus betulus 'Fastigiata',2.52,9.11,12.086
+roi1,1395772,80390.831,452989.297,Robinia pseudoacacia 'Bessoniana',2.98,7.93,11.306
+roi1,1395882,80540.351,452911.006,Acer saccharinum 'Laciniatum Wieri',2.18,8.6,11.21
+roi1,1395893,80567.558,452991.052,Gleditsia triacanthos 'Skyline',2.06,8.13,10.597
+roi1,1396025,80364.68,452874.374,Gleditsia triacanthos 'Skyline',2.61,8.38,11.409
+roi1,1396432,80144.11,452855.456,Fraxinus excelsior 'Westhofs Glorie',2.15,10.1,12.755
+roi1,1396608,80576.354,453139.38,Gleditsia triacanthos 'Skyline',2.89,6.14,9.337
+roi1,1397009,80292.601,452927.033,Gleditsia triacanthos 'Skyline',4.19,5.68,10.154
+roi1,1397276,80642.45,453097.523,Platanus x hispanica,2.11,9.7,12.295
+roi1,1397388,80314.448,452811.556,Gleditsia triacanthos 'Skyline',2.67,7.99,11.06
+roi1,1397889,80369.343,452809.029,Gleditsia triacanthos 'Skyline',3.42,8.0,11.82
+roi1,1398151,80515.378,452970.348,Robinia pseudoacacia 'Bessoniana',3.08,3.02,6.251
+roi1,1398193,80503.758,453114.998,Gleditsia triacanthos 'Skyline',2.79,6.67,9.794
+roi1,1398914,80262.277,452807.69,Fagus sylvatica,2.1,11.51,14.186
+roi1,1399379,80626.194,453224.758,Tilia platyphyllos,2.22,10.46,13.203
+roi1,1399592,80319.257,452852.926,Gleditsia triacanthos 'Skyline',2.74,7.47,10.584
+roi1,1399855,80607.502,453207.618,Ulmus resista 'New Horizon',1.67,6.67,8.674
+roi1,1400054,80648.627,453183.827,Ulmus resista 'New Horizon',1.84,6.35,8.508
+roi1,1400839,80165.631,452776.423,Platanus x hispanica,2.65,8.62,11.701
+roi1,1401457,80267.755,452920.019,Gleditsia triacanthos 'Skyline',5.57,4.83,10.642
+roi1,1401937,80750.667,453155.031,Tilia platyphyllos,2.09,13.01,15.75
+roi1,1402256,80525.789,453021.12,Robinia pseudoacacia 'Bessoniana',2.03,9.59,12.099
+roi1,1403338,80208.74,452857.885,Fagus sylvatica 'Grandidentata',1.55,4.84,6.632
+roi1,1403624,80402.267,453040.94,Gleditsia triacanthos 'Skyline',3.81,7.42,11.601
+roi1,1404052,80309.962,452720.082,Platanus x hispanica,1.29,13.7,15.675
+roi1,1404132,80500.189,453121.032,Gleditsia triacanthos 'Skyline',6.75,4.33,11.296
+roi1,1404156,80219.708,452754.002,Platanus x hispanica,2.09,11.73,14.407
+roi1,1404193,80352.419,452783.064,Gleditsia triacanthos 'Skyline',2.68,6.7,9.715
+roi1,1404372,80550.575,453133.944,Gleditsia triacanthos 'Skyline',4.88,7.16,12.398
+roi1,1404535,80364.124,452817.789,Gleditsia triacanthos 'Skyline',5.3,6.74,12.377
+roi1,1405129,80462.598,452983.516,Gleditsia triacanthos,3.04,6.45,9.812
+roi1,1405216,80717.792,453130.98,Aesculus hippocastanum 'Baumannii',1.45,11.37,13.388
+roi1,1405234,80436.046,453130.285,Robinia pseudoacacia 'Unifoliola',2.78,10.87,14.193
+roi1,1405350,80470.047,453073.29,Gleditsia triacanthos 'Skyline',2.42,9.33,12.216
+roi1,1405553,80540.342,453151.695,Gleditsia triacanthos 'Skyline',4.11,7.26,11.733
+roi1,1406073,80445.713,452839.878,Gleditsia triacanthos 'Skyline',2.43,7.32,10.116
+roi1,1406264,80239.81,452722.857,Tilia x europaea 'Pallida',1.49,11.26,13.313
+roi1,1406550,80411.927,452797.597,Gleditsia triacanthos 'Skyline',2.04,7.23,9.632
+roi1,1407561,80657.207,453176.559,Prunus serrulata 'Kanzan',1.85,4.09,6.145
+roi1,1407624,80685.255,453185.119,Styphnolobium japonicum,1.7,14.57,16.998
+roi1,1407635,80624.632,453128.871,Platanus x hispanica,1.33,12.04,13.972
+roi1,1407696,80399.395,452864.232,Gleditsia triacanthos 'Skyline',3.56,6.51,10.396
+roi1,1408013,80370.825,452995.557,Robinia pseudoacacia 'Bessoniana',2.68,9.76,12.928
+roi1,1408345,80393.863,452960.001,Robinia pseudoacacia 'Bessoniana',2.35,7.83,10.572
+roi1,1409171,80197.419,452740.565,Tilia x europaea 'Pallida',2.62,10.59,13.74
+roi1,1410556,80309.66,453081.968,Robinia pseudoacacia 'Bessoniana',2.83,9.63,12.942
+roi1,1410854,80259.225,453006.806,Robinia pseudoacacia 'Unifoliola',2.33,11.96,14.888
+roi1,1411128,80379.392,453001.764,Robinia pseudoacacia 'Bessoniana',4.4,8.16,12.968
+roi1,1411202,80308.701,452949.337,Gleditsia triacanthos 'Skyline',3.78,6.45,10.552
+roi1,1411204,80290.97,453013.962,Robinia pseudoacacia 'Unifoliola',4.0,7.44,11.812
+roi1,1411438,80408.669,453012.42,Robinia pseudoacacia 'Bessoniana',1.93,9.65,12.062
+roi1,1411503,80133.155,452691.55,Pyrus calleryana 'Chanticleer',4.31,5.09,9.654
+roi1,1411647,80677.136,453189.37,Styphnolobium japonicum,1.76,14.3,16.775
+roi1,1411700,80546.525,452902.754,Acer saccharinum 'Laciniatum Wieri',2.73,7.67,10.784
+roi1,1411932,80226.439,452891.793,Gleditsia triacanthos 'Skyline',2.9,7.27,10.534
+roi1,1412289,80618.466,453133.307,Platanus x hispanica,2.02,10.86,13.423
+roi1,1412315,80248.637,452741.794,Platanus x hispanica,2.19,12.56,15.378
+roi1,1412689,80781.674,453142.265,Tilia platyphyllos,2.25,13.29,16.204
+roi1,1412774,80217.905,452906.508,Gleditsia triacanthos 'Skyline',3.5,6.28,10.094
+roi1,1412940,80594.325,453044.811,Gleditsia triacanthos 'Skyline',3.41,7.57,11.359
+roi1,1412983,80251.73,452897.868,Gleditsia triacanthos 'Skyline',4.45,5.69,10.425
+roi1,1413037,80589.109,453256.195,Tilia platyphyllos,1.63,11.98,14.209
+roi1,1413215,80369.03,452866.908,Gleditsia triacanthos 'Skyline',5.29,4.52,10.036
+roi1,1413557,80173.192,452961.791,Robinia pseudoacacia 'Unifoliola',2.75,10.33,13.596
+roi1,1413768,80233.346,452996.652,Robinia pseudoacacia 'Unifoliola',1.9,12.07,14.574
+roi1,1414024,80326.703,452840.23,Gleditsia triacanthos 'Skyline',2.84,7.45,10.663
+roi1,1414820,80552.553,453017.031,Gleditsia triacanthos 'Skyline',3.12,8.06,11.583
+roi1,1414881,80442.758,452799.273,Gleditsia triacanthos 'Skyline',2.86,6.81,10.01
+roi1,1415231,80409.295,453028.746,Gleditsia triacanthos 'Skyline',2.67,8.74,11.847
+roi1,1415337,80560.496,453116.542,Gleditsia triacanthos 'Skyline',2.86,8.86,12.163
+roi1,1415373,80305.349,453024.433,Robinia pseudoacacia 'Unifoliola',2.55,11.88,15.024
+roi1,1415563,80241.66,452871.768,Robinia pseudoacacia 'Bessoniana',2.7,6.98,10.029
+roi1,1415583,80476.919,453061.192,Gleditsia triacanthos 'Skyline',2.79,9.19,12.439
+roi1,1415827,80322.113,453098.576,Ulmus 'Lobel',2.1,14.49,17.315
+roi1,1416166,80564.977,452876.78,Acer saccharinum 'Laciniatum Wieri',2.42,8.73,11.586
+roi1,1416321,80276.446,453016.495,Robinia pseudoacacia 'Unifoliola',1.72,13.01,15.381
+roi1,1416344,80325.419,452970.304,Gleditsia triacanthos 'Skyline',3.97,5.75,10.008
+roi1,1416553,80426.21,453004.691,Robinia pseudoacacia 'Bessoniana',4.51,6.48,11.314
+roi1,1416726,80194.461,452832.435,Tilia x europaea,0.96,13.73,15.376
+roi1,1417006,80329.67,452962.948,Gleditsia triacanthos 'Skyline',1.9,8.31,10.626
+roi1,1417280,80581.609,453016.808,Gleditsia triacanthos 'Skyline',2.61,8.58,11.619
+roi1,1418411,80187.013,452744.832,Tilia x europaea 'Pallida',2.38,13.0,16.03
+roi1,1418589,80569.188,453151.533,Gleditsia triacanthos 'Skyline',2.42,8.15,10.978
+roi1,1420271,80224.382,452849.562,Betula costata,2.47,8.78,11.689
+roi1,1420323,80192.682,452868.351,Tilia x europaea,2.09,12.22,14.921
+roi1,1420736,80646.457,453205.135,Robinia pseudoacacia 'Bessoniana',1.89,13.29,15.844
+roi1,1420905,80730.456,453165.007,Tilia platyphyllos,2.0,13.65,16.333
+roi1,1421003,80143.684,452762.983,Tilia x europaea 'Pallida',2.49,10.52,13.536
+roi1,1421253,80131.109,452768.38,Tilia x europaea 'Pallida',2.6,11.07,14.224
+roi1,1421448,80300.636,452724.175,Platanus x hispanica,1.41,13.2,15.27
+roi1,1421695,80159.078,452736.766,Pyrus calleryana 'Chanticleer',2.83,4.04,7.072
+roi1,1421778,80699.315,453140.866,Aesculus hippocastanum 'Baumannii',1.48,11.91,13.986
+roi1,1422378,80261.248,452713.649,Tilia x europaea 'Pallida',3.0,6.07,9.374
+roi1,1422401,80495.16,452998.698,Robinia pseudoacacia 'Bessoniana',2.22,7.29,9.875
+roi1,1422684,80039.713,452905.002,Prunus avium 'Plena',2.57,5.25,8.082
+roi1,1423076,80232.116,452820.176,Betula ermanii 'Blush',2.13,6.7,9.165
+roi1,1423128,80701.516,453180.484,Tilia platyphyllos,1.93,14.05,16.682
+roi1,1423258,80176.832,452749.229,Tilia x europaea 'Pallida',1.85,9.4,11.72
+roi1,1423567,80318.148,452689.925,Tilia x europaea 'Pallida',1.76,9.17,11.388
+roi1,1424252,80577.849,453166.511,Platanus x hispanica,1.8,14.61,17.14
+roi1,1424548,80388.818,452882.68,Gleditsia triacanthos 'Skyline',2.04,8.49,10.954
+roi1,1425503,80549.119,453023.067,Gleditsia triacanthos 'Skyline',2.6,8.3,11.315
+roi1,1425658,80643.971,453119.971,Platanus x hispanica,2.52,9.78,12.789
+roi1,1425729,80273.236,452812.683,Betula ermanii 'Blush',2.05,11.09,13.695
+roi1,1426005,80288.359,452723.182,Platanus x hispanica,1.84,13.32,15.826
+roi1,1426268,80571.534,452984.235,Gleditsia triacanthos 'Skyline',2.37,8.66,11.463
+roi1,1426439,80552.001,452929.947,Acer saccharinum 'Laciniatum Wieri',3.76,7.79,11.94
+roi1,1427093,80456.608,453046.595,Gleditsia triacanthos 'Skyline',3.37,7.87,11.634
+roi1,1428393,80357.543,453013.846,Robinia pseudoacacia 'Bessoniana',2.12,11.02,13.691
+roi1,1428841,80638.299,453077.222,Platanus x hispanica,0.73,10.03,11.262
+roi1,1428989,80230.823,452726.662,Tilia x europaea 'Pallida',2.33,9.62,12.431
+roi1,1429591,80606.074,453196.513,Platanus x hispanica 'Bloodgood',2.54,6.66,9.533
+roi1,1430311,80267.288,452819.468,Betula ermanii 'Blush',2.7,9.97,13.169
+roi1,1430411,80177.95,452853.402,Tilia x europaea,2.07,12.62,15.321
+roi1,1431045,80657.613,453172.495,Prunus serrulata 'Kanzan',1.76,3.8,5.75
+roi1,1431176,80349.898,452850.068,Gleditsia triacanthos 'Skyline',2.33,8.08,10.814
+roi1,1431703,80634.949,453064.777,Platanus x hispanica,2.22,7.88,10.494
+roi1,1431713,80439.231,452848.527,Gleditsia triacanthos 'Skyline',2.67,8.04,11.112
+roi1,1431965,80602.146,453243.979,Tilia platyphyllos,1.91,12.43,14.962
+roi1,1432133,80562.506,453113.411,Gleditsia triacanthos 'Skyline',4.18,5.99,10.47
+roi1,1432268,80192.858,452861.511,Fagus sylvatica 'Grandidentata',2.29,9.11,11.856
+roi1,1432383,80286.209,452794.357,Betula ermanii 'Blush',2.52,9.98,12.999
+roi1,1432463,80473.458,453067.315,Gleditsia triacanthos 'Skyline',3.41,8.69,12.534
+roi1,1432504,80366.234,453020.225,Robinia pseudoacacia 'Bessoniana',2.44,9.16,12.058
+roi1,1432587,80330.888,452833.144,Gleditsia triacanthos 'Skyline',2.3,7.75,10.438
+roi1,1433350,80583.559,453126.715,Gleditsia triacanthos 'Skyline',2.35,7.81,10.55
+roi1,1434120,80271.333,452709.598,Tilia x europaea 'Pallida',1.96,10.72,13.216
+roi1,1434259,80445.811,453065.379,Gleditsia triacanthos 'Skyline',2.75,9.23,12.442
+roi1,1434600,80812.995,453132.763,Tilia platyphyllos,1.58,13.84,16.112
+roi1,1434677,80338.203,452948.195,Gleditsia triacanthos 'Skyline',2.84,7.54,10.757
+roi1,1436137,80601.567,453032.272,Gleditsia triacanthos 'Skyline',3.39,7.23,10.982
+roi1,1436270,80590.579,453051.282,Gleditsia triacanthos 'Skyline',4.04,6.51,10.875
+roi1,1436391,80690.953,453186.528,Tilia platyphyllos,1.82,14.71,17.266
+roi1,1436920,80577.79,453023.303,Gleditsia triacanthos 'Skyline',2.62,7.56,10.558
+roi1,1436987,80146.619,452784.438,Platanus x hispanica,5.55,9.6,15.63
+roi1,1437071,80502.989,452987.501,Robinia pseudoacacia 'Bessoniana',2.15,8.31,10.876
+roi1,1437244,80212.987,452977.467,Robinia pseudoacacia 'Unifoliola',2.8,11.17,14.529
+roi1,1437587,80234.707,452947.523,Robinia pseudoacacia 'Bessoniana',1.89,10.08,12.474
+roi1,1437926,80370.805,452949.73,Robinia pseudoacacia 'Bessoniana',2.73,8.5,11.655
+roi1,1437961,80222.598,452822.356,Betula ermanii 'Blush',1.8,6.17,8.279
+roi1,1439191,80290.54,452728.459,Platanus x hispanica,1.65,14.05,16.402
+roi1,1439304,80139.149,452706.201,Pyrus calleryana 'Chanticleer',1.62,4.87,6.734
+roi1,1439565,80290.69,453026.581,Robinia pseudoacacia 'Unifoliola',1.75,12.09,14.444
+roi1,1439653,80701.753,453156.324,Acer platanoides,2.05,8.69,11.174
+roi1,1439986,80465.004,452813.302,Gleditsia triacanthos 'Skyline',2.18,8.04,10.622
+roi1,1440282,80296.012,452971.399,Gleditsia triacanthos 'Skyline',1.95,7.79,10.13
+roi1,1440339,80066.263,452912.691,Prunus x gondouinii 'Schnee',2.09,4.09,6.384
+roi1,1441015,80602.036,453149.002,Platanus x hispanica,1.69,14.18,16.579
+roi1,1441250,80398.577,452811.287,Gleditsia triacanthos 'Skyline',2.23,8.56,11.218
+roi1,1441500,80619.448,453051.182,Gleditsia triacanthos 'Skyline',2.9,5.04,8.192
+roi1,1441882,80534.325,452918.628,Acer saccharinum 'Laciniatum Wieri',1.84,8.69,10.964
+roi1,1442603,80623.201,453184.945,Aesculus hippocastanum 'Baumannii',2.84,4.05,7.092
+roi1,1442821,80290.36,452701.697,Tilia x europaea 'Pallida',1.69,11.62,13.891
+roi1,1442906,80322.579,452847.351,Gleditsia triacanthos 'Skyline',2.43,7.85,10.672
+roi1,1442925,80377.171,452987.276,Robinia pseudoacacia 'Bessoniana',5.5,5.92,11.716
+roi1,1443559,80385.077,452889.062,Gleditsia triacanthos 'Skyline',4.19,5.11,9.556
+roi1,1443680,80271.84,453000.738,Robinia pseudoacacia 'Unifoliola',2.09,7.1,9.545
+roi1,1443747,80552.693,453214.359,Robinia pseudoacacia 'Unifoliola',2.65,9.21,12.32
+roi1,1444361,80458.408,452822.382,Gleditsia triacanthos 'Skyline',1.97,7.36,9.698
+roi1,1444530,80632.649,453072.824,Platanus x hispanica,1.37,10.06,11.933
+roi1,1444777,80238.954,452920.013,Gleditsia triacanthos 'Skyline',4.06,6.25,10.622
+roi1,1445103,80141.024,452959.961,Robinia pseudoacacia 'Unifoliola',2.2,11.79,14.58
+roi1,1445363,80284.172,452941.732,Gleditsia triacanthos 'Skyline',2.57,7.47,10.414
+roi1,1445601,80436.332,452808.024,Gleditsia triacanthos 'Skyline',2.96,6.92,10.226
+roi1,1445616,80143.572,452716.932,Pyrus calleryana 'Chanticleer',1.54,6.0,7.84
+roi1,1446245,80639.723,453272.11,Prunus cerasifera 'Nigra',3.23,3.47,6.874
+roi1,1446388,80395.879,452870.296,Gleditsia triacanthos 'Skyline',4.9,5.27,10.434
+roi1,1446985,80775.297,453144.721,Tilia platyphyllos,2.48,12.74,15.857
+roi1,1447006,80453.005,453142.493,Robinia pseudoacacia 'Unifoliola',4.21,8.9,13.555
+roi1,1447229,80104.037,452801.992,Platanus x hispanica,1.72,13.6,16.0
+roi1,1448168,80452.067,452831.081,Gleditsia triacanthos 'Skyline',2.82,6.75,9.908
+roi1,1448262,80302.351,452832.534,Gleditsia triacanthos 'Skyline',2.79,7.63,10.802
+roi1,1448466,80239.202,452745.878,Platanus x hispanica,2.36,11.58,14.519
+roi1,1449264,80275.681,452956.516,Gleditsia triacanthos 'Skyline',2.91,6.75,9.998
+roi1,1449378,80322.394,452769.718,Tilia x europaea 'Pallida',2.21,6.97,9.529
+roi1,1449563,80402.669,452978.678,Pterocarya fraxinifolia,3.26,4.69,8.184
+roi1,1449626,80467.852,453140.486,Robinia pseudoacacia 'Unifoliola',5.23,8.86,14.533
+roi1,1449653,80403.789,452994.165,Robinia pseudoacacia 'Bessoniana',4.23,6.09,10.625
+roi1,1449715,80663.633,453161.941,Aesculus hippocastanum 'Baumannii',1.57,10.42,12.511
+roi1,1449935,80473.278,452983.386,Gleditsia triacanthos,3.29,3.49,6.954
+roi1,1450175,80101.902,452780.551,Tilia x europaea 'Pallida',4.98,5.08,10.314
+roi1,1451047,80588.555,453060.589,Robinia pseudoacacia 'Bessoniana',4.7,6.81,11.85
+roi1,1451608,80536.115,453189.724,Robinia pseudoacacia 'Unifoliola',1.69,11.84,14.122
+roi1,1451797,80528.299,453009.088,Gleditsia triacanthos 'Skyline',2.41,9.23,12.102
+roi1,1452030,80517.62,453090.74,Gleditsia triacanthos 'Skyline',2.22,7.0,9.57
+roi1,1452663,80338.938,452996.893,Gleditsia triacanthos 'Skyline',4.6,6.23,11.142
+roi1,1452712,80743.977,453158.064,Tilia platyphyllos,2.39,13.21,16.26
+roi1,1453726,80368.813,453034.811,Robinia pseudoacacia 'Bessoniana',2.14,6.69,9.164
+roi1,1453772,80244.652,452990.057,Robinia pseudoacacia 'Unifoliola',2.29,12.52,15.436
+roi1,1453949,80386.819,452792.965,Prunus subhirtella 'Autumnalis',3.34,2.16,5.608
+roi1,1454060,80484.49,453152.349,Robinia pseudoacacia 'Unifoliola',2.33,11.02,13.901
+roi1,1454287,80364.42,453004.297,Robinia pseudoacacia 'Bessoniana',2.46,10.27,13.244
+roi1,1454388,80062.922,452910.961,Prunus x gondouinii 'Schnee',3.05,3.26,6.473
+roi1,1455160,80343.567,452861.062,Gleditsia triacanthos 'Skyline',3.55,7.47,11.394
+roi1,1455199,80543.265,452983.168,Gleditsia triacanthos 'Skyline',3.67,7.69,11.744
+roi1,1455568,80419.143,453118.108,Robinia pseudoacacia 'Unifoliola',1.35,12.5,14.475
+roi1,1455658,80346.3,452791.363,Gleditsia triacanthos 'Skyline',2.29,5.39,7.95
+roi1,1456064,80082.487,452936.657,Robinia pseudoacacia 'Unifoliola',2.15,12.97,15.769
+roi1,1456606,80595.464,453250.304,Tilia platyphyllos,2.41,10.42,13.351
+roi1,1456686,80247.433,452905.241,Gleditsia triacanthos 'Skyline',3.96,5.97,10.228
+roi1,1457095,80479.981,453106.132,Gleditsia triacanthos 'Skyline',2.3,8.47,11.194
+roi1,1457294,80449.613,453058.792,Gleditsia triacanthos 'Skyline',3.86,7.54,11.777
+roi1,2360809,80761.076,453144.202,Acer pseudoplatanus 'Erectum',1.97,4.29,6.474
+roi1,2360810,80709.761,453169.347,Betula utilis 'Jacquemontii',4.89,7.83,13.112
+roi1,2360811,80699.126,453175.542,Ginkgo biloba 'Fastigiata',6.68,5.78,12.749
+roi1,2360812,80629.249,453216.287,Acer saccharinum,2.12,7.46,9.953
+roi1,2360813,80601.086,453234.395,Ulmus resista 'New Horizon',2.48,4.57,7.279
+roi1,2360814,80566.802,453265.566,Zelkova serrata,1.97,4.87,7.084
+roi1,2378824,80194.536,452846.589,Platanus x hispanica,1.92,13.53,16.126
+roi1,2378825,80169.687,452864.763,Platanus x hispanica,2.01,13.13,15.797
+roi1,2378826,80159.36,452856.114,Platanus x hispanica,1.84,12.52,14.986
+roi1,2836498,80421.236,452958.038,Gleditsia triacanthos 'Skyline',2.75,4.14,7.097
+roi1,2836499,80423.204,452960.371,Gleditsia triacanthos 'Skyline',3.98,4.86,9.083
+roi1,2836500,80430.351,452969.575,Gleditsia triacanthos 'Skyline',3.22,3.69,7.094
+roi1,2836502,80424.45,452964.477,Gleditsia triacanthos 'Skyline',3.05,3.74,6.977
+roi1,2836503,80420.686,452962.973,Gleditsia triacanthos 'Skyline',3.41,3.13,6.696
+roi1,2836504,80426.653,452967.835,Gleditsia triacanthos 'Skyline',3.44,4.21,7.86
+roi1,2836505,80422.631,452969.094,Gleditsia triacanthos 'Skyline',3.42,3.94,7.557
+roi1,2836506,80436.734,452971.498,Gleditsia triacanthos 'Skyline',3.53,4.28,8.024
+roi1,2836507,80433.332,452973.501,Gleditsia triacanthos 'Skyline',3.0,4.26,7.473
+roi1,2836508,80433.497,452969.699,Gleditsia triacanthos 'Skyline',3.54,4.43,8.192
+roi1,2836510,80425.846,452971.579,Gleditsia triacanthos 'Skyline',2.95,4.13,7.286
+roi1,2879589,80636.75,453149.968,Prunus serrulata 'Pink Perfection',2.75,2.97,5.869
+roi1,2961825,80538.378,453154.72,Gleditsia triacanthos 'Skyline',2.39,3.66,6.233
+roi1,3281712,80178.953,452894.891,Robinia pseudoacacia 'Semperflorens',2.29,5.03,7.572
+roi1,3329243,80263.885,452794.099,Salix alba 'Chermesina',2.31,4.37,6.898
+roi1,3329260,80372.699,452772.113,Prunus avium 'Plena',3.05,2.2,5.36
+roi1,3329261,80380.544,452777.794,Prunus avium 'Plena',3.11,2.65,5.892
+roi1,3329263,80228.346,452808.848,Taxodium ascendens 'Nutans',2.19,2.02,4.311
+roi1,3329268,80148.62,452842.46,Taxodium ascendens 'Nutans',2.23,1.84,4.162
+roi1,4038554,80213.914,452988.866,Ulmus resista 'New Horizon',2.56,4.31,7.086
+roi1,4154141,80122.066,452853.743,Alnus incana 'Pendula',1.29,3.74,5.217
+roi1,4154149,80634.652,453137.172,Prunus avium 'Plena',3.07,3.33,6.566
+roi1,4154150,80639.045,453143.485,Prunus avium 'Plena',2.24,4.77,7.248
+roi1,4154151,80643.396,453149.969,Prunus avium 'Plena',2.87,4.24,7.322
+roi1,4154152,80654.103,453142.717,Prunus avium 'Plena',2.91,3.82,6.921
+roi1,4154153,80649.752,453136.447,Prunus avium 'Plena',3.32,3.33,6.816
+roi1,4154154,80645.273,453129.878,Prunus avium 'Plena',3.53,3.17,6.858
+roi1,4155251,80131.512,452849.768,Alnus incana 'Pendula',1.59,1.92,3.606
+roi1,4155252,80140.415,452845.959,Laburnum watererii 'Vossii',2.0,2.85,4.992
+roi1,4635174,80631.23,453189.444,Platanus x hispanica,2.62,4.31,7.146
+roi1,4762875,80419.149,452806.429,Prunus subhirtella 'Autumnalis',3.06,2.02,5.181
+roi1,4895483,80373.847,452801.142,Gleditsia triacanthos 'Skyline',2.55,2.78,5.469
+roi1,4980302,80325.778,452926.809,Quercus robur 'Fastigiata Koster',2.49,3.49,6.155
+roi1,5344829,80611.488,453071.184,Tilia x europaea,2.64,2.71,5.486
+roi1,5402613,80445.978,452997.598,Quercus robur 'Fastigiata Koster',2.89,5.71,8.886
+roi1,5491703,80557.945,453238.707,Platanus x hispanica,1.96,5.63,7.872
+roi1,5593288,80059.49,452897.368,Prunus avium 'Plena',2.62,5.81,8.721
+roi1,5593304,80433.814,453115.702,Robinia pseudoacacia 'Unifoliola',2.39,6.55,9.268
+roi1,5657846,80174.084,452832.086,Alnus glutinosa,1.97,4.37,6.558
+roi1,5657854,80187.068,452826.184,Alnus glutinosa,1.7,5.01,6.961
+roi1,5657858,80198.626,452821.349,Alnus x spaethii 'Spaeth',2.02,5.93,8.246
+roi1,5657861,80211.908,452815.798,Salix babylonica,1.92,4.42,6.561
+roi1,5657984,80249.024,452800.467,Alnus x spaethii 'Spaeth',2.4,5.46,8.133
+roi1,5657995,80308.547,452774.999,Salix alba 'Lichtenvoorde',1.87,2.77,4.778
+roi1,5658006,80339.858,452762.315,Alnus glutinosa,2.07,5.01,7.331
+roi1,5658756,80498.797,452821.307,Pyrus calleryana 'Chanticleer',3.04,2.53,5.696
+roi1,5658757,80490.002,452833.272,Pyrus calleryana 'Chanticleer',2.87,4.2,7.28
+roi1,5658758,80482.753,452843.323,Pyrus calleryana 'Chanticleer',3.12,3.91,7.226
+roi1,5658762,80475.623,452852.939,Pyrus calleryana 'Chanticleer',2.19,4.11,6.506
+roi1,5658765,80468.132,452863.204,Pyrus calleryana 'Chanticleer',2.92,4.71,7.866
+roi1,5658768,80460.95,452873.114,Pyrus calleryana 'Chanticleer',3.06,2.62,5.811
+roi1,5658770,80453.357,452883.392,Pyrus calleryana 'Chanticleer',3.03,2.85,6.022
+roi1,5658772,80443.416,452897.696,Pyrus calleryana 'Chanticleer',3.24,3.51,6.926
+roi1,5658776,80437.184,452906.172,Pyrus calleryana 'Chanticleer',3.38,3.6,7.16
+roi1,5658808,80503.118,452829.889,Prunus serrulata 'Sunset Boulevard',2.96,3.03,6.142
+roi1,5658810,80495.303,452840.454,Prunus serrulata 'Sunset Boulevard',2.26,3.67,6.114
+roi1,5658811,80487.474,452851.201,Prunus serrulata 'Sunset Boulevard',2.87,2.58,5.579
+roi1,5658812,80479.722,452862.15,Prunus serrulata 'Sunset Boulevard',2.65,3.47,6.294
+roi1,5658814,80471.793,452872.641,Prunus serrulata 'Sunset Boulevard',3.38,2.74,6.257
+roi1,5658816,80464.039,452883.483,Prunus serrulata 'Sunset Boulevard',2.72,3.27,6.154
+roi1,5660738,80726.36,453160.141,Koelreuteria paniculata 'Fastigiata',1.92,11.36,13.848
+roi1,5864748,80284.92,452785.502,Populus canadensis 'Robusta',1.59,20.88,23.514
+roi1,6909359,80571.131,453035.003,Gleditsia triacanthos 'Skyline',2.5,8.55,11.478
+roi1,6909742,80435.085,452813.655,Prunus subhirtella 'Autumnalis',3.02,1.28,4.364
+roi1,6909768,80669.615,453193.229,Malus baccata 'Street Parade',1.54,9.79,11.819

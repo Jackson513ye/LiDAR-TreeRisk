@@ -1,0 +1,10 @@
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.venv/
+.Rhistory
+.RData
+**/processor*/
+**/postProcessing/
+**/VTK/
